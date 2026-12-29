@@ -1,0 +1,556 @@
+.vault-atlas-root .mc-root {
+  --mc-bg: #091523;
+  --mc-panel: #0d1a29;
+  --mc-pale: #9cb5c9;
+  --mc-active: #7adef7;
+  --mc-line: #21374a;
+  background: var(--mc-bg);
+  color: #edf6fc;
+  font: 13px/1.5 var(--va-font-sans);
+  font-variant-numeric: tabular-nums;
+  height: 100%;
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  container-type: inline-size;
+  isolation: isolate;
+}
+.mc-root * {
+  box-sizing: border-box;
+}
+.vault-atlas-root .mc-root :is(button, select, input) {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  font: inherit;
+  color: var(--mc-pale);
+  font-size: 12px;
+  margin: 0;
+  padding: 5px 9px;
+  min-height: 28px;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: none;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background-color: transparent;
+  text-align: start;
+  transition: color 0.15s, background-color 0.15s, border-color 0.15s;
+}
+.vault-atlas-root .mc-root button:hover {
+  color: #ffffff;
+  background-color: #213d52;
+}
+.vault-atlas-root .mc-root button[aria-pressed='true'] {
+  background-color: #173e52;
+  color: var(--mc-active);
+  border-color: #34667f;
+}
+.mc-root :is(.mc-bar, .mc-tabs, .mc-tools, .mc-seg, .mc-key, .mc-panel-head, .mc-subhead, .mc-stats, .mc-bottom, .mc-title, .mc-find, .mc-subtabs) {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.mc-root .mc-bar {
+  justify-content: space-between;
+  background: #0d1929;
+  border-bottom: 1px solid #253d53;
+  flex: none;
+  padding: 6px 10px;
+  min-height: 44px;
+  gap: 6px;
+  max-width: 100%;
+  overflow: hidden;
+  z-index: 3;
+}
+.mc-root .mc-tabs {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.mc-root .mc-tabs::-webkit-scrollbar,
+.mc-root .mc-tools::-webkit-scrollbar,
+.mc-root .mc-stats::-webkit-scrollbar,
+.mc-root .mc-key::-webkit-scrollbar {
+  display: none;
+}
+.mc-root .mc-tabs button {
+  flex: none;
+}
+.mc-root .mc-seg {
+  padding: 2px;
+  border-radius: 7px;
+  background: #08121f;
+  border: 1px solid #22384c;
+  gap: 2px;
+}
+.mc-root .mc-body {
+  position: relative;
+  display: flex;
+  flex: 1 1 0;
+  min-height: 0;
+  overflow: hidden;
+}
+.mc-root .mc-map {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  background: radial-gradient(ellipse, #164f69, #081829);
+}
+.mc-root :is(.mc-stage, .mc-pins, .mc-flat) {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.mc-root .mc-pins {
+  pointer-events: none;
+  z-index: 2;
+}
+.vault-atlas-root .mc-root .mc-pin {
+  position: absolute;
+  pointer-events: auto;
+  display: inline-flex;
+  padding: 3px 8px;
+  gap: 5px;
+  min-height: 0;
+  border-radius: 6px;
+  background: rgba(7, 23, 37, 0.88);
+  box-shadow: 0 3px 10px rgba(0, 12, 24, 0.55);
+  border: 1px solid rgba(136, 181, 207, 0.45);
+  color: #edf8ff;
+  line-height: 1.25;
+  font-size: 11.5px;
+  font-weight: 550;
+  backdrop-filter: blur(6px);
+}
+.vault-atlas-root .mc-root .mc-place {
+  padding: 4px 9px;
+  font-size: 12px;
+  font-weight: 650;
+  border-color: rgba(140, 195, 220, 0.58);
+}
+.vault-atlas-root .mc-root .mc-pin:hover,
+.vault-atlas-root .mc-root .mc-pin.is-selected {
+  background: #143250;
+  border-color: #7ae8ff;
+  color: #ffffff;
+  z-index: 6;
+}
+.mc-root .mc-place > i {
+  width: 7px;
+  height: 7px;
+  transform: rotate(45deg);
+  background: var(--led);
+  box-shadow: 0 0 8px var(--led);
+  flex: none;
+}
+.mc-root .mc-place small {
+  color: #a9c4d8;
+  font-size: 10.5px;
+}
+.mc-root :is(.mc-stats, .mc-zoom, .mc-key, .mc-hover, .mc-radar) {
+  background: rgba(7, 23, 39, 0.9);
+  box-shadow: 0 4px 16px rgba(2, 14, 28, 0.42);
+  border: 1px solid rgba(84, 130, 155, 0.55);
+  border-radius: 9px;
+  backdrop-filter: blur(8px);
+}
+.mc-root .mc-stats {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  gap: 2px;
+  z-index: 3;
+  padding: 2px 4px;
+}
+.mc-root .mc-stats b {
+  color: #dffafc;
+  font-weight: 650;
+  font-size: 14px;
+}
+.vault-atlas-root .mc-root .mc-stats button.mc-hot,
+.mc-root .mc-hot b {
+  color: #ffab92;
+}
+.mc-root .mc-zoom {
+  position: absolute;
+  right: 14px;
+  bottom: 66px;
+  display: flex;
+  flex-direction: column;
+  padding: 3px;
+  gap: 2px;
+  z-index: 3;
+}
+.vault-atlas-root .mc-root .mc-zoom button {
+  padding: 6px;
+  color: #d7ebf6;
+}
+.mc-root .mc-bottom {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  align-items: flex-end;
+  justify-content: space-between;
+  pointer-events: none;
+  z-index: 3;
+}
+.mc-root .mc-bottom > * {
+  pointer-events: auto;
+}
+.mc-root .mc-radar {
+  width: 138px;
+  height: 102px;
+  padding: 4px;
+}
+.mc-root .mc-key {
+  padding: 2px 5px;
+  gap: 2px;
+}
+.mc-root .mc-dot {
+  display: inline-block;
+  height: 7px;
+  width: 7px;
+  border-radius: 50%;
+  box-shadow: 0 0 6px currentColor;
+  flex: none;
+}
+.mc-root .mc-hover {
+  position: absolute;
+  display: grid;
+  gap: 4px;
+  z-index: 6;
+  width: 236px;
+  padding: 10px 12px;
+  color: #d8eaf8;
+  font-size: 12px;
+  pointer-events: none;
+}
+.mc-root .mc-hover b {
+  color: #ffffff;
+  font-size: 13px;
+}
+.mc-root .mc-hover small {
+  color: #9dc5d8;
+  font-size: 11px;
+}
+.mc-root .mc-panel {
+  flex: none;
+  position: relative;
+  z-index: 5;
+  width: clamp(276px, 22cqw, 336px);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--mc-panel);
+  border-left: 1px solid #2b455a;
+}
+.mc-root .mc-panel-head {
+  padding: 8px 10px;
+  justify-content: space-between;
+  flex: none;
+  border-bottom: 1px solid #1e3346;
+}
+.vault-atlas-root .mc-root .mc-panel-head button:first-child {
+  font-size: 13.5px;
+  color: #eaf7ff;
+  font-weight: 600;
+}
+.mc-root .mc-find {
+  margin: 8px 12px 6px;
+  border-radius: 6px;
+  flex: none;
+  padding: 1px 8px;
+  background: #071522;
+  border: 1px solid #264358;
+  color: #94b1c6;
+}
+.vault-atlas-root .mc-root .mc-find input {
+  background: none;
+  color: #edf7fb;
+  min-width: 0;
+  width: 100%;
+  border: 0;
+  cursor: text;
+  padding: 5px 4px;
+  outline: none;
+}
+.mc-root .mc-subtabs {
+  padding: 0 12px 6px;
+  gap: 4px;
+  flex: none;
+}
+.vault-atlas-root .mc-root .mc-subtabs button {
+  flex: 1;
+  font-size: 11.5px;
+  background: #0a1826;
+  border-color: #1f3448;
+}
+.mc-root .mc-scroll {
+  min-height: 0;
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 12px 14px;
+}
+.mc-root .mc-subhead {
+  justify-content: space-between;
+  font-size: 11.5px;
+  color: #b7cede;
+  font-weight: 600;
+  padding: 9px 2px 6px;
+}
+.mc-root .mc-subhead b {
+  color: #7adef7;
+  font-weight: 500;
+}
+.vault-atlas-root .mc-root .mc-row {
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+  padding: 8px 4px;
+  gap: 8px;
+  align-items: center;
+  min-height: 48px;
+  border-top: 1px solid #1e3245;
+  border-radius: 0;
+  color: #ebf3fc;
+  line-height: 1.38;
+  white-space: normal;
+}
+.mc-root .mc-row > span {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+.mc-root .mc-row b {
+  font-size: 12.5px;
+  font-weight: 560;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.mc-root .mc-row small {
+  color: #95b1c7;
+  font-size: 11px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.mc-root .mc-row em {
+  font-size: 11px;
+  font-style: normal;
+  color: #7fc8de;
+}
+.mc-root .mc-title {
+  font-size: 15.5px;
+  padding-top: 8px;
+}
+.mc-root .mc-caption {
+  margin: 6px 0 10px;
+  font-size: 12px;
+  color: #a7bfd2;
+  line-height: 1.6;
+}
+.mc-root .mc-action {
+  margin: 8px 0;
+  border-radius: 6px;
+  background: rgba(68, 41, 40, 0.72);
+  border-left: 2px solid #ffab76;
+  color: #ffd1b5;
+  padding: 8px 10px;
+  font-size: 12px;
+}
+.mc-root .mc-dl {
+  margin: 10px 0;
+  border-block: 1px solid var(--mc-line);
+  padding: 6px 0;
+}
+.mc-root .mc-dl div {
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  font-size: 12px;
+  padding: 4px 0;
+}
+.mc-root .mc-dl dt {
+  color: #9ab5ca;
+  flex: none;
+}
+.mc-root .mc-dl dd {
+  margin: 0;
+  text-align: right;
+  color: #e4f2fc;
+}
+.vault-atlas-root .mc-root .mc-more {
+  width: 100%;
+  margin: 8px 0 4px;
+  background: #17374d;
+  color: #a6eaff;
+  border: 1px solid #295770;
+}
+.mc-root .mc-legend {
+  display: grid;
+  flex: none;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px 8px;
+  padding: 9px 14px;
+  border-top: 1px solid var(--mc-line);
+  font-size: 11px;
+  color: #acbed3;
+}
+.mc-root .mc-legend i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+@container (max-width: 860px) {
+  .mc-root .mc-panel {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: min(320px, 92%);
+    box-shadow: -10px 0 28px rgba(0, 14, 28, 0.65);
+  }
+  .mc-root .mc-radar {
+    display: none;
+  }
+}
+
+@container (max-width: 640px) {
+  .mc-root .mc-bar {
+    flex-wrap: wrap;
+    row-gap: 6px;
+    padding: 6px 8px;
+  }
+  .mc-root .mc-tabs {
+    flex: 1 0 100%;
+    width: 100%;
+  }
+  .mc-root .mc-tools {
+    flex: 1 0 100%;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .vault-atlas-root .mc-root .mc-tabs button,
+  .vault-atlas-root .mc-root .mc-tools button {
+    flex: none;
+    min-height: 34px;
+    padding: 5px 9px;
+  }
+  .mc-root .mc-stats {
+    left: 8px;
+    top: 8px;
+    max-width: calc(100% - 16px);
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .vault-atlas-root .mc-root .mc-stats button {
+    flex: none;
+    min-height: 32px;
+  }
+  .mc-root .mc-bottom {
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
+    max-width: calc(100% - 16px);
+  }
+  .mc-root .mc-key {
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .vault-atlas-root .mc-root .mc-key button {
+    flex: none;
+    min-height: 34px;
+    padding: 5px 8px;
+  }
+  .mc-root .mc-zoom {
+    right: 8px;
+    bottom: 58px;
+  }
+  .vault-atlas-root .mc-root .mc-zoom button {
+    min-width: 34px;
+    min-height: 34px;
+    padding: 6px;
+  }
+}
+
+@media (max-width: 640px) {
+  .mc-root .mc-bar {
+    flex-wrap: wrap;
+    row-gap: 6px;
+    padding: 6px 8px;
+  }
+  .mc-root .mc-tabs {
+    flex: 1 0 100%;
+    width: 100%;
+  }
+  .mc-root .mc-tools {
+    flex: 1 0 100%;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .vault-atlas-root .mc-root .mc-tabs button,
+  .vault-atlas-root .mc-root .mc-tools button {
+    flex: none;
+    min-height: 34px;
+    padding: 5px 9px;
+  }
+  .mc-root .mc-stats {
+    left: 8px;
+    top: 8px;
+    max-width: calc(100% - 16px);
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .vault-atlas-root .mc-root .mc-stats button {
+    flex: none;
+    min-height: 32px;
+  }
+  .mc-root .mc-bottom {
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
+    max-width: calc(100% - 16px);
+  }
+  .mc-root .mc-key {
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .vault-atlas-root .mc-root .mc-key button {
+    flex: none;
+    min-height: 34px;
+    padding: 5px 8px;
+  }
+  .mc-root .mc-zoom {
+    right: 8px;
+    bottom: 58px;
+  }
+  .vault-atlas-root .mc-root .mc-zoom button {
+    min-width: 34px;
+    min-height: 34px;
+    padding: 6px;
+  }
+}

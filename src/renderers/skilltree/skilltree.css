@@ -1,0 +1,557 @@
+.sk-tree {
+  --sk-gold: #ebcd96;
+  --sk-soft: #bcab90;
+  --sk-border: rgba(159, 130, 92, 0.34);
+  --sk-text: #ede4d4;
+  --sk-display: 'Songti SC', 'STSong', 'Noto Serif SC', Georgia, serif;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  container-type: inline-size;
+  color: var(--sk-text);
+  background: #101314;
+}
+.sk-tree :is(.sk-controls, .sk-guide, .sk-controls > div) {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.sk-tree :is(.sk-controls, .sk-guide) {
+  flex: none;
+  flex-wrap: wrap;
+  gap: 5px 8px;
+  padding: 5px 12px;
+  border-bottom: 1px solid var(--sk-border);
+  background: linear-gradient(180deg, #191a17, #141513);
+}
+.sk-tree .sk-tally {
+  font-size: 11.5px;
+  color: var(--sk-soft);
+  margin-left: 4px;
+  white-space: nowrap;
+}
+.sk-tree .sk-filter {
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.sk-tree .sk-tools-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.vault-atlas-root :is(.sk-tree button, .sk-tree select, .sk-marker button) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 3px 8px;
+  min-height: 26px;
+  font: 500 12px/1.3 var(--va-font-sans);
+  background-color: transparent;
+  border: 1px solid transparent;
+  color: var(--sk-text, #ede4d4);
+  border-radius: 5px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.vault-atlas-root .sk-tree :is(button:hover, button[aria-pressed='true']) {
+  border-color: rgba(189, 148, 87, 0.65);
+  color: var(--sk-gold);
+  background: rgba(197, 153, 70, 0.14);
+}
+.vault-atlas-root .sk-tree select {
+  background-color: #20211d;
+  border-color: var(--sk-border);
+  color: #dfd0b4;
+  max-width: 148px;
+}
+.vault-atlas-root .sk-tree select.sk-plan-select {
+  border-color: rgba(106, 185, 173, 0.45);
+  background-color: #162323;
+  color: #c3f0e7;
+}
+.vault-atlas-root .sk-tree .sk-btn-cross {
+  border-color: rgba(106, 189, 176, 0.35);
+  color: #b5e7de;
+}
+.vault-atlas-root .sk-tree .sk-btn-add {
+  border-color: rgba(130, 196, 184, 0.4);
+  color: #b7eee3;
+  background: rgba(26, 55, 56, 0.36);
+}
+.vault-atlas-root .sk-tree .sk-btn-preview {
+  border-color: rgba(204, 162, 86, 0.4);
+  color: #ebd097;
+}
+.vault-atlas-root .sk-tree .sk-lod-pills,
+.vault-atlas-root .sk-tree .sk-camera {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--sk-border);
+  border-radius: 5px;
+  background: #111414;
+  overflow: hidden;
+  gap: 0;
+}
+.vault-atlas-root .sk-tree .sk-lod-pills button,
+.vault-atlas-root .sk-tree .sk-camera button {
+  border: none;
+  border-radius: 0;
+  padding: 3px 7px;
+  font-size: 11.5px;
+}
+.vault-atlas-root .sk-tree .sk-lod-pills button[aria-pressed='true'] {
+  color: #ffe7ac;
+  background: linear-gradient(180deg, rgba(89, 68, 32, 0.55), rgba(60, 46, 22, 0.65));
+}
+.sk-tree .sk-preview-banner {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 14px;
+  background: linear-gradient(95deg, rgba(75, 52, 16, 0.92), rgba(34, 24, 12, 0.92));
+  border-bottom: 1px solid rgba(230, 182, 92, 0.55);
+  color: #ffe8b0;
+  font-size: 12px;
+}
+.sk-tree .sk-preview-banner-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.vault-atlas-root .sk-tree .sk-preview-banner button.is-exit {
+  background: #e0af52;
+  color: #1a1205;
+  font-weight: 600;
+}
+.sk-tree .sk-ribbon {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 34px;
+  padding: 4px 14px;
+  background: linear-gradient(105deg, #1b2b2b, #141a1a 60%, #1d1a14);
+  border-bottom: 1px solid rgba(131, 180, 170, 0.3);
+  font-size: 12px;
+}
+.sk-tree .sk-ribbon-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #f6dca5;
+  font-weight: 600;
+}
+.sk-tree .sk-ribbon > div {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  margin-right: auto;
+}
+.vault-atlas-root .sk-tree .sk-ribbon button.is-lit-step {
+  color: #ffe091;
+  border-color: rgba(214, 169, 82, 0.5);
+  background: rgba(92, 64, 21, 0.32);
+}
+.sk-tree .sk-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+.sk-stage {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  isolation: isolate;
+}
+.sk-stage .sk-sky,
+.sk-stage .sk-scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  outline: none;
+}
+.sk-stage .sk-sky {
+  pointer-events: none;
+}
+.sk-stage .sk-scene {
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+.sk-stage .sk-scene.is-dragging {
+  cursor: grabbing;
+}
+.sk-scene .sk-item[role='button'] {
+  cursor: pointer;
+  outline: none;
+}
+.sk-scene .sk-item > * {
+  pointer-events: none;
+}
+.sk-scene .sk-item .sk-hit {
+  pointer-events: all;
+  fill: transparent;
+}
+.sk-scene .sk-rune {
+  font-family: var(--va-font-sans, sans-serif);
+  font-weight: 540;
+  letter-spacing: 0;
+}
+.sk-scene .sk-rune.is-display {
+  font-family: var(--sk-display);
+  font-weight: 760;
+  text-shadow: 0 2px 3px rgba(2, 8, 18, 0.65);
+}
+.sk-scene .sk-item:is(:hover, :focus-visible, .is-selected) .sk-territory-frame {
+  stroke: #fff0bd;
+  stroke-width: 7;
+  filter: drop-shadow(0 0 8px rgba(255, 217, 121, 0.62));
+}
+.sk-scene .sk-arc-path {
+  fill: none;
+  stroke-linecap: round;
+}
+.sk-scene .sk-arc-combo {
+  stroke: #ffd877;
+  stroke-dasharray: 10 6;
+}
+.sk-scene .sk-arc-cross,
+.sk-scene .sk-arc-future {
+  stroke: #7ee3d4;
+  stroke-dasharray: 8 6;
+}
+.sk-scene .sk-arc-glow {
+  fill: none;
+  opacity: 0.24;
+}
+.sk-tree .sk-guide {
+  min-height: 32px;
+  border-top: 1px solid var(--sk-border);
+  border-bottom: none;
+  color: var(--sk-soft);
+  font-size: 11.5px;
+  gap: 14px;
+}
+.sk-tree .sk-guide i {
+  flex: 1;
+}
+.sk-tree .sk-golden {
+  color: #f2cc85;
+}
+.sk-tree .sk-jade {
+  color: #93caba;
+}
+.sk-tree .sk-planned-legend {
+  color: #8ce1d3;
+}
+.vault-atlas-root .sk-tree .sk-navigator {
+  width: 80px;
+  height: 28px;
+  padding: 2px;
+  background: #0d1518;
+  border: 1px solid var(--sk-border);
+  cursor: crosshair;
+}
+.sk-tree .sk-navigator svg {
+  width: 100%;
+  height: 100%;
+}
+.vault-atlas-root .sk-planned-drawer {
+  flex: 0 0 328px;
+  width: 328px;
+  max-width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(160deg, #151e24, #0c1219 72%);
+  border-left: 1px solid rgba(183, 154, 101, 0.42);
+  color: #e8e1d5;
+  z-index: 4;
+}
+.vault-atlas-root .sk-planned-scroll {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px 16px 20px;
+}
+.vault-atlas-root .sk-planned-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.vault-atlas-root .sk-planned-badges {
+  display: flex;
+  gap: 6px;
+}
+.vault-atlas-root .sk-planned-domain-badge,
+.vault-atlas-root .sk-planned-source-badge {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(51, 41, 25, 0.72);
+  border: 1px solid rgba(181, 145, 86, 0.45);
+  color: #f3d598;
+}
+.vault-atlas-root .sk-planned-source-badge {
+  background: rgba(20, 54, 56, 0.75);
+  border-color: rgba(89, 179, 167, 0.45);
+  color: #9ceee0;
+}
+.vault-atlas-root .sk-planned-title {
+  margin: 10px 0 6px;
+  font: 600 17px/1.4 var(--sk-display);
+  color: #f6e0b3;
+}
+.vault-atlas-root .sk-planned-sub {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #b7ccc7;
+}
+.vault-atlas-root .sk-planned-short-chip {
+  padding: 1px 7px;
+  border-radius: 4px;
+  background: #19383a;
+  border: 1px solid rgba(94, 183, 171, 0.42);
+  color: #b8f6eb;
+}
+.vault-atlas-root .sk-planned-actions-row {
+  display: flex;
+  gap: 7px;
+  margin-top: 12px;
+}
+.vault-atlas-root .sk-queue-btn {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid rgba(168, 148, 105, 0.42);
+  background: rgba(33, 37, 42, 0.72);
+  color: #e5d7be;
+}
+.vault-atlas-root .sk-planned-section {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(156, 134, 91, 0.25);
+}
+.vault-atlas-root .sk-planned-section h3 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 8px;
+  font: 600 13.5px/1.4 var(--sk-display);
+  color: #eed096;
+}
+.vault-atlas-root .sk-planned-gain,
+.vault-atlas-root .sk-planned-next {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: #e2dbd0;
+}
+.vault-atlas-root .sk-unlock-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+.vault-atlas-root .sk-unlock-pill {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  color: #b8f1e6;
+  background: rgba(22, 48, 51, 0.85);
+  border: 1px solid rgba(108, 194, 181, 0.45);
+}
+.vault-atlas-root .sk-planned-prereq-box {
+  padding: 10px;
+  border-radius: 7px;
+  border: 1px solid rgba(109, 189, 177, 0.35);
+  background: rgba(19, 27, 29, 0.8);
+}
+.vault-atlas-root .sk-planned-prereq-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.vault-atlas-root .sk-gap-pill {
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  color: #ffd991;
+  background: rgba(91, 63, 19, 0.45);
+}
+.vault-atlas-root .sk-planned-prereq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.vault-atlas-root .sk-planned-prereq-item {
+  width: 100%;
+  justify-content: flex-start !important;
+  padding: 7px 9px !important;
+  border: 1px solid rgba(159, 138, 98, 0.25) !important;
+  background: rgba(23, 30, 33, 0.78) !important;
+  text-align: left;
+}
+.vault-atlas-root .sk-planned-prereq-item.is-lit {
+  border-color: rgba(214, 169, 83, 0.5) !important;
+  background: rgba(61, 44, 18, 0.35) !important;
+}
+.vault-atlas-root .sk-prereq-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.vault-atlas-root .sk-prereq-info small {
+  color: #a89f8f;
+  font-size: 11px;
+}
+.vault-atlas-root .sk-planned-delete-btn {
+  width: 100%;
+  margin-top: 12px;
+  color: #f0aba0 !important;
+  border: 1px solid rgba(200, 95, 82, 0.4) !important;
+  background: rgba(58, 24, 21, 0.45) !important;
+}
+.vault-atlas-root .sk-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 25;
+  background: rgba(7, 11, 13, 0.78);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.vault-atlas-root .sk-modal {
+  width: min(520px, 100%);
+  border-radius: 10px;
+  background: linear-gradient(170deg, #1b2022, #121617);
+  border: 1px solid rgba(195, 157, 95, 0.5);
+  box-shadow: 0 22px 58px rgba(0, 0, 0, 0.72);
+  overflow: hidden;
+}
+.vault-atlas-root .sk-modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(168, 138, 89, 0.25);
+}
+.vault-atlas-root .sk-modal-head h2 {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font: 600 15px/1.4 var(--sk-display);
+  color: #f6d899;
+}
+.vault-atlas-root .sk-modal-form {
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.vault-atlas-root .sk-form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.vault-atlas-root .sk-form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.vault-atlas-root .sk-form-row span {
+  font-size: 12px;
+  color: #cbbba0;
+}
+.vault-atlas-root .sk-modal-form :is(input, textarea, select) {
+  width: 100%;
+  padding: 7px 10px;
+  border-radius: 5px;
+  border: 1px solid rgba(159, 132, 89, 0.35);
+  background: #0e1315;
+  color: #efe7d9;
+  font: 400 13px/1.4 var(--va-font-sans);
+}
+.vault-atlas-root .sk-modal-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 1px solid rgba(158, 132, 89, 0.22);
+}
+.vault-atlas-root .sk-modal-tip {
+  font-size: 11px;
+  color: #9e9688;
+}
+.vault-atlas-root .sk-modal-btns {
+  display: flex;
+  gap: 8px;
+}
+.vault-atlas-root .sk-modal-btns button.is-primary {
+  background: linear-gradient(120deg, #8e692b, #c59643);
+  color: #171208;
+  font-weight: 600;
+}
+.vault-atlas-root .sk-marker {
+  margin: 12px 0 16px;
+  padding: 12px 0;
+  border-block: 1px solid rgba(171, 139, 89, 0.32);
+}
+.vault-atlas-root .sk-marker > div {
+  display: flex;
+  justify-content: space-between;
+  color: #e3c388;
+  font-size: 13px;
+  padding-bottom: 10px;
+}
+.vault-atlas-root .sk-marker > button {
+  width: 100%;
+  background: rgba(223, 183, 99, 0.14);
+  color: #efcf91;
+  border-color: rgba(210, 172, 105, 0.45);
+  min-height: 34px;
+}
+.vault-atlas-root .sk-marker p {
+  margin: 7px 0 0;
+  font-size: 11.5px;
+  color: var(--va-text-muted);
+}
+.vault-atlas-root .sk-index section {
+  padding: 10px 0;
+  border-top: 1px solid var(--va-border);
+}
+.vault-atlas-root .sk-index h3 {
+  margin: 0 0 6px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  color: #f0d7a2;
+}
+.vault-atlas-root .sk-index section button {
+  width: 100%;
+  justify-content: flex-start;
+  gap: 7px;
+  padding: 5px 4px;
+  color: #ebcb8c;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+.vault-atlas-root .sk-index section button[data-lit='false'] {
+  color: #b7c2cc;
+}

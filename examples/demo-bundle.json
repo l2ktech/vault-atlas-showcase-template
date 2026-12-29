@@ -1,0 +1,5781 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T04:14:52.840Z",
+  "vaultName": "demo-vault",
+  "atlasTitle": "Atlas Demo Workspace",
+  "ir": {
+    "vaultName": "demo-vault",
+    "generatedAt": "2026-12-29T04:14:52.840Z",
+    "schemaVersion": "2.0",
+    "morphologySummary": {
+      "A": 5,
+      "B": 0,
+      "C": 0
+    },
+    "zones": [
+      {
+        "id": "zone:01-AI-Engineering",
+        "name": "AI Engineering",
+        "shortName": "AI Engineering",
+        "order": 1,
+        "folderPath": "01-AI-Engineering",
+        "color": "#c084fc",
+        "accentColor": "#e9d5ff",
+        "description": "4 个示例项目",
+        "nodeCount": 4,
+        "p0Count": 2,
+        "avgRiskScore": 46,
+        "morphology": "A"
+      },
+      {
+        "id": "zone:02-Frontend-Craft",
+        "name": "Frontend Craft",
+        "shortName": "Frontend Craft",
+        "order": 2,
+        "folderPath": "02-Frontend-Craft",
+        "color": "#38bdf8",
+        "accentColor": "#7dd3fc",
+        "description": "3 个示例项目",
+        "nodeCount": 3,
+        "p0Count": 1,
+        "avgRiskScore": 27,
+        "morphology": "A"
+      },
+      {
+        "id": "zone:03-Backend-Services",
+        "name": "Backend Services",
+        "shortName": "Backend Services",
+        "order": 3,
+        "folderPath": "03-Backend-Services",
+        "color": "#34d399",
+        "accentColor": "#6ee7b7",
+        "description": "4 个示例项目",
+        "nodeCount": 4,
+        "p0Count": 2,
+        "avgRiskScore": 33,
+        "morphology": "A"
+      },
+      {
+        "id": "zone:04-Knowledge-Ops",
+        "name": "Knowledge Ops",
+        "shortName": "Knowledge Ops",
+        "order": 4,
+        "folderPath": "04-Knowledge-Ops",
+        "color": "#f59e0b",
+        "accentColor": "#fde68a",
+        "description": "3 个示例项目",
+        "nodeCount": 3,
+        "p0Count": 0,
+        "avgRiskScore": 23,
+        "morphology": "A"
+      },
+      {
+        "id": "zone:05-Dev-Productivity",
+        "name": "Dev Productivity",
+        "shortName": "Dev Productivity",
+        "order": 5,
+        "folderPath": "05-Dev-Productivity",
+        "color": "#2dd4bf",
+        "accentColor": "#99f6e4",
+        "description": "3 个示例项目",
+        "nodeCount": 3,
+        "p0Count": 1,
+        "avgRiskScore": 35,
+        "morphology": "A"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "01-AI-Engineering/01-Prompt-Lab",
+        "zoneId": "zone:01-AI-Engineering",
+        "title": "Prompt Lab",
+        "shortTitle": "Prompt Lab",
+        "folderPath": "01-AI-Engineering/01-Prompt-Lab",
+        "entryFile": "01-AI-Engineering/01-Prompt-Lab/00-Overview.md",
+        "relatedFiles": [
+          {
+            "label": "00-Overview",
+            "path": "01-AI-Engineering/01-Prompt-Lab/00-Overview.md",
+            "role": "overview"
+          }
+        ],
+        "nodeKind": "project",
+        "status": "active",
+        "priority": "P1",
+        "skillKey": "id:ai-prompt-lab",
+        "skillLit": true,
+        "skillName": "PromptLab",
+        "skillGroup": "提示与检索",
+        "briefIntro": "结构化提示词版本库、变量模板与多模型对比沙盒",
+        "quickUsage": "运行 prompt-lab diff 比较两版系统提示词的召回与格式稳定率",
+        "nextAction": "补充结构化 JSON 输出模式回归用例",
+        "tasks": [
+          {
+            "text": "补充结构化 JSON 输出模式回归用例",
+            "priority": "P1",
+            "done": false,
+            "filePath": "01-AI-Engineering/01-Prompt-Lab/00-Overview.md",
+            "line": 41
+          },
+          {
+            "text": "整理多语言摘要压缩对比基线",
+            "priority": "P2",
+            "done": false,
+            "filePath": "01-AI-Engineering/01-Prompt-Lab/00-Overview.md",
+            "line": 42
+          },
+          {
+            "text": "完成 v2 提示词模板 Schema 校验器",
+            "priority": "none",
+            "done": true,
+            "filePath": "01-AI-Engineering/01-Prompt-Lab/00-Overview.md",
+            "line": 40
+          }
+        ],
+        "openTaskCount": 2,
+        "p0TaskCount": 0,
+        "wordCount": 190,
+        "fileSizeBytes": 1540,
+        "updatedAt": "2026-04-10",
+        "isNew": false,
+        "intents": [
+          "ai-engineering",
+          "knowledge-ops"
+        ],
+        "webLinks": [
+          {
+            "label": "Prompt Lab Docs",
+            "url": "https://prompt-lab.atlas-demo.example/docs"
+          }
+        ],
+        "obsidianLinks": [],
+        "contentHash": "3e4f7f0e834e84f8350c23b55b9d37d7d665281c858f6042f845df744d6df181",
+        "aiEnriched": false,
+        "riskScore": 28,
+        "tags": [
+          "ai",
+          "prompt",
+          "template",
+          "evaluation"
+        ],
+        "nodeArchetype": "hub"
+      },
+      {
+        "id": "01-AI-Engineering/02-RAG-Pipeline",
+        "zoneId": "zone:01-AI-Engineering",
+        "title": "RAG Pipeline",
+        "shortTitle": "RAG Pipeline",
+        "folderPath": "01-AI-Engineering/02-RAG-Pipeline",
+        "entryFile": "01-AI-Engineering/02-RAG-Pipeline/00-Overview.md",
+        "relatedFiles": [
+          {
+            "label": "00-Overview",
+            "path": "01-AI-Engineering/02-RAG-Pipeline/00-Overview.md",
+            "role": "overview"
+          }
+        ],
+        "nodeKind": "project",
+        "status": "p0",
+        "priority": "P0",
+        "skillKey": "id:ai-rag-pipeline",
+        "skillLit": true,
+        "skillName": "RAG管道",
+        "skillGroup": "提示与检索",
+        "briefIntro": "面向 Markdown 知识库的混合召回、切块索引与引用溯源管道",
+        "quickUsage": "执行 rag-cli ingest --vault ./examples/demo-vault 构建增量索引",
+        "nextAction": "优化混合检索重排延迟并压低长文档切块重叠率",
+        "tasks": [
+          {
+            "text": "优化混合检索重排延迟并压低长文档切块重叠率",
+            "priority": "P0",
+            "done": false,
+            "filePath": "01-AI-Engineering/02-RAG-Pipeline/00-Overview.md",
+            "line": 41
+          },
+          {
+            "text": "补齐表格与代码块保留边界测试",
+            "priority": "P1",
+            "done": false,
+            "filePath": "01-AI-Engineering/02-RAG-Pipeline/00-Overview.md",
+            "line": 42
+          },
+          {
+            "text": "上线文档内容哈希增量更新机制",
+            "priority": "none",
+            "done": true,
+            "filePath": "01-AI-Engineering/02-RAG-Pipeline/00-Overview.md",
+            "line": 43
+          }
+        ],
+        "openTaskCount": 2,
+        "p0TaskCount": 1,
+        "wordCount": 202,
+        "fileSizeBytes": 1722,
+        "updatedAt": "2026-04-11",
+        "isNew": false,
+        "intents": [
+          "ai-engineering",
+          "knowledge-ops"
+        ],
+        "webLinks": [
+          {
+            "label": "RAG Playground",
+            "url": "https://rag.atlas-demo.example/playground"
+          }
+        ],
+        "obsidianLinks": [],
+        "contentHash": "659d7908adca4eb2369daca399a4bac96527d4ee1e7fd38cc3d9eba72348b341",
+        "aiEnriched": false,
+        "riskScore": 56,
+        "tags": [
+          "ai",
+          "rag",
+          "search",
+          "vector"
+        ],
+        "nodeArchetype": "hub"
+      },
+      {
+        "id": "01-AI-Engineering/03-Agent-Workflow",
+        "zoneId": "zone:01-AI-Engineering",
+        "title": "Agent Workflow",
+        "shortTitle": "Agent Workflow",
+        "folderPath": "01-AI-Engineering/03-Agent-Workflow",
+        "entryFile": "01-AI-Engineering/03-Agent-Workflow/00-Overview.md",
+        "relatedFiles": [
+          {
+            "label": "00-Overview",
+            "path": "01-AI-Engineering/03-Agent-Workflow/00-Overview.md",
+            "role": "overview"
+          },
+          {
+            "label": "02-Tasks",
+            "path": "01-AI-Engineering/03-Agent-Workflow/02-Tasks.md",
+            "role": "tasks"
+          }
+        ],
+        "nodeKind": "project",
+        "status": "p0",
+        "priority": "P0",
+        "skillKey": "id:ai-agent-workflow",
+        "skillLit": true,
+        "skillName": "Agent编排",
+        "skillGroup": "编排与评测",
+        "briefIntro": "状态机驱动的多阶段智能体编排引擎，支持人机确认与回放审计",
+        "quickUsage": "在配置文件声明 DAG 节点后运行 workflow run --dry-run 预览轨迹",
+        "nextAction": "落地多阶段工具调用超时熔断与幂等重试护栏",
+        "tasks": [
+          {
+            "text": "落地多阶段工具调用超时熔断与幂等重试护栏",
+            "priority": "P0",
+            "done": false,
+            "filePath": "01-AI-Engineering/03-Agent-Workflow/00-Overview.md",
+            "line": 39
+          },
+          {
+            "text": "增加并发扇出任务的成本预算上限告警",
+            "priority": "P1",
+            "done": false,
+            "filePath": "01-AI-Engineering/03-Agent-Workflow/00-Overview.md",
+            "line": 40
+          },
+          {
+            "text": "补充并行扇出子任务失败聚合策略",
+            "priority": "P1",
+            "done": false,
+            "filePath": "01-AI-Engineering/03-Agent-Workflow/02-Tasks.md",
+            "line": 12
+          },
+          {
+            "text": "验证长链路工具超时后状态机回滚与幂等恢复语义",
+            "priority": "P0",
+            "done": false,
+            "inferred": true,
+            "filePath": "01-AI-Engineering/03-Agent-Workflow/02-Tasks.md",
+            "line": 8
+          },
+          {
+            "text": "完成轨迹 JSONL 离线回放查看器",
+            "priority": "none",
+            "done": true,
+            "filePath": "01-AI-Engineering/03-Agent-Workflow/00-Overview.md",
+            "line": 41
+          },
+          {
+            "text": "输出结构化回放时间线 JSON 协议",
+            "priority": "none",
+            "done": true,
+            "filePath": "01-AI-Engineering/03-Agent-Workflow/02-Tasks.md",
+            "line": 13
+          }
+        ],
+        "openTaskCount": 3,
+        "p0TaskCount": 1,
+        "wordCount": 261,
+        "fileSizeBytes": 2046,
+        "updatedAt": "2026-04-12",
+        "isNew": false,
+        "intents": [
+          "ai-engineering"
+        ],
+        "webLinks": [],
+        "obsidianLinks": [],
+        "contentHash": "888fca72be0aeffc415f0dd54faffc004b3bfd5e3bf6ee4436080bc93817d1b6",
+        "aiEnriched": false,
+        "riskScore": 60,
+        "tags": [
+          "ai",
+          "agent",
+          "workflow",
+          "orchestration"
+        ],
+        "nodeArchetype": "hub"
+      },
+      {
+        "id": "01-AI-Engineering/04-Eval-Bench",
+        "zoneId": "zone:01-AI-Engineering",
+        "title": "Eval Bench",
+        "shortTitle": "Eval Bench",
+        "folderPath": "01-AI-Engineering/04-Eval-Bench",
+        "entryFile": "01-AI-Engineering/04-Eval-Bench/00-Overview.md",
+        "relatedFiles": [
+          {
+            "label": "00-Overview",
+            "path": "01-AI-Engineering/04-Eval-Bench/00-Overview.md",
+            "role": "overview"
+          }
+        ],
+        "nodeKind": "project",
+        "status": "dry_run",
+        "priority": "P1",
+        "skillKey": "id:ai-eval-bench",
+        "skillLit": false,
+        "skillName": "Eval评测",
+        "skillGroup": "编排与评测",
+        "briefIntro": "自动化离线评测基准，覆盖准确率、格式合规率与延迟分布",
+        "quickUsage": "执行 eval-bench run --suite golden 生成 Markdown 对比报告",
+        "nextAction": "冻结 60 条黄金回归样本并接入 CI 门禁",
+        "tasks": [
+          {
+            "text": "冻结 60 条黄金回归样本并接入 CI 门禁",
+            "priority": "P1",
+            "done": false,
+            "filePath": "01-AI-Engineering/04-Eval-Bench/00-Overview.md",
+            "line": 38
+          },
+          {
+            "text": "支持按失败归因自动聚类并输出 Markdown 摘要",
+            "priority": "P2",
+            "done": false,
+            "filePath": "01-AI-Engineering/04-Eval-Bench/00-Overview.md",
+            "line": 39
+          }
+        ],
+        "openTaskCount": 2,
+        "p0TaskCount": 0,
+        "wordCount": 171,
+        "fileSizeBytes": 1452,
+        "updatedAt": "2026-04-06",
+        "isNew": false,
+        "intents": [
+          "ai-engineering"
+        ],
+        "webLinks": [],
+        "obsidianLinks": [],
+        "contentHash": "e2e1d7cb6c27555540ab6fd22fa370a06724391ce629591fe698a18e26a12339",
+        "aiEnriched": false,
+        "riskScore": 40,
+        "tags": [
+          "ai",
+          "eval",
+          "benchmark",
+          "quality"
+        ],
+        "nodeArchetype": "tower"
+      },
+      {
+        "id": "02-Frontend-Craft/01-Design-System",
+        "zoneId": "zone:02-Frontend-Craft",
+        "title": "Design System",
+        "shortTitle": "Design System",
+        "folderPath": "02-Frontend-Craft/01-Design-System",
+        "entryFile": "02-Frontend-Craft/01-Design-System/00-Overview.md",
+        "relatedFiles": [
+          {
+            "label": "00-Overview",
+            "path": "02-Frontend-Craft/01-Design-System/00-Overview.md",
+            "role": "overview"
+          }
+        ],
+        "nodeKind": "project",
+        "status": "evergreen",
+        "priority": "P1",
+        "skillKey": "id:fe-design-system",
+        "skillLit": true,
+        "skillName": "设计体系",
+        "skillGroup": "界面与规范",
+        "briefIntro": "语义暗黑配色令牌、可访问组件原语与跨视图一致设计语言",
+        "quickUsage": "引入 themeTokens.ts 并在根节点声明 data-atlas-theme 切换皮肤",
+        "nextAction": "补充高对比度无障碍焦点环规范与暗金主题色板文档",
+        "tasks": [
+          {
+            "text": "补充高对比度无障碍焦点环规范与暗金主题色板文档",
+            "priority": "P1",
+            "done": false,
+            "filePath": "02-Frontend-Craft/01-Design-System/00-Overview.md",
+            "line": 40
+          },
+          {
+            "text": "完成 6 套核心语义色板与容器查询断点",
+            "priority": "none",
+            "done": true,
+            "filePath": "02-Frontend-Craft/01-Design-System/00-Overview.md",
+            "line": 39
+          }
+        ],
+        "openTaskCount": 1,
+        "p0TaskCount": 0,
+        "wordCount": 161,
+        "fileSizeBytes": 1452,
+        "updatedAt": "2026-04-09",
+        "isNew": false,
+        "intents": [
+          "frontend-viz"
+        ],
+        "webLinks": [
+          {
+            "label": "Design Tokens",
+            "url": "https://design.atlas-demo.example/"
+          }
+        ],
+        "obsidianLinks": [],
+        "contentHash": "b1eb2c2ab5167aa7cafdac17a20f1bf418fde4cfc87e0aaa5c3545fcf7179f3b",
+        "aiEnriched": false,
+        "riskScore": 24,
+        "tags": [
+          "frontend",
+          "design-system",
+          "tokens",
+          "css"
+        ],
+        "nodeArchetype": "workshop"
+      },
+      {
+        "id": "02-Frontend-Craft/02-ThreeJS-Canvas",
+        "zoneId": "zone:02-Frontend-Craft",
+        "title": "ThreeJS Canvas",
+        "shortTitle": "ThreeJS Canvas",
+        "folderPath": "02-Frontend-Craft/02-ThreeJS-Canvas",
+        "entryFile": "02-Frontend-Craft/02-ThreeJS-Canvas/00-Overview.md",
+        "relatedFiles": [
+          {
+            "label": "00-Overview",
+            "path": "02-Frontend-Craft/02-ThreeJS-Canvas/00-Overview.md",
+            "role": "overview"
+          },
+          {
+            "label": "02-Tasks",
+            "path": "02-Frontend-Craft/02-ThreeJS-Canvas/02-Tasks.md",
+            "role": "tasks"
+          }
+        ],
+        "nodeKind": "project",
+        "status": "p0",
+        "priority": "P0",
+        "skillKey": "id:fe-threejs-canvas",
+        "skillLit": true,
+        "skillName": "3D画布",
+        "skillGroup": "图形与性能",
+        "briefIntro": "GPU 实例化合批 3D 浮岛城市渲染器，含海洋 Shader 与四维交通流",
+        "quickUsage": "传入 islands.config.json 与静态快照即可一键构建 3D 知识群岛",
+        "nextAction": "验证移动端触控双指缩放阻尼与 WebGL 丢失自动兜底",
+        "tasks": [
+          {
+            "text": "验证移动端触控双指缩放阻尼与 WebGL 丢失自动兜底",
+            "priority": "P1",
+            "done": false,
+            "filePath": "02-Frontend-Craft/02-ThreeJS-Canvas/00-Overview.md",
+            "line": 42
+          },
+          {
+            "text": "优化 3D 城中超长项目名自动省略与悬停气泡对齐",
+            "priority": "P1",
+            "done": false,
+            "filePath": "02-Frontend-Craft/02-ThreeJS-Canvas/02-Tasks.md",
+            "line": 9
+          },
+          {
+            "text": "增加键盘方向键与快捷键漫游提示",
+            "priority": "P2",
+            "done": false,
+            "filePath": "02-Frontend-Craft/02-ThreeJS-Canvas/00-Overview.md",
+            "line": 43
+          },
+          {
+            "text": "完成四维交通（公路/高铁/海运/空运）动态实例动画",
+            "priority": "none",
+            "done": true,
+            "filePath": "02-Frontend-Craft/02-ThreeJS-Canvas/00-Overview.md",
+            "line": 41
+          },
+          {
+            "text": "完成海洋水面 Shader 与同心环岛屿护坡合批",
+            "priority": "none",
+            "done": true,
+            "filePath": "02-Frontend-Craft/02-ThreeJS-Canvas/02-Tasks.md",
+            "line": 10
+          },
+          {
+            "text": "补齐 WebGL 上下文丢失 2.5D 等距兜底图",
+            "priority": "none",
+            "done": true,
+            "filePath": "02-Frontend-Craft/02-ThreeJS-Canvas/02-Tasks.md",
+            "line": 11
+          }
+        ],
+        "openTaskCount": 3,
+        "p0TaskCount": 0,
+        "wordCount": 285,
+        "fileSizeBytes": 1981,
+        "updatedAt": "2026-04-12",
+        "isNew": false,
+        "intents": [
+          "frontend-viz"
+        ],
+        "webLinks": [
+          {
+            "label": "3D City Preview",
+            "url": "http://localhost:4173/?mode=codecity",
+            "port": 4173
+          }
+        ],
+        "obsidianLinks": [],
+        "contentHash": "b88d93a3b30f798140ddb5fb580ca4790cf74394fb76083e5869f99ec8a1aaab",
+        "aiEnriched": false,
+        "riskScore": 42,
+        "tags": [
+          "frontend",
+          "threejs",
+          "webgl",
+          "visualization"
+        ],
+        "nodeArchetype": "workshop"
+      },
+      {
+        "id": "02-Frontend-Craft/03-Perf-Profiling",
+        "zoneId": "zone:02-Frontend-Craft",
+        "title": "Perf Profiling",
+        "shortTitle": "Perf Profiling",
+        "folderPath": "02-Frontend-Craft/03-Perf-Profiling",
+        "entryFile": "02-Frontend-Craft/03-Perf-Profiling/00-Overview.md",
+        "relatedFiles": [
+          {
+            "label": "00-Overview",
+            "path": "02-Frontend-Craft/03-Perf-Profiling/00-Overview.md",
+            "role": "overview"
+          }
+        ],
+        "nodeKind": "project",
+        "status": "active",
+        "priority": "P2",
+        "skillKey": "id:fe-perf-profiling",
+        "skillLit": false,
+        "skillName": "性能剖析",
+        "skillGroup": "图形与性能",
+        "briefIntro": "前端渲染帧率、首屏包体与 SVG/WebGL 内存占用基准分析",
+        "quickUsage": "启动 vite build 后运行包体分析与 headless FPS 采样脚本",
+        "nextAction": "补充低端集成显卡 WebGL 阴影贴图分辨率自适应策略",
+        "tasks": [
+          {
+            "text": "补充低端集成显卡 WebGL 阴影贴图分辨率自适应策略",
+            "priority": "P2",
+            "done": false,
+            "filePath": "02-Frontend-Craft/03-Perf-Profiling/00-Overview.md",
+            "line": 35
+          },
+          {
+            "text": "验证 React 懒加载拆分 Three.js 独立 Chunk",
+            "priority": "none",
+            "done": true,
+            "filePath": "02-Frontend-Craft/03-Perf-Profiling/00-Overview.md",
+            "line": 36
+          }
+        ],
+        "openTaskCount": 1,
+        "p0TaskCount": 0,
+        "wordCount": 136,
+        "fileSizeBytes": 1375,
+        "updatedAt": "2026-04-08",
+        "isNew": false,
+        "intents": [
+          "frontend-viz"
+        ],
+        "webLinks": [],
+        "obsidianLinks": [],
+        "contentHash": "6fc66fbc36ea2704e0a0c4a4ca0956de568ee560fa51a47ff4d4d3c364b24223",
+        "aiEnriched": false,
+        "riskScore": 16,
+        "tags": [
+          "frontend",
+          "performance",
+          "webgl",
+          "profiling"
+        ],
+        "nodeArchetype": "tower"
+      },
+      {
+        "id": "03-Backend-Services/01-API-Gateway",
+        "zoneId": "zone:03-Backend-Services",
+        "title": "API Gateway",
+        "shortTitle": "API Gateway",
+        "folderPath": "03-Backend-Services/01-API-Gateway",
+        "entryFile": "03-Backend-Services/01-API-Gateway/00-Overview.md",
+        "relatedFiles": [
+          {
+            "label": "00-Overview",
+            "path": "03-Backend-Services/01-API-Gateway/00-Overview.md",
+            "role": "overview"
+          }
+        ],
+        "nodeKind": "project",
+        "status": "p0",
+        "priority": "P0",
+        "skillKey": "id:be-api-gateway",
+        "skillLit": true,
+        "skillName": "API网关",
+        "skillGroup": "接入与通信",
+        "briefIntro": "统一入口反向代理、鉴权中间件与多版本 API 路由分发层",
+        "quickUsage": "在 routes.yaml 声明上游路径前缀并执行 gateway validate 校验",
+        "nextAction": "上线按路由维度的细粒度令牌桶限流策略",
+        "tasks": [
+          {
+            "text": "上线按路由维度的细粒度令牌桶限流策略",
+            "priority": "P1",
+            "done": false,
+            "filePath": "03-Backend-Services/01-API-Gateway/00-Overview.md",
+            "line": 43
+          },
+          {
+            "text": "完成零停机热加载路由配置校验",
+            "priority": "none",
+            "done": true,
+            "filePath": "03-Backend-Services/01-API-Gateway/00-Overview.md",
+            "line": 42
+          }
+        ],
+        "openTaskCount": 1,
+        "p0TaskCount": 0,
+        "wordCount": 169,
+        "fileSizeBytes": 1605,
+        "updatedAt": "2026-04-11",
+        "isNew": false,
+        "intents": [
+          "backend-platform"
+        ],
+        "webLinks": [
+          {
+            "label": "Gateway Health",
+            "url": "https://gateway.atlas-demo.example/health"
+          }
+        ],
+        "obsidianLinks": [],
+        "contentHash": "5ba82f3eb3e4f083321bbdc5b80bcd648222d82037aca655cc222083df72ee51",
+        "aiEnriched": false,
+        "riskScore": 34,
+        "tags": [
+          "backend",
+          "gateway",
+          "api",
+          "routing"
+        ],
+        "nodeArchetype": "relay"
+      },
+      {
+        "id": "03-Backend-Services/02-Event-Queue",
+        "zoneId": "zone:03-Backend-Services",
+        "title": "Event Queue",
+        "shortTitle": "Event Queue",
+        "folderPath": "03-Backend-Services/02-Event-Queue",
+        "entryFile": "03-Backend-Services/02-Event-Queue/00-Overview.md",
+        "relatedFiles": [
+          {
+            "label": "00-Overview",
+            "path": "03-Backend-Services/02-Event-Queue/00-Overview.md",
+            "role": "overview"
+          }
+        ],
+        "nodeKind": "project",
+        "status": "active",
+        "priority": "P1",
+        "skillKey": "id:be-event-queue",
+        "skillLit": true,
+        "skillName": "事件队列",
+        "skillGroup": "接入与通信",
+        "briefIntro": "可靠异步事件总线与消费者组管理，支撑解耦任务削峰填谷",
+        "quickUsage": "使用 queue-cli inspect --topic digest.jobs 查看消费积压与重试计数",
+        "nextAction": "增加死信队列按主题重放与积压水位告警阈值",
+        "tasks": [
+          {
+            "text": "增加死信队列按主题重放与积压水位告警阈值",
+            "priority": "P1",
+            "done": false,
+            "filePath": "03-Backend-Services/02-Event-Queue/00-Overview.md",
+            "line": 38
+          },
+          {
+            "text": "实现幂等消费去重键与优雅停机排空",
+            "priority": "none",
+            "done": true,
+            "filePath": "03-Backend-Services/02-Event-Queue/00-Overview.md",
+            "line": 39
+          }
+        ],
+        "openTaskCount": 1,
+        "p0TaskCount": 0,
+        "wordCount": 151,
+        "fileSizeBytes": 1563,
+        "updatedAt": "2026-04-10",
+        "isNew": false,
+        "intents": [
+          "backend-platform"
+        ],
+        "webLinks": [],
+        "obsidianLinks": [],
+        "contentHash": "159cfad54404530fd12e13e73d91cabdb7ae04499aa799a07d5ca3ea107be8ca",
+        "aiEnriched": false,
+        "riskScore": 24,
+        "tags": [
+          "backend",
+          "queue",
+          "async",
+          "events"
+        ],
+        "nodeArchetype": "forge"
+      },
+      {
+        "id": "03-Backend-Services/03-Observability",
+        "zoneId": "zone:03-Backend-Services",
+        "title": "Observability",
+        "shortTitle": "Observability",
+        "folderPath": "03-Backend-Services/03-Observability",
+        "entryFile": "03-Backend-Services/03-Observability/00-Overview.md",
+        "relatedFiles": [
+          {
+            "label": "00-Overview",
+            "path": "03-Backend-Services/03-Observability/00-Overview.md",
+            "role": "overview"
+          }
+        ],
+        "nodeKind": "project",
+        "status": "p0",
+        "priority": "P0",
+        "skillKey": "id:be-observability",
+        "skillLit": true,
+        "skillName": "可观测性",
+        "skillGroup": "观测与缓存",
+        "briefIntro": "统一 Metrics、Logs、Traces 可观测性中枢与告警分诊面板",
+        "quickUsage": "打开仪表盘按 service 与 trace_id 定位端到端延迟瓶颈",
+        "nextAction": "校准跨服务链路采样率并演练 P0 告警降噪合并规则",
+        "tasks": [
+          {
+            "text": "校准跨服务链路采样率并演练 P0 告警降噪合并规则",
+            "priority": "P0",
+            "done": false,
+            "filePath": "03-Backend-Services/03-Observability/00-Overview.md",
+            "line": 40
+          },
+          {
+            "text": "补齐错误预算燃尽率周报自动导出",
+            "priority": "P1",
+            "done": false,
+            "filePath": "03-Backend-Services/03-Observability/00-Overview.md",
+            "line": 41
+          },
+          {
+            "text": "完成 OpenTelemetry 上下文跨队列透传",
+            "priority": "none",
+            "done": true,
+            "filePath": "03-Backend-Services/03-Observability/00-Overview.md",
+            "line": 42
+          }
+        ],
+        "openTaskCount": 2,
+        "p0TaskCount": 1,
+        "wordCount": 155,
+        "fileSizeBytes": 1646,
+        "updatedAt": "2026-04-12",
+        "isNew": false,
+        "intents": [
+          "backend-platform",
+          "dev-productivity"
+        ],
+        "webLinks": [
+          {
+            "label": "Telemetry Console",
+            "url": "https://telemetry.atlas-demo.example/"
+          }
+        ],
+        "obsidianLinks": [],
+        "contentHash": "235d5500f77f93a1a765c90518303cd0d6c44befd908200f816e1469b2b7a1b4",
+        "aiEnriched": false,
+        "riskScore": 56,
+        "tags": [
+          "backend",
+          "observability",
+          "metrics",
+          "tracing",
+          "alerts"
+        ],
+        "nodeArchetype": "tower"
+      },
+      {
+        "id": "03-Backend-Services/04-Cache-Layer",
+        "zoneId": "zone:03-Backend-Services",
+        "title": "Cache Layer",
+        "shortTitle": "Cache Layer",
+        "folderPath": "03-Backend-Services/04-Cache-Layer",
+        "entryFile": "03-Backend-Services/04-Cache-Layer/00-Overview.md",
+        "relatedFiles": [
+          {
+            "label": "00-Overview",
+            "path": "03-Backend-Services/04-Cache-Layer/00-Overview.md",
+            "role": "overview"
+          }
+        ],
+        "nodeKind": "project",
+        "status": "evergreen",
+        "priority": "P2",
+        "skillKey": "id:be-cache-layer",
+        "skillLit": false,
+        "skillName": "缓存层",
+        "skillGroup": "观测与缓存",
+        "briefIntro": "多级内存与分布式缓存层，降低热点查询延迟并保护下游存储",
+        "quickUsage": "按命名空间设置 TTL 与版本前缀，发布时通过键版本平滑失效",
+        "nextAction": "补充热点 Key 自动探测与单飞防击穿统计报表",
+        "tasks": [
+          {
+            "text": "补充热点 Key 自动探测与单飞防击穿统计报表",
+            "priority": "P2",
+            "done": false,
+            "filePath": "03-Backend-Services/04-Cache-Layer/00-Overview.md",
+            "line": 35
+          },
+          {
+            "text": "完成键前缀灰度失效与降级直通开关",
+            "priority": "none",
+            "done": true,
+            "filePath": "03-Backend-Services/04-Cache-Layer/00-Overview.md",
+            "line": 36
+          }
+        ],
+        "openTaskCount": 1,
+        "p0TaskCount": 0,
+        "wordCount": 129,
+        "fileSizeBytes": 1339,
+        "updatedAt": "2026-04-07",
+        "isNew": false,
+        "intents": [
+          "backend-platform",
+          "frontend-viz"
+        ],
+        "webLinks": [],
+        "obsidianLinks": [],
+        "contentHash": "79cd46a8bbe110676b7cfc085e7e52ae6823f20c7e0f604c788f31e62dd1b608",
+        "aiEnriched": false,
+        "riskScore": 16,
+        "tags": [
+          "backend",
+          "cache",
+          "performance"
+        ],
+        "nodeArchetype": "workshop"
+      },
+      {
+        "id": "04-Knowledge-Ops/01-Obsidian-Templates",
+        "zoneId": "zone:04-Knowledge-Ops",
+        "title": "Obsidian Templates",
+        "shortTitle": "Obsidian Templates",
+        "folderPath": "04-Knowledge-Ops/01-Obsidian-Templates",
+        "entryFile": "04-Knowledge-Ops/01-Obsidian-Templates/00-Overview.md",
+        "relatedFiles": [
+          {
+            "label": "00-Overview",
+            "path": "04-Knowledge-Ops/01-Obsidian-Templates/00-Overview.md",
+            "role": "overview"
+          }
+        ],
+        "nodeKind": "project",
+        "status": "evergreen",
+        "priority": "P2",
+        "skillKey": "id:ko-obsidian-templates",
+        "skillLit": true,
+        "skillName": "笔记模板",
+        "skillGroup": "沉淀与索引",
+        "briefIntro": "统一两层目录约定、YAML Frontmatter 模板与双轨任务标记规范",
+        "quickUsage": "新建项目目录时复制 00-Overview.md 模板并填写 status/priority/map_flows",
+        "nextAction": "增加多语种双语 Frontmatter 字段速查样例",
+        "tasks": [
+          {
+            "text": "增加多语种双语 Frontmatter 字段速查样例",
+            "priority": "P2",
+            "done": false,
+            "filePath": "04-Knowledge-Ops/01-Obsidian-Templates/00-Overview.md",
+            "line": 38
+          },
+          {
+            "text": "发布 frontmatter-spec.md 字段参考手册",
+            "priority": "none",
+            "done": true,
+            "filePath": "04-Knowledge-Ops/01-Obsidian-Templates/00-Overview.md",
+            "line": 37
+          }
+        ],
+        "openTaskCount": 1,
+        "p0TaskCount": 0,
+        "wordCount": 137,
+        "fileSizeBytes": 1535,
+        "updatedAt": "2026-04-08",
+        "isNew": false,
+        "intents": [
+          "knowledge-ops"
+        ],
+        "webLinks": [],
+        "obsidianLinks": [],
+        "contentHash": "86b3d6bb09a1b5a129c9245892321e3f417a8e0dfa3797e00ee8e5ca8013a0d6",
+        "aiEnriched": false,
+        "riskScore": 16,
+        "tags": [
+          "obsidian",
+          "templates",
+          "yaml",
+          "knowledge"
+        ],
+        "nodeArchetype": "library"
+      },
+      {
+        "id": "04-Knowledge-Ops/02-Auto-Digest",
+        "zoneId": "zone:04-Knowledge-Ops",
+        "title": "Auto Digest",
+        "shortTitle": "Auto Digest",
+        "folderPath": "04-Knowledge-Ops/02-Auto-Digest",
+        "entryFile": "04-Knowledge-Ops/02-Auto-Digest/00-Overview.md",
+        "relatedFiles": [
+          {
+            "label": "00-Overview",
+            "path": "04-Knowledge-Ops/02-Auto-Digest/00-Overview.md",
+            "role": "overview"
+          }
+        ],
+        "nodeKind": "project",
+        "status": "active",
+        "priority": "P1",
+        "skillKey": "id:ko-auto-digest",
+        "skillLit": false,
+        "skillName": "自动摘要",
+        "skillGroup": "沉淀与索引",
+        "briefIntro": "基于内容哈希的增量笔记摘要、待办提炼与周报归档流水线",
+        "quickUsage": "运行 node scripts/scan-vault.mjs 编译增量知识快照与摘要清单",
+        "nextAction": "为长文档增量摘要接入内容哈希跳过策略降低重复开销",
+        "tasks": [
+          {
+            "text": "为长文档增量摘要接入内容哈希跳过策略降低重复开销",
+            "priority": "P1",
+            "done": false,
+            "filePath": "04-Knowledge-Ops/02-Auto-Digest/00-Overview.md",
+            "line": 38
+          },
+          {
+            "text": "支持按项目维度导出周度变更卡片",
+            "priority": "P2",
+            "done": false,
+            "filePath": "04-Knowledge-Ops/02-Auto-Digest/00-Overview.md",
+            "line": 39
+          }
+        ],
+        "openTaskCount": 2,
+        "p0TaskCount": 0,
+        "wordCount": 158,
+        "fileSizeBytes": 1532,
+        "updatedAt": "2026-04-11",
+        "isNew": false,
+        "intents": [
+          "knowledge-ops",
+          "dev-productivity"
+        ],
+        "webLinks": [],
+        "obsidianLinks": [],
+        "contentHash": "cbe961eefe5f71e6e61762d0c0f4aea86a9cfd5e4b85c8a5227e38e2c60481fc",
+        "aiEnriched": false,
+        "riskScore": 28,
+        "tags": [
+          "knowledge",
+          "digest",
+          "summary",
+          "automation"
+        ],
+        "nodeArchetype": "library"
+      },
+      {
+        "id": "04-Knowledge-Ops/03-Static-Docs",
+        "zoneId": "zone:04-Knowledge-Ops",
+        "title": "Static Docs",
+        "shortTitle": "Static Docs",
+        "folderPath": "04-Knowledge-Ops/03-Static-Docs",
+        "entryFile": "04-Knowledge-Ops/03-Static-Docs/00-Overview.md",
+        "relatedFiles": [
+          {
+            "label": "00-Overview",
+            "path": "04-Knowledge-Ops/03-Static-Docs/00-Overview.md",
+            "role": "overview"
+          }
+        ],
+        "nodeKind": "project",
+        "status": "evergreen",
+        "priority": "P1",
+        "skillKey": "id:ko-static-docs",
+        "skillLit": true,
+        "skillName": "静态文档",
+        "skillGroup": "发布与展示",
+        "briefIntro": "脱敏静态知识站点与交互式 Vault Atlas 图谱打包发布体系",
+        "quickUsage": "执行 npm run scan && npm run build 输出纯静态单页预览站点",
+        "nextAction": "补充静态构建产物零外链断链自检步骤",
+        "tasks": [
+          {
+            "text": "补充静态构建产物零外链断链自检步骤",
+            "priority": "P1",
+            "done": false,
+            "filePath": "04-Knowledge-Ops/03-Static-Docs/00-Overview.md",
+            "line": 42
+          },
+          {
+            "text": "完成 Vite 单页构建与静态 demo-bundle.json 内联加载",
+            "priority": "none",
+            "done": true,
+            "filePath": "04-Knowledge-Ops/03-Static-Docs/00-Overview.md",
+            "line": 41
+          }
+        ],
+        "openTaskCount": 1,
+        "p0TaskCount": 0,
+        "wordCount": 156,
+        "fileSizeBytes": 1509,
+        "updatedAt": "2026-04-12",
+        "isNew": false,
+        "intents": [
+          "knowledge-ops"
+        ],
+        "webLinks": [
+          {
+            "label": "Atlas Docs",
+            "url": "https://docs.atlas-demo.example/"
+          }
+        ],
+        "obsidianLinks": [],
+        "contentHash": "622ec0db50760ab057e03e3c92415d58f447a02fd203a81be936caa30e9f0225",
+        "aiEnriched": false,
+        "riskScore": 24,
+        "tags": [
+          "docs",
+          "static-site",
+          "publish",
+          "atlas"
+        ],
+        "nodeArchetype": "library"
+      },
+      {
+        "id": "05-Dev-Productivity/01-CLI-Toolkit",
+        "zoneId": "zone:05-Dev-Productivity",
+        "title": "CLI Toolkit",
+        "shortTitle": "CLI Toolkit",
+        "folderPath": "05-Dev-Productivity/01-CLI-Toolkit",
+        "entryFile": "05-Dev-Productivity/01-CLI-Toolkit/00-Overview.md",
+        "relatedFiles": [
+          {
+            "label": "00-Overview",
+            "path": "05-Dev-Productivity/01-CLI-Toolkit/00-Overview.md",
+            "role": "overview"
+          }
+        ],
+        "nodeKind": "project",
+        "status": "evergreen",
+        "priority": "P1",
+        "skillKey": "id:dev-cli-toolkit",
+        "skillLit": true,
+        "skillName": "CLI工具箱",
+        "skillGroup": "工具与流水线",
+        "briefIntro": "面向开发者的统一命令行脚手架，覆盖笔记扫描、校验与本地预览",
+        "quickUsage": "执行 npm run scan -- --vault ./my-vault 编译自定义笔记库快照",
+        "nextAction": "为 scan-vault 命令新增 --watch 监听自动重编开关",
+        "tasks": [
+          {
+            "text": "为 scan-vault 命令新增 --watch 监听自动重编开关",
+            "priority": "P1",
+            "done": false,
+            "filePath": "05-Dev-Productivity/01-CLI-Toolkit/00-Overview.md",
+            "line": 37
+          },
+          {
+            "text": "支持 --vault / --islands / --out 命令行参数自定义",
+            "priority": "none",
+            "done": true,
+            "filePath": "05-Dev-Productivity/01-CLI-Toolkit/00-Overview.md",
+            "line": 36
+          }
+        ],
+        "openTaskCount": 1,
+        "p0TaskCount": 0,
+        "wordCount": 140,
+        "fileSizeBytes": 1417,
+        "updatedAt": "2026-04-09",
+        "isNew": false,
+        "intents": [
+          "dev-productivity",
+          "knowledge-ops"
+        ],
+        "webLinks": [],
+        "obsidianLinks": [],
+        "contentHash": "ecd4970b23d018345ed716d53e32f015ff455cca94754a8ab95c2ed5fdc086d4",
+        "aiEnriched": false,
+        "riskScore": 24,
+        "tags": [
+          "cli",
+          "tooling",
+          "dx",
+          "scanner"
+        ],
+        "nodeArchetype": "forge"
+      },
+      {
+        "id": "05-Dev-Productivity/02-CI-Automation",
+        "zoneId": "zone:05-Dev-Productivity",
+        "title": "CI Automation",
+        "shortTitle": "CI Automation",
+        "folderPath": "05-Dev-Productivity/02-CI-Automation",
+        "entryFile": "05-Dev-Productivity/02-CI-Automation/00-Overview.md",
+        "relatedFiles": [
+          {
+            "label": "00-Overview",
+            "path": "05-Dev-Productivity/02-CI-Automation/00-Overview.md",
+            "role": "overview"
+          }
+        ],
+        "nodeKind": "project",
+        "status": "p0",
+        "priority": "P0",
+        "skillKey": "id:dev-ci-automation",
+        "skillLit": true,
+        "skillName": "CI自动化",
+        "skillGroup": "工具与流水线",
+        "briefIntro": "自动化类型检查、构建验证、零泄密扫描与静态预览流水线",
+        "quickUsage": "在提交前运行 npm run check:leak && npm run build 完成本地门禁自检",
+        "nextAction": "接入无头浏览器首屏渲染冒烟测试与控制台零报错门禁",
+        "tasks": [
+          {
+            "text": "接入无头浏览器首屏渲染冒烟测试与控制台零报错门禁",
+            "priority": "P0",
+            "done": false,
+            "filePath": "05-Dev-Productivity/02-CI-Automation/00-Overview.md",
+            "line": 38
+          },
+          {
+            "text": "完成零泄密正则扫描脚本并集成到 npm scripts",
+            "priority": "none",
+            "done": true,
+            "filePath": "05-Dev-Productivity/02-CI-Automation/00-Overview.md",
+            "line": 39
+          }
+        ],
+        "openTaskCount": 1,
+        "p0TaskCount": 1,
+        "wordCount": 174,
+        "fileSizeBytes": 1661,
+        "updatedAt": "2026-04-12",
+        "isNew": false,
+        "intents": [
+          "dev-productivity"
+        ],
+        "webLinks": [],
+        "obsidianLinks": [],
+        "contentHash": "520828ccd5e4bfac280d21a0c8f74e07491d0ea426cd0a7d551323b7cc53b762",
+        "aiEnriched": false,
+        "riskScore": 52,
+        "tags": [
+          "ci",
+          "automation",
+          "security",
+          "quality"
+        ],
+        "nodeArchetype": "forge"
+      },
+      {
+        "id": "05-Dev-Productivity/03-Local-Sandbox",
+        "zoneId": "zone:05-Dev-Productivity",
+        "title": "Local Sandbox",
+        "shortTitle": "Local Sandbox",
+        "folderPath": "05-Dev-Productivity/03-Local-Sandbox",
+        "entryFile": "05-Dev-Productivity/03-Local-Sandbox/00-Overview.md",
+        "relatedFiles": [
+          {
+            "label": "00-Overview",
+            "path": "05-Dev-Productivity/03-Local-Sandbox/00-Overview.md",
+            "role": "overview"
+          }
+        ],
+        "nodeKind": "project",
+        "status": "dry_run",
+        "priority": "P2",
+        "skillKey": "id:dev-local-sandbox",
+        "skillLit": false,
+        "skillName": "本地沙箱",
+        "skillGroup": "沙箱与复现",
+        "briefIntro": "可复现本地隔离开发沙箱，一键验证冷启动与端到端联调",
+        "quickUsage": "复制 .env.example 后执行 sandbox up 启动无状态本地测试环境",
+        "nextAction": "补充跨平台冷启动环境变量模板与容器资源限额说明",
+        "tasks": [
+          {
+            "text": "补充跨平台冷启动环境变量模板与容器资源限额说明",
+            "priority": "P2",
+            "done": false,
+            "filePath": "05-Dev-Productivity/03-Local-Sandbox/00-Overview.md",
+            "line": 39
+          },
+          {
+            "text": "完成临时目录自动回收与只读挂载保护",
+            "priority": "none",
+            "done": true,
+            "filePath": "05-Dev-Productivity/03-Local-Sandbox/00-Overview.md",
+            "line": 40
+          }
+        ],
+        "openTaskCount": 1,
+        "p0TaskCount": 0,
+        "wordCount": 163,
+        "fileSizeBytes": 1482,
+        "updatedAt": "2026-04-05",
+        "isNew": false,
+        "intents": [
+          "dev-productivity"
+        ],
+        "webLinks": [],
+        "obsidianLinks": [],
+        "contentHash": "6aec846f1f1adedf6720005166c6779437e125f729edc9be82edb7ab19211488",
+        "aiEnriched": false,
+        "riskScore": 28,
+        "tags": [
+          "sandbox",
+          "local-dev",
+          "reproducibility"
+        ],
+        "nodeArchetype": "forge"
+      }
+    ],
+    "edges": [
+      {
+        "id": "e:1",
+        "source": "01-AI-Engineering/01-Prompt-Lab",
+        "target": "01-AI-Engineering/04-Eval-Bench",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:2",
+        "source": "01-AI-Engineering/01-Prompt-Lab",
+        "target": "01-AI-Engineering/03-Agent-Workflow",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:3",
+        "source": "01-AI-Engineering/01-Prompt-Lab",
+        "target": "04-Knowledge-Ops/02-Auto-Digest",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:4",
+        "source": "01-AI-Engineering/01-Prompt-Lab",
+        "target": "01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:5",
+        "source": "01-AI-Engineering/01-Prompt-Lab",
+        "target": "01-AI-Engineering/04-Eval-Bench",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:6",
+        "source": "01-AI-Engineering/01-Prompt-Lab",
+        "target": "01-AI-Engineering/03-Agent-Workflow",
+        "kind": "flow",
+        "label": "模板规范与系统提示",
+        "weight": 4
+      },
+      {
+        "id": "e:7",
+        "source": "01-AI-Engineering/01-Prompt-Lab",
+        "target": "01-AI-Engineering/04-Eval-Bench",
+        "kind": "flow",
+        "label": "提示词版本快照",
+        "weight": 4
+      },
+      {
+        "id": "e:8",
+        "source": "01-AI-Engineering/02-RAG-Pipeline",
+        "target": "04-Knowledge-Ops/01-Obsidian-Templates",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:9",
+        "source": "01-AI-Engineering/02-RAG-Pipeline",
+        "target": "03-Backend-Services/04-Cache-Layer",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:10",
+        "source": "01-AI-Engineering/02-RAG-Pipeline",
+        "target": "03-Backend-Services/03-Observability",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:11",
+        "source": "01-AI-Engineering/02-RAG-Pipeline",
+        "target": "03-Backend-Services/04-Cache-Layer",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:12",
+        "source": "01-AI-Engineering/02-RAG-Pipeline",
+        "target": "04-Knowledge-Ops/01-Obsidian-Templates",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:13",
+        "source": "04-Knowledge-Ops/01-Obsidian-Templates",
+        "target": "01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "flow",
+        "label": "结构化文档语料",
+        "weight": 4
+      },
+      {
+        "id": "e:14",
+        "source": "01-AI-Engineering/02-RAG-Pipeline",
+        "target": "01-AI-Engineering/03-Agent-Workflow",
+        "kind": "flow",
+        "label": "Top-K 上下文与出处锚点",
+        "weight": 4
+      },
+      {
+        "id": "e:15",
+        "source": "01-AI-Engineering/02-RAG-Pipeline",
+        "target": "03-Backend-Services/03-Observability",
+        "kind": "flow",
+        "label": "召回命中率与耗时指标",
+        "weight": 4
+      },
+      {
+        "id": "e:16",
+        "source": "01-AI-Engineering/03-Agent-Workflow",
+        "target": "01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "wikilink",
+        "weight": 1
+      },
+      {
+        "id": "e:17",
+        "source": "01-AI-Engineering/03-Agent-Workflow",
+        "target": "03-Backend-Services/02-Event-Queue",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:18",
+        "source": "01-AI-Engineering/03-Agent-Workflow",
+        "target": "05-Dev-Productivity/03-Local-Sandbox",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:19",
+        "source": "01-AI-Engineering/03-Agent-Workflow",
+        "target": "01-AI-Engineering/01-Prompt-Lab",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:20",
+        "source": "01-AI-Engineering/03-Agent-Workflow",
+        "target": "01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:21",
+        "source": "01-AI-Engineering/03-Agent-Workflow",
+        "target": "03-Backend-Services/02-Event-Queue",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:22",
+        "source": "01-AI-Engineering/03-Agent-Workflow",
+        "target": "03-Backend-Services/02-Event-Queue",
+        "kind": "flow",
+        "label": "异步任务事件",
+        "weight": 3
+      },
+      {
+        "id": "e:23",
+        "source": "01-AI-Engineering/03-Agent-Workflow",
+        "target": "04-Knowledge-Ops/02-Auto-Digest",
+        "kind": "flow",
+        "label": "执行轨迹摘要",
+        "weight": 4
+      },
+      {
+        "id": "e:24",
+        "source": "01-AI-Engineering/04-Eval-Bench",
+        "target": "01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "wikilink",
+        "weight": 1
+      },
+      {
+        "id": "e:25",
+        "source": "01-AI-Engineering/04-Eval-Bench",
+        "target": "05-Dev-Productivity/02-CI-Automation",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:26",
+        "source": "01-AI-Engineering/04-Eval-Bench",
+        "target": "01-AI-Engineering/01-Prompt-Lab",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:27",
+        "source": "01-AI-Engineering/04-Eval-Bench",
+        "target": "05-Dev-Productivity/02-CI-Automation",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:28",
+        "source": "01-AI-Engineering/04-Eval-Bench",
+        "target": "05-Dev-Productivity/02-CI-Automation",
+        "kind": "flow",
+        "label": "回归评分门禁",
+        "weight": 4
+      },
+      {
+        "id": "e:29",
+        "source": "02-Frontend-Craft/01-Design-System",
+        "target": "02-Frontend-Craft/02-ThreeJS-Canvas",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:30",
+        "source": "02-Frontend-Craft/01-Design-System",
+        "target": "04-Knowledge-Ops/03-Static-Docs",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:31",
+        "source": "02-Frontend-Craft/01-Design-System",
+        "target": "02-Frontend-Craft/02-ThreeJS-Canvas",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:32",
+        "source": "02-Frontend-Craft/01-Design-System",
+        "target": "04-Knowledge-Ops/03-Static-Docs",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:33",
+        "source": "02-Frontend-Craft/01-Design-System",
+        "target": "02-Frontend-Craft/02-ThreeJS-Canvas",
+        "kind": "flow",
+        "label": "语义色板与 HUD 规范",
+        "weight": 4
+      },
+      {
+        "id": "e:34",
+        "source": "02-Frontend-Craft/01-Design-System",
+        "target": "04-Knowledge-Ops/03-Static-Docs",
+        "kind": "flow",
+        "label": "统一暗黑排版令牌",
+        "weight": 3
+      },
+      {
+        "id": "e:35",
+        "source": "02-Frontend-Craft/02-ThreeJS-Canvas",
+        "target": "02-Frontend-Craft/03-Perf-Profiling",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:36",
+        "source": "02-Frontend-Craft/02-ThreeJS-Canvas",
+        "target": "02-Frontend-Craft/01-Design-System",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:37",
+        "source": "02-Frontend-Craft/02-ThreeJS-Canvas",
+        "target": "02-Frontend-Craft/03-Perf-Profiling",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:38",
+        "source": "02-Frontend-Craft/02-ThreeJS-Canvas",
+        "target": "03-Backend-Services/01-API-Gateway",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:39",
+        "source": "02-Frontend-Craft/02-ThreeJS-Canvas",
+        "target": "02-Frontend-Craft/03-Perf-Profiling",
+        "kind": "flow",
+        "label": "DrawCall 与帧耗时样本",
+        "weight": 4
+      },
+      {
+        "id": "e:40",
+        "source": "02-Frontend-Craft/03-Perf-Profiling",
+        "target": "05-Dev-Productivity/02-CI-Automation",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:41",
+        "source": "02-Frontend-Craft/03-Perf-Profiling",
+        "target": "02-Frontend-Craft/02-ThreeJS-Canvas",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:42",
+        "source": "02-Frontend-Craft/03-Perf-Profiling",
+        "target": "05-Dev-Productivity/02-CI-Automation",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:43",
+        "source": "02-Frontend-Craft/03-Perf-Profiling",
+        "target": "05-Dev-Productivity/02-CI-Automation",
+        "kind": "flow",
+        "label": "包体与 FPS 预算阈值",
+        "weight": 4
+      },
+      {
+        "id": "e:44",
+        "source": "03-Backend-Services/01-API-Gateway",
+        "target": "03-Backend-Services/04-Cache-Layer",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:45",
+        "source": "03-Backend-Services/01-API-Gateway",
+        "target": "03-Backend-Services/02-Event-Queue",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:46",
+        "source": "03-Backend-Services/01-API-Gateway",
+        "target": "03-Backend-Services/03-Observability",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:47",
+        "source": "03-Backend-Services/01-API-Gateway",
+        "target": "03-Backend-Services/02-Event-Queue",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:48",
+        "source": "03-Backend-Services/01-API-Gateway",
+        "target": "03-Backend-Services/03-Observability",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:49",
+        "source": "03-Backend-Services/01-API-Gateway",
+        "target": "03-Backend-Services/04-Cache-Layer",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:50",
+        "source": "03-Backend-Services/01-API-Gateway",
+        "target": "03-Backend-Services/02-Event-Queue",
+        "kind": "flow",
+        "label": "异步业务指令",
+        "weight": 4
+      },
+      {
+        "id": "e:51",
+        "source": "03-Backend-Services/01-API-Gateway",
+        "target": "03-Backend-Services/03-Observability",
+        "kind": "flow",
+        "label": "访问日志与 TraceID",
+        "weight": 4
+      },
+      {
+        "id": "e:52",
+        "source": "03-Backend-Services/01-API-Gateway",
+        "target": "03-Backend-Services/04-Cache-Layer",
+        "kind": "flow",
+        "label": "边缘响应缓存",
+        "weight": 4
+      },
+      {
+        "id": "e:53",
+        "source": "03-Backend-Services/02-Event-Queue",
+        "target": "04-Knowledge-Ops/02-Auto-Digest",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:54",
+        "source": "03-Backend-Services/02-Event-Queue",
+        "target": "03-Backend-Services/03-Observability",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:55",
+        "source": "03-Backend-Services/02-Event-Queue",
+        "target": "03-Backend-Services/01-API-Gateway",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:56",
+        "source": "03-Backend-Services/02-Event-Queue",
+        "target": "03-Backend-Services/03-Observability",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:57",
+        "source": "03-Backend-Services/02-Event-Queue",
+        "target": "04-Knowledge-Ops/02-Auto-Digest",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:58",
+        "source": "03-Backend-Services/02-Event-Queue",
+        "target": "04-Knowledge-Ops/02-Auto-Digest",
+        "kind": "flow",
+        "label": "文档摘要触发事件",
+        "weight": 4
+      },
+      {
+        "id": "e:59",
+        "source": "03-Backend-Services/02-Event-Queue",
+        "target": "03-Backend-Services/03-Observability",
+        "kind": "flow",
+        "label": "队列堆积与重试指标",
+        "weight": 4
+      },
+      {
+        "id": "e:60",
+        "source": "03-Backend-Services/03-Observability",
+        "target": "03-Backend-Services/04-Cache-Layer",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:61",
+        "source": "03-Backend-Services/03-Observability",
+        "target": "03-Backend-Services/01-API-Gateway",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:62",
+        "source": "03-Backend-Services/03-Observability",
+        "target": "03-Backend-Services/02-Event-Queue",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:63",
+        "source": "03-Backend-Services/03-Observability",
+        "target": "01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:64",
+        "source": "03-Backend-Services/04-Cache-Layer",
+        "target": "03-Backend-Services/01-API-Gateway",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:65",
+        "source": "03-Backend-Services/04-Cache-Layer",
+        "target": "01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:66",
+        "source": "01-AI-Engineering/02-RAG-Pipeline",
+        "target": "03-Backend-Services/04-Cache-Layer",
+        "kind": "flow",
+        "label": "检索结果短期缓存",
+        "weight": 3
+      },
+      {
+        "id": "e:67",
+        "source": "04-Knowledge-Ops/01-Obsidian-Templates",
+        "target": "04-Knowledge-Ops/02-Auto-Digest",
+        "kind": "wikilink",
+        "weight": 1
+      },
+      {
+        "id": "e:68",
+        "source": "04-Knowledge-Ops/01-Obsidian-Templates",
+        "target": "04-Knowledge-Ops/03-Static-Docs",
+        "kind": "wikilink",
+        "weight": 1
+      },
+      {
+        "id": "e:69",
+        "source": "04-Knowledge-Ops/01-Obsidian-Templates",
+        "target": "04-Knowledge-Ops/02-Auto-Digest",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:70",
+        "source": "04-Knowledge-Ops/01-Obsidian-Templates",
+        "target": "04-Knowledge-Ops/03-Static-Docs",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:71",
+        "source": "04-Knowledge-Ops/01-Obsidian-Templates",
+        "target": "01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:72",
+        "source": "04-Knowledge-Ops/01-Obsidian-Templates",
+        "target": "04-Knowledge-Ops/02-Auto-Digest",
+        "kind": "flow",
+        "label": "模板元信息与标签约定",
+        "weight": 3
+      },
+      {
+        "id": "e:73",
+        "source": "04-Knowledge-Ops/01-Obsidian-Templates",
+        "target": "04-Knowledge-Ops/03-Static-Docs",
+        "kind": "flow",
+        "label": "导航排序与页面属性",
+        "weight": 4
+      },
+      {
+        "id": "e:74",
+        "source": "04-Knowledge-Ops/02-Auto-Digest",
+        "target": "04-Knowledge-Ops/03-Static-Docs",
+        "kind": "wikilink",
+        "weight": 1
+      },
+      {
+        "id": "e:75",
+        "source": "04-Knowledge-Ops/02-Auto-Digest",
+        "target": "04-Knowledge-Ops/01-Obsidian-Templates",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:76",
+        "source": "04-Knowledge-Ops/02-Auto-Digest",
+        "target": "04-Knowledge-Ops/03-Static-Docs",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:77",
+        "source": "04-Knowledge-Ops/02-Auto-Digest",
+        "target": "01-AI-Engineering/01-Prompt-Lab",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:78",
+        "source": "04-Knowledge-Ops/02-Auto-Digest",
+        "target": "04-Knowledge-Ops/03-Static-Docs",
+        "kind": "flow",
+        "label": "精炼摘要与周报产物",
+        "weight": 4
+      },
+      {
+        "id": "e:79",
+        "source": "04-Knowledge-Ops/03-Static-Docs",
+        "target": "05-Dev-Productivity/02-CI-Automation",
+        "kind": "wikilink",
+        "weight": 1
+      },
+      {
+        "id": "e:80",
+        "source": "04-Knowledge-Ops/03-Static-Docs",
+        "target": "04-Knowledge-Ops/01-Obsidian-Templates",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:81",
+        "source": "04-Knowledge-Ops/03-Static-Docs",
+        "target": "02-Frontend-Craft/01-Design-System",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:82",
+        "source": "04-Knowledge-Ops/03-Static-Docs",
+        "target": "05-Dev-Productivity/02-CI-Automation",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:83",
+        "source": "04-Knowledge-Ops/03-Static-Docs",
+        "target": "05-Dev-Productivity/02-CI-Automation",
+        "kind": "flow",
+        "label": "静态发布包",
+        "weight": 4
+      },
+      {
+        "id": "e:84",
+        "source": "05-Dev-Productivity/01-CLI-Toolkit",
+        "target": "05-Dev-Productivity/02-CI-Automation",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:85",
+        "source": "05-Dev-Productivity/01-CLI-Toolkit",
+        "target": "05-Dev-Productivity/03-Local-Sandbox",
+        "kind": "wikilink",
+        "weight": 2,
+        "bidirectional": true
+      },
+      {
+        "id": "e:86",
+        "source": "05-Dev-Productivity/01-CLI-Toolkit",
+        "target": "05-Dev-Productivity/02-CI-Automation",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:87",
+        "source": "05-Dev-Productivity/01-CLI-Toolkit",
+        "target": "05-Dev-Productivity/03-Local-Sandbox",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:88",
+        "source": "05-Dev-Productivity/01-CLI-Toolkit",
+        "target": "04-Knowledge-Ops/03-Static-Docs",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:89",
+        "source": "05-Dev-Productivity/01-CLI-Toolkit",
+        "target": "04-Knowledge-Ops/03-Static-Docs",
+        "kind": "flow",
+        "label": "编译后的 bundle.json",
+        "weight": 3
+      },
+      {
+        "id": "e:90",
+        "source": "05-Dev-Productivity/01-CLI-Toolkit",
+        "target": "05-Dev-Productivity/02-CI-Automation",
+        "kind": "flow",
+        "label": "统一检查脚本入口",
+        "weight": 3
+      },
+      {
+        "id": "e:91",
+        "source": "05-Dev-Productivity/02-CI-Automation",
+        "target": "05-Dev-Productivity/03-Local-Sandbox",
+        "kind": "wikilink",
+        "weight": 1
+      },
+      {
+        "id": "e:92",
+        "source": "05-Dev-Productivity/02-CI-Automation",
+        "target": "05-Dev-Productivity/01-CLI-Toolkit",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:93",
+        "source": "05-Dev-Productivity/02-CI-Automation",
+        "target": "01-AI-Engineering/04-Eval-Bench",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:94",
+        "source": "05-Dev-Productivity/02-CI-Automation",
+        "target": "02-Frontend-Craft/03-Perf-Profiling",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:95",
+        "source": "05-Dev-Productivity/03-Local-Sandbox",
+        "target": "05-Dev-Productivity/01-CLI-Toolkit",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:96",
+        "source": "05-Dev-Productivity/03-Local-Sandbox",
+        "target": "05-Dev-Productivity/02-CI-Automation",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:97",
+        "source": "05-Dev-Productivity/03-Local-Sandbox",
+        "target": "01-AI-Engineering/03-Agent-Workflow",
+        "kind": "manual",
+        "label": "架构关联",
+        "weight": 2
+      },
+      {
+        "id": "e:98",
+        "source": "01-AI-Engineering/03-Agent-Workflow",
+        "target": "05-Dev-Productivity/03-Local-Sandbox",
+        "kind": "flow",
+        "label": "工具隔离执行请求",
+        "weight": 3
+      },
+      {
+        "id": "e:99",
+        "source": "05-Dev-Productivity/01-CLI-Toolkit",
+        "target": "05-Dev-Productivity/03-Local-Sandbox",
+        "kind": "flow",
+        "label": "沙箱初始化命令",
+        "weight": 3
+      }
+    ],
+    "intents": [
+      {
+        "id": "ai-engineering",
+        "name": "AI 工程与智能体编排",
+        "shortName": "AI 工程",
+        "icon": "cpu",
+        "color": "#c084fc",
+        "description": "提示词实验、RAG 检索管道、多阶段 Agent 编排与离线质量评测",
+        "keywords": [
+          "ai",
+          "prompt",
+          "rag",
+          "agent",
+          "eval",
+          "vector",
+          "model",
+          "提示词",
+          "检索",
+          "智能体",
+          "评测"
+        ]
+      },
+      {
+        "id": "frontend-viz",
+        "name": "前端工程与 3D 可视化",
+        "shortName": "前端图形",
+        "icon": "layers",
+        "color": "#38bdf8",
+        "description": "设计令牌、Three.js 立体画布、SVG 图谱与交互帧率性能优化",
+        "keywords": [
+          "frontend",
+          "design",
+          "threejs",
+          "webgl",
+          "canvas",
+          "perf",
+          "css",
+          "svg",
+          "前端",
+          "画布",
+          "渲染",
+          "性能"
+        ]
+      },
+      {
+        "id": "backend-platform",
+        "name": "后端服务与可观测性",
+        "shortName": "后端服务",
+        "icon": "server",
+        "color": "#34d399",
+        "description": "统一 API 网关、异步事件队列、分布式缓存与全链路监控告警",
+        "keywords": [
+          "backend",
+          "gateway",
+          "api",
+          "queue",
+          "event",
+          "cache",
+          "observability",
+          "metrics",
+          "网关",
+          "队列",
+          "缓存",
+          "可观测"
+        ]
+      },
+      {
+        "id": "knowledge-ops",
+        "name": "知识运营与静态发布",
+        "shortName": "知识运营",
+        "icon": "book-open",
+        "color": "#f59e0b",
+        "description": "Obsidian 模板契约、增量摘要引擎与静态知识站点发布",
+        "keywords": [
+          "obsidian",
+          "knowledge",
+          "template",
+          "digest",
+          "docs",
+          "markdown",
+          "yaml",
+          "笔记",
+          "摘要",
+          "文档",
+          "知识"
+        ]
+      },
+      {
+        "id": "dev-productivity",
+        "name": "工程效能与质量门禁",
+        "shortName": "工程效能",
+        "icon": "wrench",
+        "color": "#2dd4bf",
+        "description": "命令行工具箱、CI 自动化门禁、零泄密审计与本地隔离沙箱",
+        "keywords": [
+          "cli",
+          "ci",
+          "automation",
+          "sandbox",
+          "devops",
+          "security",
+          "scanner",
+          "脚手架",
+          "门禁",
+          "沙箱",
+          "流水线"
+        ]
+      }
+    ],
+    "telemetry": {
+      "01-AI-Engineering/01-Prompt-Lab": {
+        "onlineStatus": "up",
+        "latencyMs": 25,
+        "pulseIntensity": 0.45,
+        "activeTrafficCount": 4
+      },
+      "01-AI-Engineering/02-RAG-Pipeline": {
+        "onlineStatus": "degraded",
+        "latencyMs": 32,
+        "pulseIntensity": 0.85,
+        "activeTrafficCount": 4,
+        "riskReason": "1 项 P0 待办 · P0 重点项目"
+      },
+      "01-AI-Engineering/03-Agent-Workflow": {
+        "onlineStatus": "degraded",
+        "latencyMs": 39,
+        "pulseIntensity": 0.85,
+        "activeTrafficCount": 5,
+        "riskReason": "1 项 P0 待办 · P0 重点项目"
+      },
+      "01-AI-Engineering/04-Eval-Bench": {
+        "onlineStatus": "unknown",
+        "pulseIntensity": 0.45,
+        "activeTrafficCount": 4,
+        "riskReason": "试运行待转正"
+      },
+      "02-Frontend-Craft/01-Design-System": {
+        "onlineStatus": "up",
+        "latencyMs": 53,
+        "pulseIntensity": 0.45,
+        "activeTrafficCount": 3
+      },
+      "02-Frontend-Craft/02-ThreeJS-Canvas": {
+        "onlineStatus": "up",
+        "latencyMs": 60,
+        "pulseIntensity": 0.45,
+        "activeTrafficCount": 5,
+        "riskReason": "P0 重点项目"
+      },
+      "02-Frontend-Craft/03-Perf-Profiling": {
+        "onlineStatus": "up",
+        "latencyMs": 22,
+        "pulseIntensity": 0.45,
+        "activeTrafficCount": 3
+      },
+      "03-Backend-Services/01-API-Gateway": {
+        "onlineStatus": "up",
+        "latencyMs": 29,
+        "pulseIntensity": 0.45,
+        "activeTrafficCount": 3,
+        "riskReason": "P0 重点项目"
+      },
+      "03-Backend-Services/02-Event-Queue": {
+        "onlineStatus": "up",
+        "latencyMs": 36,
+        "pulseIntensity": 0.45,
+        "activeTrafficCount": 3
+      },
+      "03-Backend-Services/03-Observability": {
+        "onlineStatus": "degraded",
+        "latencyMs": 43,
+        "pulseIntensity": 0.85,
+        "activeTrafficCount": 4,
+        "riskReason": "1 项 P0 待办 · P0 重点项目"
+      },
+      "03-Backend-Services/04-Cache-Layer": {
+        "onlineStatus": "up",
+        "latencyMs": 50,
+        "pulseIntensity": 0.45,
+        "activeTrafficCount": 3
+      },
+      "04-Knowledge-Ops/01-Obsidian-Templates": {
+        "onlineStatus": "up",
+        "latencyMs": 57,
+        "pulseIntensity": 0.45,
+        "activeTrafficCount": 3
+      },
+      "04-Knowledge-Ops/02-Auto-Digest": {
+        "onlineStatus": "up",
+        "latencyMs": 19,
+        "pulseIntensity": 0.45,
+        "activeTrafficCount": 4
+      },
+      "04-Knowledge-Ops/03-Static-Docs": {
+        "onlineStatus": "up",
+        "latencyMs": 26,
+        "pulseIntensity": 0.45,
+        "activeTrafficCount": 3
+      },
+      "05-Dev-Productivity/01-CLI-Toolkit": {
+        "onlineStatus": "up",
+        "latencyMs": 33,
+        "pulseIntensity": 0.45,
+        "activeTrafficCount": 3
+      },
+      "05-Dev-Productivity/02-CI-Automation": {
+        "onlineStatus": "degraded",
+        "latencyMs": 40,
+        "pulseIntensity": 0.85,
+        "activeTrafficCount": 3,
+        "riskReason": "1 项 P0 待办 · P0 重点项目"
+      },
+      "05-Dev-Productivity/03-Local-Sandbox": {
+        "onlineStatus": "unknown",
+        "pulseIntensity": 0.45,
+        "activeTrafficCount": 3,
+        "riskReason": "试运行待转正"
+      }
+    }
+  },
+  "city": {
+    "schemaVersion": 1,
+    "generatedAt": "2026-12-29T04:14:52.840Z",
+    "title": "Atlas Demo Workspace",
+    "islands": [
+      {
+        "key": "core-hub",
+        "name": "Core Hub",
+        "subtitle": "中枢调度岛",
+        "role": "统一入口网关、配置中心与跨域事件总线中枢",
+        "x": 0,
+        "z": 0,
+        "a": -0.34,
+        "size": 30,
+        "color": "#ffcf80",
+        "region": "Platform Core"
+      },
+      {
+        "key": "ai-foundry",
+        "name": "AI Foundry",
+        "subtitle": "智能工坊岛",
+        "role": "提示词实验、检索增强、智能体编排与评测基准集群",
+        "x": -78,
+        "z": -46,
+        "a": 0.36,
+        "size": 25,
+        "color": "#c084fc",
+        "region": "AI Compute"
+      },
+      {
+        "key": "studio-deck",
+        "name": "Studio Deck",
+        "subtitle": "界面工坊岛",
+        "role": "组件设计体系、Three.js 三维画布与渲染性能分析",
+        "x": 78,
+        "z": -44,
+        "a": -0.32,
+        "size": 23,
+        "color": "#51def5",
+        "region": "Experience Layer"
+      },
+      {
+        "key": "service-mesh",
+        "name": "Service Mesh",
+        "subtitle": "服务集群岛",
+        "role": "事件队列、全链路可观测性与分布式缓存基础设施",
+        "x": 82,
+        "z": 48,
+        "a": 0.42,
+        "size": 24,
+        "color": "#7bd6b0",
+        "region": "Backend Runtime"
+      },
+      {
+        "key": "archive-isle",
+        "name": "Archive Isle",
+        "subtitle": "知识港湾岛",
+        "role": "Obsidian 模板规范、自动摘要引擎与静态文档站点",
+        "x": -78,
+        "z": 48,
+        "a": -0.44,
+        "size": 23,
+        "color": "#f8bc7a",
+        "region": "Knowledge Ops"
+      },
+      {
+        "key": "ops-harbor",
+        "name": "Ops Harbor",
+        "subtitle": "研发港口岛",
+        "role": "CLI 工具箱、CI 自动化流水线与本地隔离沙箱",
+        "x": 2,
+        "z": 86,
+        "a": 0.24,
+        "size": 23,
+        "color": "#5bdbcf",
+        "region": "Dev Productivity"
+      }
+    ],
+    "sites": [
+      {
+        "id": "infra:atlas-ingress",
+        "name": "Atlas Ingress",
+        "town": "core-hub",
+        "category": "port",
+        "shape": "arch",
+        "topic": "network",
+        "status": "ok",
+        "summary": "统一边缘入口与 TLS 路由门户",
+        "source": "islands.config",
+        "details": [
+          [
+            "职责",
+            "统一北向流量接入与路径分发"
+          ],
+          [
+            "协议",
+            "HTTPS / gRPC / WebSocket"
+          ],
+          [
+            "SLO",
+            "99.95% · P95 18ms"
+          ]
+        ],
+        "rate": 420000,
+        "active": 12,
+        "priority": 1
+      },
+      {
+        "id": "infra:config-registry",
+        "name": "Config Registry",
+        "town": "core-hub",
+        "category": "service",
+        "shape": "beacon",
+        "topic": "platform",
+        "status": "ok",
+        "summary": "多环境特性开关与声明式配置真源",
+        "source": "islands.config",
+        "details": [
+          [
+            "职责",
+            "热更新配置下发与版本审计"
+          ],
+          [
+            "一致性",
+            "快照签名校验 + 只读镜像"
+          ]
+        ],
+        "rate": 165000,
+        "active": 8,
+        "priority": 1
+      },
+      {
+        "id": "infra:event-mesh",
+        "name": "Event Mesh Hub",
+        "town": "core-hub",
+        "category": "sync",
+        "shape": "round",
+        "topic": "services",
+        "status": "ok",
+        "summary": "跨岛异步事件汇聚与广播枢纽",
+        "source": "islands.config",
+        "details": [
+          [
+            "职责",
+            "跨域主题路由与死信重试"
+          ],
+          [
+            "吞吐",
+            "1.4k events/min（示例快照）"
+          ]
+        ],
+        "rate": 510000,
+        "active": 14,
+        "priority": 1
+      },
+      {
+        "id": "infra:model-router",
+        "name": "Model Router",
+        "town": "ai-foundry",
+        "category": "service",
+        "shape": "spire",
+        "topic": "ai",
+        "status": "ok",
+        "summary": "多模型推理路由、限流与降级网关",
+        "source": "islands.config",
+        "details": [
+          [
+            "职责",
+            "按任务类型分派推理模型与超时熔断"
+          ],
+          [
+            "回退",
+            "主备双通道自动切换"
+          ]
+        ],
+        "rate": 380000,
+        "active": 11,
+        "priority": 1
+      },
+      {
+        "id": "infra:vector-index",
+        "name": "Vector Index",
+        "town": "ai-foundry",
+        "category": "service",
+        "shape": "compute",
+        "topic": "ai",
+        "status": "ok",
+        "summary": "混合语义检索与文档向量分片存储",
+        "source": "islands.config",
+        "details": [
+          [
+            "职责",
+            "BM25 + Dense 混合召回"
+          ],
+          [
+            "分片",
+            "4 逻辑分区 · 增量刷新"
+          ]
+        ],
+        "rate": 290000,
+        "active": 9,
+        "priority": 1
+      },
+      {
+        "id": "infra:edge-cdn",
+        "name": "Edge Asset CDN",
+        "town": "studio-deck",
+        "category": "port",
+        "shape": "atrium",
+        "topic": "frontend",
+        "status": "ok",
+        "summary": "静态资源、Shader 资产与文档包分发站",
+        "source": "islands.config",
+        "details": [
+          [
+            "职责",
+            "不可变哈希静态资产缓存"
+          ],
+          [
+            "缓存命中",
+            "97.8%（示例指标）"
+          ]
+        ],
+        "rate": 340000,
+        "active": 7,
+        "priority": 1
+      },
+      {
+        "id": "infra:metrics-store",
+        "name": "Metrics Store",
+        "town": "service-mesh",
+        "category": "monitor",
+        "shape": "radar",
+        "topic": "observability",
+        "status": "ok",
+        "summary": "时序指标聚合、告警规则与链路采样仓",
+        "source": "islands.config",
+        "details": [
+          [
+            "职责",
+            "全集群指标抓取与延迟分位分析"
+          ],
+          [
+            "保留窗口",
+            "30 天高精 / 180 天降采样"
+          ]
+        ],
+        "rate": 460000,
+        "active": 10,
+        "priority": 1
+      },
+      {
+        "id": "infra:search-engine",
+        "name": "Search Indexer",
+        "town": "archive-isle",
+        "category": "sync",
+        "shape": "library",
+        "topic": "knowledge",
+        "status": "ok",
+        "summary": "Markdown 全文倒排索引与知识图谱缓存",
+        "source": "islands.config",
+        "details": [
+          [
+            "职责",
+            "Frontmatter 解析与双链关系索引"
+          ],
+          [
+            "重建耗时",
+            "< 120ms（示例基准）"
+          ]
+        ],
+        "rate": 180000,
+        "active": 6,
+        "priority": 1
+      },
+      {
+        "id": "infra:ci-runner",
+        "name": "Build Runner Pool",
+        "town": "ops-harbor",
+        "category": "device",
+        "shape": "foundry",
+        "topic": "devops",
+        "status": "ok",
+        "summary": "容器化构建、类型校验与零泄密扫描节点池",
+        "source": "islands.config",
+        "details": [
+          [
+            "职责",
+            "PR 质量门禁与静态产物打包"
+          ],
+          [
+            "并发槽",
+            "4 个隔离容器工作槽"
+          ]
+        ],
+        "rate": 240000,
+        "active": 6,
+        "priority": 1
+      },
+      {
+        "id": "project:01-AI-Engineering/01-Prompt-Lab",
+        "name": "Prompt Lab",
+        "town": "ai-foundry",
+        "category": "project",
+        "shape": "lab",
+        "topic": "ai",
+        "status": "ok",
+        "summary": "结构化提示词版本库、变量模板与多模型对比沙盒",
+        "source": "01-AI-Engineering/01-Prompt-Lab/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "AI Engineering"
+          ],
+          [
+            "运行态",
+            "active"
+          ],
+          [
+            "未完任务",
+            "2 项（P0: 0）"
+          ],
+          [
+            "文档规模",
+            "190 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "01-AI-Engineering/01-Prompt-Lab",
+        "rate": 79800,
+        "active": 4,
+        "next": "补充结构化 JSON 输出模式回归用例"
+      },
+      {
+        "id": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "name": "RAG Pipeline",
+        "town": "ai-foundry",
+        "category": "project",
+        "shape": "compute",
+        "topic": "ai",
+        "status": "warn",
+        "summary": "面向 Markdown 知识库的混合召回、切块索引与引用溯源管道",
+        "source": "01-AI-Engineering/02-RAG-Pipeline/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "AI Engineering"
+          ],
+          [
+            "运行态",
+            "p0"
+          ],
+          [
+            "未完任务",
+            "2 项（P0: 1）"
+          ],
+          [
+            "文档规模",
+            "202 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "01-AI-Engineering/02-RAG-Pipeline",
+        "rate": 204840,
+        "active": 4,
+        "next": "优化混合检索重排延迟并压低长文档切块重叠率"
+      },
+      {
+        "id": "project:01-AI-Engineering/03-Agent-Workflow",
+        "name": "Agent Workflow",
+        "town": "ai-foundry",
+        "category": "project",
+        "shape": "spire",
+        "topic": "ai",
+        "status": "warn",
+        "summary": "状态机驱动的多阶段智能体编排引擎，支持人机确认与回放审计",
+        "source": "01-AI-Engineering/03-Agent-Workflow/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "AI Engineering"
+          ],
+          [
+            "运行态",
+            "p0"
+          ],
+          [
+            "未完任务",
+            "3 项（P0: 1）"
+          ],
+          [
+            "文档规模",
+            "261 词 · 2 篇"
+          ]
+        ],
+        "projectNodeId": "01-AI-Engineering/03-Agent-Workflow",
+        "rate": 229620,
+        "active": 5,
+        "next": "落地多阶段工具调用超时熔断与幂等重试护栏"
+      },
+      {
+        "id": "project:01-AI-Engineering/04-Eval-Bench",
+        "name": "Eval Bench",
+        "town": "ai-foundry",
+        "category": "project",
+        "shape": "radar",
+        "topic": "ai",
+        "status": "unknown",
+        "summary": "自动化离线评测基准，覆盖准确率、格式合规率与延迟分布",
+        "source": "01-AI-Engineering/04-Eval-Bench/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "AI Engineering"
+          ],
+          [
+            "运行态",
+            "dry_run"
+          ],
+          [
+            "未完任务",
+            "2 项（P0: 0）"
+          ],
+          [
+            "文档规模",
+            "171 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "01-AI-Engineering/04-Eval-Bench",
+        "rate": 71820,
+        "active": 4,
+        "next": "冻结 60 条黄金回归样本并接入 CI 门禁"
+      },
+      {
+        "id": "project:02-Frontend-Craft/01-Design-System",
+        "name": "Design System",
+        "town": "studio-deck",
+        "category": "project",
+        "shape": "atrium",
+        "topic": "frontend",
+        "status": "ok",
+        "summary": "语义暗黑配色令牌、可访问组件原语与跨视图一致设计语言",
+        "source": "02-Frontend-Craft/01-Design-System/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "Frontend Craft"
+          ],
+          [
+            "运行态",
+            "evergreen"
+          ],
+          [
+            "未完任务",
+            "1 项（P0: 0）"
+          ],
+          [
+            "文档规模",
+            "161 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "02-Frontend-Craft/01-Design-System",
+        "rate": 67620,
+        "active": 3,
+        "next": "补充高对比度无障碍焦点环规范与暗金主题色板文档"
+      },
+      {
+        "id": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "name": "ThreeJS Canvas",
+        "town": "studio-deck",
+        "category": "project",
+        "shape": "tower",
+        "topic": "frontend",
+        "status": "warn",
+        "summary": "GPU 实例化合批 3D 浮岛城市渲染器，含海洋 Shader 与四维交通流",
+        "source": "02-Frontend-Craft/02-ThreeJS-Canvas/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "Frontend Craft"
+          ],
+          [
+            "运行态",
+            "p0"
+          ],
+          [
+            "未完任务",
+            "3 项（P0: 0）"
+          ],
+          [
+            "文档规模",
+            "285 词 · 2 篇"
+          ]
+        ],
+        "projectNodeId": "02-Frontend-Craft/02-ThreeJS-Canvas",
+        "rate": 119700,
+        "active": 5,
+        "next": "验证移动端触控双指缩放阻尼与 WebGL 丢失自动兜底"
+      },
+      {
+        "id": "project:02-Frontend-Craft/03-Perf-Profiling",
+        "name": "Perf Profiling",
+        "town": "studio-deck",
+        "category": "project",
+        "shape": "stack",
+        "topic": "frontend",
+        "status": "ok",
+        "summary": "前端渲染帧率、首屏包体与 SVG/WebGL 内存占用基准分析",
+        "source": "02-Frontend-Craft/03-Perf-Profiling/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "Frontend Craft"
+          ],
+          [
+            "运行态",
+            "active"
+          ],
+          [
+            "未完任务",
+            "1 项（P0: 0）"
+          ],
+          [
+            "文档规模",
+            "136 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "02-Frontend-Craft/03-Perf-Profiling",
+        "rate": 57120,
+        "active": 3,
+        "next": "补充低端集成显卡 WebGL 阴影贴图分辨率自适应策略"
+      },
+      {
+        "id": "project:03-Backend-Services/01-API-Gateway",
+        "name": "API Gateway",
+        "town": "core-hub",
+        "category": "project",
+        "shape": "arch",
+        "topic": "services",
+        "status": "warn",
+        "summary": "统一入口反向代理、鉴权中间件与多版本 API 路由分发层",
+        "source": "03-Backend-Services/01-API-Gateway/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "Backend Services"
+          ],
+          [
+            "运行态",
+            "p0"
+          ],
+          [
+            "未完任务",
+            "1 项（P0: 0）"
+          ],
+          [
+            "文档规模",
+            "169 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "03-Backend-Services/01-API-Gateway",
+        "rate": 70980,
+        "active": 3,
+        "next": "上线按路由维度的细粒度令牌桶限流策略"
+      },
+      {
+        "id": "project:03-Backend-Services/02-Event-Queue",
+        "name": "Event Queue",
+        "town": "service-mesh",
+        "category": "project",
+        "shape": "station",
+        "topic": "services",
+        "status": "ok",
+        "summary": "可靠异步事件总线与消费者组管理，支撑解耦任务削峰填谷",
+        "source": "03-Backend-Services/02-Event-Queue/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "Backend Services"
+          ],
+          [
+            "运行态",
+            "active"
+          ],
+          [
+            "未完任务",
+            "1 项（P0: 0）"
+          ],
+          [
+            "文档规模",
+            "151 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "03-Backend-Services/02-Event-Queue",
+        "rate": 63420,
+        "active": 3,
+        "next": "增加死信队列按主题重放与积压水位告警阈值"
+      },
+      {
+        "id": "project:03-Backend-Services/03-Observability",
+        "name": "Observability",
+        "town": "service-mesh",
+        "category": "project",
+        "shape": "radar",
+        "topic": "services",
+        "status": "warn",
+        "summary": "统一 Metrics、Logs、Traces 可观测性中枢与告警分诊面板",
+        "source": "03-Backend-Services/03-Observability/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "Backend Services"
+          ],
+          [
+            "运行态",
+            "p0"
+          ],
+          [
+            "未完任务",
+            "2 项（P0: 1）"
+          ],
+          [
+            "文档规模",
+            "155 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "03-Backend-Services/03-Observability",
+        "rate": 185100,
+        "active": 4,
+        "next": "校准跨服务链路采样率并演练 P0 告警降噪合并规则"
+      },
+      {
+        "id": "project:03-Backend-Services/04-Cache-Layer",
+        "name": "Cache Layer",
+        "town": "service-mesh",
+        "category": "project",
+        "shape": "warehouse",
+        "topic": "services",
+        "status": "ok",
+        "summary": "多级内存与分布式缓存层，降低热点查询延迟并保护下游存储",
+        "source": "03-Backend-Services/04-Cache-Layer/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "Backend Services"
+          ],
+          [
+            "运行态",
+            "evergreen"
+          ],
+          [
+            "未完任务",
+            "1 项（P0: 0）"
+          ],
+          [
+            "文档规模",
+            "129 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "03-Backend-Services/04-Cache-Layer",
+        "rate": 54180,
+        "active": 3,
+        "next": "补充热点 Key 自动探测与单飞防击穿统计报表"
+      },
+      {
+        "id": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "name": "Obsidian Templates",
+        "town": "archive-isle",
+        "category": "project",
+        "shape": "library",
+        "topic": "knowledge",
+        "status": "ok",
+        "summary": "统一两层目录约定、YAML Frontmatter 模板与双轨任务标记规范",
+        "source": "04-Knowledge-Ops/01-Obsidian-Templates/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "Knowledge Ops"
+          ],
+          [
+            "运行态",
+            "evergreen"
+          ],
+          [
+            "未完任务",
+            "1 项（P0: 0）"
+          ],
+          [
+            "文档规模",
+            "137 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "04-Knowledge-Ops/01-Obsidian-Templates",
+        "rate": 57540,
+        "active": 3,
+        "next": "增加多语种双语 Frontmatter 字段速查样例"
+      },
+      {
+        "id": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "name": "Auto Digest",
+        "town": "archive-isle",
+        "category": "project",
+        "shape": "villa",
+        "topic": "knowledge",
+        "status": "ok",
+        "summary": "基于内容哈希的增量笔记摘要、待办提炼与周报归档流水线",
+        "source": "04-Knowledge-Ops/02-Auto-Digest/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "Knowledge Ops"
+          ],
+          [
+            "运行态",
+            "active"
+          ],
+          [
+            "未完任务",
+            "2 项（P0: 0）"
+          ],
+          [
+            "文档规模",
+            "158 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "04-Knowledge-Ops/02-Auto-Digest",
+        "rate": 66360,
+        "active": 4,
+        "next": "为长文档增量摘要接入内容哈希跳过策略降低重复开销"
+      },
+      {
+        "id": "project:04-Knowledge-Ops/03-Static-Docs",
+        "name": "Static Docs",
+        "town": "archive-isle",
+        "category": "project",
+        "shape": "round",
+        "topic": "knowledge",
+        "status": "ok",
+        "summary": "脱敏静态知识站点与交互式 Vault Atlas 图谱打包发布体系",
+        "source": "04-Knowledge-Ops/03-Static-Docs/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "Knowledge Ops"
+          ],
+          [
+            "运行态",
+            "evergreen"
+          ],
+          [
+            "未完任务",
+            "1 项（P0: 0）"
+          ],
+          [
+            "文档规模",
+            "156 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "04-Knowledge-Ops/03-Static-Docs",
+        "rate": 65520,
+        "active": 3,
+        "next": "补充静态构建产物零外链断链自检步骤"
+      },
+      {
+        "id": "project:05-Dev-Productivity/01-CLI-Toolkit",
+        "name": "CLI Toolkit",
+        "town": "ops-harbor",
+        "category": "project",
+        "shape": "terminal",
+        "topic": "devops",
+        "status": "ok",
+        "summary": "面向开发者的统一命令行脚手架，覆盖笔记扫描、校验与本地预览",
+        "source": "05-Dev-Productivity/01-CLI-Toolkit/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "Dev Productivity"
+          ],
+          [
+            "运行态",
+            "evergreen"
+          ],
+          [
+            "未完任务",
+            "1 项（P0: 0）"
+          ],
+          [
+            "文档规模",
+            "140 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "05-Dev-Productivity/01-CLI-Toolkit",
+        "rate": 58800,
+        "active": 3,
+        "next": "为 scan-vault 命令新增 --watch 监听自动重编开关"
+      },
+      {
+        "id": "project:05-Dev-Productivity/02-CI-Automation",
+        "name": "CI Automation",
+        "town": "ops-harbor",
+        "category": "project",
+        "shape": "foundry",
+        "topic": "devops",
+        "status": "warn",
+        "summary": "自动化类型检查、构建验证、零泄密扫描与静态预览流水线",
+        "source": "05-Dev-Productivity/02-CI-Automation/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "Dev Productivity"
+          ],
+          [
+            "运行态",
+            "p0"
+          ],
+          [
+            "未完任务",
+            "1 项（P0: 1）"
+          ],
+          [
+            "文档规模",
+            "174 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "05-Dev-Productivity/02-CI-Automation",
+        "rate": 193080,
+        "active": 3,
+        "next": "接入无头浏览器首屏渲染冒烟测试与控制台零报错门禁"
+      },
+      {
+        "id": "project:05-Dev-Productivity/03-Local-Sandbox",
+        "name": "Local Sandbox",
+        "town": "ops-harbor",
+        "category": "project",
+        "shape": "warehouse",
+        "topic": "devops",
+        "status": "unknown",
+        "summary": "可复现本地隔离开发沙箱，一键验证冷启动与端到端联调",
+        "source": "05-Dev-Productivity/03-Local-Sandbox/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "Dev Productivity"
+          ],
+          [
+            "运行态",
+            "dry_run"
+          ],
+          [
+            "未完任务",
+            "1 项（P0: 0）"
+          ],
+          [
+            "文档规模",
+            "163 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "05-Dev-Productivity/03-Local-Sandbox",
+        "rate": 68460,
+        "active": 3,
+        "next": "补充跨平台冷启动环境变量模板与容器资源限额说明"
+      }
+    ],
+    "routes": [
+      {
+        "from": "infra:atlas-ingress",
+        "to": "infra:model-router",
+        "lane": "air",
+        "topic": "ai",
+        "name": "推理请求分发",
+        "status": "ok",
+        "basis": "live",
+        "detail": "北向流量经边缘网关低延迟路由至 Model Router",
+        "rate": 260000
+      },
+      {
+        "from": "infra:atlas-ingress",
+        "to": "infra:edge-cdn",
+        "lane": "rail",
+        "topic": "frontend",
+        "name": "静态资产回源",
+        "status": "ok",
+        "basis": "live",
+        "detail": "Web 渲染器与文档静态资源高吞吐分发",
+        "rate": 320000
+      },
+      {
+        "from": "infra:event-mesh",
+        "to": "infra:metrics-store",
+        "lane": "rail",
+        "topic": "observability",
+        "name": "遥测事件归集",
+        "status": "ok",
+        "basis": "live",
+        "detail": "跨服务结构化事件持续写入时序监控仓",
+        "rate": 390000
+      },
+      {
+        "from": "infra:vector-index",
+        "to": "infra:search-engine",
+        "lane": "sea",
+        "topic": "knowledge",
+        "name": "知识快照批量同步",
+        "status": "ok",
+        "basis": "live",
+        "detail": "全库文档分块与向量快照定时大批量同步",
+        "rate": 195000
+      },
+      {
+        "from": "infra:ci-runner",
+        "to": "infra:edge-cdn",
+        "lane": "sea",
+        "topic": "devops",
+        "name": "构建产物冷发版",
+        "status": "ok",
+        "basis": "live",
+        "detail": "验证通过的前端与文档包推送至 CDN 边缘仓",
+        "rate": 225000
+      },
+      {
+        "from": "infra:config-registry",
+        "to": "infra:ci-runner",
+        "lane": "rail",
+        "topic": "devops",
+        "name": "流水线配置同步",
+        "status": "ok",
+        "basis": "config",
+        "detail": "声明式门禁策略与版本配置同步到构建池",
+        "rate": 200000
+      },
+      {
+        "from": "infra:search-engine",
+        "to": "infra:atlas-ingress",
+        "lane": "road",
+        "topic": "knowledge",
+        "name": "全局检索索引查询",
+        "status": "ok",
+        "basis": "live",
+        "detail": "入口门户毫秒级查询知识全文与节点摘要",
+        "rate": 140000
+      },
+      {
+        "from": "infra:model-router",
+        "to": "infra:metrics-store",
+        "lane": "air",
+        "topic": "observability",
+        "name": "推理延迟与告警上报",
+        "status": "ok",
+        "basis": "live",
+        "detail": "模型吞吐、首字延迟与熔断事件实时上报",
+        "rate": 115000
+      },
+      {
+        "from": "project:01-AI-Engineering/01-Prompt-Lab",
+        "to": "project:01-AI-Engineering/03-Agent-Workflow",
+        "lane": "road",
+        "topic": "ai",
+        "name": "模板规范与系统提示",
+        "status": "warn",
+        "basis": "live",
+        "detail": "Prompt Lab → Agent Workflow · 模板规范与系统提示",
+        "rate": 145000
+      },
+      {
+        "from": "project:01-AI-Engineering/01-Prompt-Lab",
+        "to": "project:01-AI-Engineering/04-Eval-Bench",
+        "lane": "road",
+        "topic": "ai",
+        "name": "提示词版本快照",
+        "status": "ok",
+        "basis": "live",
+        "detail": "Prompt Lab → Eval Bench · 提示词版本快照",
+        "rate": 145000
+      },
+      {
+        "from": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "to": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "lane": "sea",
+        "topic": "knowledge",
+        "name": "结构化文档语料",
+        "status": "warn",
+        "basis": "live",
+        "detail": "Obsidian Templates → RAG Pipeline · 结构化文档语料",
+        "rate": 145000
+      },
+      {
+        "from": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "to": "project:01-AI-Engineering/03-Agent-Workflow",
+        "lane": "road",
+        "topic": "ai",
+        "name": "Top-K 上下文与出处锚点",
+        "status": "warn",
+        "basis": "live",
+        "detail": "RAG Pipeline → Agent Workflow · Top-K 上下文与出处锚点",
+        "rate": 145000
+      },
+      {
+        "from": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "to": "project:03-Backend-Services/03-Observability",
+        "lane": "air",
+        "topic": "ai",
+        "name": "召回命中率与耗时指标",
+        "status": "warn",
+        "basis": "live",
+        "detail": "RAG Pipeline → Observability · 召回命中率与耗时指标",
+        "rate": 145000
+      },
+      {
+        "from": "project:01-AI-Engineering/03-Agent-Workflow",
+        "to": "project:03-Backend-Services/02-Event-Queue",
+        "lane": "air",
+        "topic": "ai",
+        "name": "异步任务事件",
+        "status": "warn",
+        "basis": "live",
+        "detail": "Agent Workflow → Event Queue · 异步任务事件",
+        "rate": 145000
+      },
+      {
+        "from": "project:01-AI-Engineering/03-Agent-Workflow",
+        "to": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "lane": "air",
+        "topic": "ai",
+        "name": "执行轨迹摘要",
+        "status": "warn",
+        "basis": "live",
+        "detail": "Agent Workflow → Auto Digest · 执行轨迹摘要",
+        "rate": 145000
+      },
+      {
+        "from": "project:01-AI-Engineering/04-Eval-Bench",
+        "to": "project:05-Dev-Productivity/02-CI-Automation",
+        "lane": "air",
+        "topic": "ai",
+        "name": "回归评分门禁",
+        "status": "warn",
+        "basis": "live",
+        "detail": "Eval Bench → CI Automation · 回归评分门禁",
+        "rate": 145000
+      },
+      {
+        "from": "project:02-Frontend-Craft/01-Design-System",
+        "to": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "lane": "road",
+        "topic": "frontend",
+        "name": "语义色板与 HUD 规范",
+        "status": "warn",
+        "basis": "live",
+        "detail": "Design System → ThreeJS Canvas · 语义色板与 HUD 规范",
+        "rate": 145000
+      },
+      {
+        "from": "project:02-Frontend-Craft/01-Design-System",
+        "to": "project:04-Knowledge-Ops/03-Static-Docs",
+        "lane": "rail",
+        "topic": "frontend",
+        "name": "统一暗黑排版令牌",
+        "status": "ok",
+        "basis": "live",
+        "detail": "Design System → Static Docs · 统一暗黑排版令牌",
+        "rate": 145000
+      },
+      {
+        "from": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "to": "project:02-Frontend-Craft/03-Perf-Profiling",
+        "lane": "road",
+        "topic": "frontend",
+        "name": "DrawCall 与帧耗时样本",
+        "status": "warn",
+        "basis": "live",
+        "detail": "ThreeJS Canvas → Perf Profiling · DrawCall 与帧耗时样本",
+        "rate": 145000
+      },
+      {
+        "from": "project:02-Frontend-Craft/03-Perf-Profiling",
+        "to": "project:05-Dev-Productivity/02-CI-Automation",
+        "lane": "sea",
+        "topic": "frontend",
+        "name": "包体与 FPS 预算阈值",
+        "status": "warn",
+        "basis": "live",
+        "detail": "Perf Profiling → CI Automation · 包体与 FPS 预算阈值",
+        "rate": 145000
+      },
+      {
+        "from": "project:03-Backend-Services/01-API-Gateway",
+        "to": "project:03-Backend-Services/02-Event-Queue",
+        "lane": "rail",
+        "topic": "services",
+        "name": "异步业务指令",
+        "status": "warn",
+        "basis": "live",
+        "detail": "API Gateway → Event Queue · 异步业务指令",
+        "rate": 145000
+      },
+      {
+        "from": "project:03-Backend-Services/01-API-Gateway",
+        "to": "project:03-Backend-Services/03-Observability",
+        "lane": "rail",
+        "topic": "services",
+        "name": "访问日志与 TraceID",
+        "status": "warn",
+        "basis": "live",
+        "detail": "API Gateway → Observability · 访问日志与 TraceID",
+        "rate": 145000
+      },
+      {
+        "from": "project:03-Backend-Services/01-API-Gateway",
+        "to": "project:03-Backend-Services/04-Cache-Layer",
+        "lane": "rail",
+        "topic": "services",
+        "name": "边缘响应缓存",
+        "status": "warn",
+        "basis": "live",
+        "detail": "API Gateway → Cache Layer · 边缘响应缓存",
+        "rate": 145000
+      },
+      {
+        "from": "project:03-Backend-Services/02-Event-Queue",
+        "to": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "lane": "rail",
+        "topic": "services",
+        "name": "文档摘要触发事件",
+        "status": "ok",
+        "basis": "live",
+        "detail": "Event Queue → Auto Digest · 文档摘要触发事件",
+        "rate": 145000
+      },
+      {
+        "from": "project:03-Backend-Services/02-Event-Queue",
+        "to": "project:03-Backend-Services/03-Observability",
+        "lane": "road",
+        "topic": "services",
+        "name": "队列堆积与重试指标",
+        "status": "warn",
+        "basis": "live",
+        "detail": "Event Queue → Observability · 队列堆积与重试指标",
+        "rate": 145000
+      },
+      {
+        "from": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "to": "project:03-Backend-Services/04-Cache-Layer",
+        "lane": "air",
+        "topic": "ai",
+        "name": "检索结果短期缓存",
+        "status": "warn",
+        "basis": "live",
+        "detail": "RAG Pipeline → Cache Layer · 检索结果短期缓存",
+        "rate": 145000
+      },
+      {
+        "from": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "to": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "lane": "road",
+        "topic": "knowledge",
+        "name": "模板元信息与标签约定",
+        "status": "ok",
+        "basis": "live",
+        "detail": "Obsidian Templates → Auto Digest · 模板元信息与标签约定",
+        "rate": 145000
+      },
+      {
+        "from": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "to": "project:04-Knowledge-Ops/03-Static-Docs",
+        "lane": "road",
+        "topic": "knowledge",
+        "name": "导航排序与页面属性",
+        "status": "ok",
+        "basis": "live",
+        "detail": "Obsidian Templates → Static Docs · 导航排序与页面属性",
+        "rate": 145000
+      },
+      {
+        "from": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "to": "project:04-Knowledge-Ops/03-Static-Docs",
+        "lane": "road",
+        "topic": "knowledge",
+        "name": "精炼摘要与周报产物",
+        "status": "ok",
+        "basis": "live",
+        "detail": "Auto Digest → Static Docs · 精炼摘要与周报产物",
+        "rate": 145000
+      },
+      {
+        "from": "project:04-Knowledge-Ops/03-Static-Docs",
+        "to": "project:05-Dev-Productivity/02-CI-Automation",
+        "lane": "sea",
+        "topic": "knowledge",
+        "name": "静态发布包",
+        "status": "warn",
+        "basis": "live",
+        "detail": "Static Docs → CI Automation · 静态发布包",
+        "rate": 145000
+      },
+      {
+        "from": "project:05-Dev-Productivity/01-CLI-Toolkit",
+        "to": "project:04-Knowledge-Ops/03-Static-Docs",
+        "lane": "rail",
+        "topic": "devops",
+        "name": "编译后的 bundle.json",
+        "status": "ok",
+        "basis": "live",
+        "detail": "CLI Toolkit → Static Docs · 编译后的 bundle.json",
+        "rate": 145000
+      },
+      {
+        "from": "project:05-Dev-Productivity/01-CLI-Toolkit",
+        "to": "project:05-Dev-Productivity/02-CI-Automation",
+        "lane": "road",
+        "topic": "devops",
+        "name": "统一检查脚本入口",
+        "status": "warn",
+        "basis": "live",
+        "detail": "CLI Toolkit → CI Automation · 统一检查脚本入口",
+        "rate": 145000
+      },
+      {
+        "from": "project:01-AI-Engineering/03-Agent-Workflow",
+        "to": "project:05-Dev-Productivity/03-Local-Sandbox",
+        "lane": "air",
+        "topic": "ai",
+        "name": "工具隔离执行请求",
+        "status": "warn",
+        "basis": "live",
+        "detail": "Agent Workflow → Local Sandbox · 工具隔离执行请求",
+        "rate": 145000
+      },
+      {
+        "from": "project:05-Dev-Productivity/01-CLI-Toolkit",
+        "to": "project:05-Dev-Productivity/03-Local-Sandbox",
+        "lane": "road",
+        "topic": "devops",
+        "name": "沙箱初始化命令",
+        "status": "ok",
+        "basis": "live",
+        "detail": "CLI Toolkit → Local Sandbox · 沙箱初始化命令",
+        "rate": 145000
+      },
+      {
+        "from": "project:01-AI-Engineering/01-Prompt-Lab",
+        "to": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "lane": "road",
+        "topic": "ai",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "Prompt Lab → RAG Pipeline · 架构关联"
+      },
+      {
+        "from": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "to": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "lane": "rail",
+        "topic": "ai",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "RAG Pipeline → Obsidian Templates · 架构关联"
+      },
+      {
+        "from": "project:01-AI-Engineering/03-Agent-Workflow",
+        "to": "project:01-AI-Engineering/01-Prompt-Lab",
+        "lane": "road",
+        "topic": "ai",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "Agent Workflow → Prompt Lab · 架构关联"
+      },
+      {
+        "from": "project:01-AI-Engineering/03-Agent-Workflow",
+        "to": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "lane": "road",
+        "topic": "ai",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "Agent Workflow → RAG Pipeline · 架构关联"
+      },
+      {
+        "from": "project:01-AI-Engineering/04-Eval-Bench",
+        "to": "project:01-AI-Engineering/01-Prompt-Lab",
+        "lane": "road",
+        "topic": "ai",
+        "name": "架构关联",
+        "status": "ok",
+        "basis": "config",
+        "detail": "Eval Bench → Prompt Lab · 架构关联"
+      },
+      {
+        "from": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "to": "project:02-Frontend-Craft/01-Design-System",
+        "lane": "road",
+        "topic": "frontend",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "ThreeJS Canvas → Design System · 架构关联"
+      },
+      {
+        "from": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "to": "project:03-Backend-Services/01-API-Gateway",
+        "lane": "rail",
+        "topic": "frontend",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "ThreeJS Canvas → API Gateway · 架构关联"
+      },
+      {
+        "from": "project:02-Frontend-Craft/03-Perf-Profiling",
+        "to": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "lane": "road",
+        "topic": "frontend",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "Perf Profiling → ThreeJS Canvas · 架构关联"
+      },
+      {
+        "from": "project:03-Backend-Services/02-Event-Queue",
+        "to": "project:03-Backend-Services/01-API-Gateway",
+        "lane": "rail",
+        "topic": "services",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "Event Queue → API Gateway · 架构关联"
+      },
+      {
+        "from": "project:03-Backend-Services/03-Observability",
+        "to": "project:03-Backend-Services/01-API-Gateway",
+        "lane": "rail",
+        "topic": "services",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "Observability → API Gateway · 架构关联"
+      },
+      {
+        "from": "project:03-Backend-Services/03-Observability",
+        "to": "project:03-Backend-Services/02-Event-Queue",
+        "lane": "road",
+        "topic": "services",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "Observability → Event Queue · 架构关联"
+      },
+      {
+        "from": "project:03-Backend-Services/03-Observability",
+        "to": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "lane": "rail",
+        "topic": "services",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "Observability → RAG Pipeline · 架构关联"
+      },
+      {
+        "from": "project:03-Backend-Services/04-Cache-Layer",
+        "to": "project:03-Backend-Services/01-API-Gateway",
+        "lane": "rail",
+        "topic": "services",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "Cache Layer → API Gateway · 架构关联"
+      },
+      {
+        "from": "project:03-Backend-Services/04-Cache-Layer",
+        "to": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "lane": "rail",
+        "topic": "services",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "Cache Layer → RAG Pipeline · 架构关联"
+      },
+      {
+        "from": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "to": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "lane": "road",
+        "topic": "knowledge",
+        "name": "架构关联",
+        "status": "ok",
+        "basis": "config",
+        "detail": "Auto Digest → Obsidian Templates · 架构关联"
+      },
+      {
+        "from": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "to": "project:01-AI-Engineering/01-Prompt-Lab",
+        "lane": "rail",
+        "topic": "knowledge",
+        "name": "架构关联",
+        "status": "ok",
+        "basis": "config",
+        "detail": "Auto Digest → Prompt Lab · 架构关联"
+      },
+      {
+        "from": "project:04-Knowledge-Ops/03-Static-Docs",
+        "to": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "lane": "road",
+        "topic": "knowledge",
+        "name": "架构关联",
+        "status": "ok",
+        "basis": "config",
+        "detail": "Static Docs → Obsidian Templates · 架构关联"
+      },
+      {
+        "from": "project:04-Knowledge-Ops/03-Static-Docs",
+        "to": "project:02-Frontend-Craft/01-Design-System",
+        "lane": "rail",
+        "topic": "knowledge",
+        "name": "架构关联",
+        "status": "ok",
+        "basis": "config",
+        "detail": "Static Docs → Design System · 架构关联"
+      },
+      {
+        "from": "project:05-Dev-Productivity/02-CI-Automation",
+        "to": "project:05-Dev-Productivity/01-CLI-Toolkit",
+        "lane": "road",
+        "topic": "devops",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "CI Automation → CLI Toolkit · 架构关联"
+      },
+      {
+        "from": "project:05-Dev-Productivity/02-CI-Automation",
+        "to": "project:01-AI-Engineering/04-Eval-Bench",
+        "lane": "rail",
+        "topic": "devops",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "CI Automation → Eval Bench · 架构关联"
+      },
+      {
+        "from": "project:05-Dev-Productivity/02-CI-Automation",
+        "to": "project:02-Frontend-Craft/03-Perf-Profiling",
+        "lane": "rail",
+        "topic": "devops",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "CI Automation → Perf Profiling · 架构关联"
+      },
+      {
+        "from": "project:05-Dev-Productivity/03-Local-Sandbox",
+        "to": "project:05-Dev-Productivity/01-CLI-Toolkit",
+        "lane": "road",
+        "topic": "devops",
+        "name": "架构关联",
+        "status": "ok",
+        "basis": "config",
+        "detail": "Local Sandbox → CLI Toolkit · 架构关联"
+      },
+      {
+        "from": "project:05-Dev-Productivity/03-Local-Sandbox",
+        "to": "project:05-Dev-Productivity/02-CI-Automation",
+        "lane": "road",
+        "topic": "devops",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "Local Sandbox → CI Automation · 架构关联"
+      },
+      {
+        "from": "project:05-Dev-Productivity/03-Local-Sandbox",
+        "to": "project:01-AI-Engineering/03-Agent-Workflow",
+        "lane": "rail",
+        "topic": "devops",
+        "name": "架构关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "Local Sandbox → Agent Workflow · 架构关联"
+      },
+      {
+        "from": "project:01-AI-Engineering/01-Prompt-Lab",
+        "to": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "lane": "rail",
+        "topic": "ai",
+        "name": "项目关联",
+        "status": "ok",
+        "basis": "config",
+        "detail": "Prompt Lab → Auto Digest"
+      },
+      {
+        "from": "project:01-AI-Engineering/04-Eval-Bench",
+        "to": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "lane": "road",
+        "topic": "ai",
+        "name": "项目关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "Eval Bench → RAG Pipeline"
+      },
+      {
+        "from": "project:03-Backend-Services/03-Observability",
+        "to": "project:03-Backend-Services/04-Cache-Layer",
+        "lane": "road",
+        "topic": "services",
+        "name": "项目关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "Observability → Cache Layer"
+      },
+      {
+        "from": "project:05-Dev-Productivity/02-CI-Automation",
+        "to": "project:05-Dev-Productivity/03-Local-Sandbox",
+        "lane": "road",
+        "topic": "devops",
+        "name": "项目关联",
+        "status": "warn",
+        "basis": "config",
+        "detail": "CI Automation → Local Sandbox"
+      },
+      {
+        "from": "infra:atlas-ingress",
+        "to": "project:03-Backend-Services/01-API-Gateway",
+        "lane": "road",
+        "topic": "services",
+        "name": "岛内服务接驳",
+        "status": "ok",
+        "basis": "config",
+        "detail": "Atlas Ingress 支撑 API Gateway"
+      },
+      {
+        "from": "infra:model-router",
+        "to": "project:01-AI-Engineering/01-Prompt-Lab",
+        "lane": "road",
+        "topic": "ai",
+        "name": "岛内服务接驳",
+        "status": "ok",
+        "basis": "config",
+        "detail": "Model Router 支撑 Prompt Lab"
+      },
+      {
+        "from": "infra:edge-cdn",
+        "to": "project:02-Frontend-Craft/01-Design-System",
+        "lane": "road",
+        "topic": "frontend",
+        "name": "岛内服务接驳",
+        "status": "ok",
+        "basis": "config",
+        "detail": "Edge Asset CDN 支撑 Design System"
+      },
+      {
+        "from": "infra:metrics-store",
+        "to": "project:03-Backend-Services/02-Event-Queue",
+        "lane": "road",
+        "topic": "services",
+        "name": "岛内服务接驳",
+        "status": "ok",
+        "basis": "config",
+        "detail": "Metrics Store 支撑 Event Queue"
+      },
+      {
+        "from": "infra:search-engine",
+        "to": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "lane": "road",
+        "topic": "knowledge",
+        "name": "岛内服务接驳",
+        "status": "ok",
+        "basis": "config",
+        "detail": "Search Indexer 支撑 Obsidian Templates"
+      },
+      {
+        "from": "infra:ci-runner",
+        "to": "project:05-Dev-Productivity/01-CLI-Toolkit",
+        "lane": "road",
+        "topic": "devops",
+        "name": "岛内服务接驳",
+        "status": "ok",
+        "basis": "config",
+        "detail": "Build Runner Pool 支撑 CLI Toolkit"
+      }
+    ],
+    "issues": [
+      {
+        "id": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "name": "RAG Pipeline",
+        "town": "ai-foundry",
+        "category": "project",
+        "shape": "compute",
+        "topic": "ai",
+        "status": "warn",
+        "summary": "面向 Markdown 知识库的混合召回、切块索引与引用溯源管道",
+        "source": "01-AI-Engineering/02-RAG-Pipeline/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "AI Engineering"
+          ],
+          [
+            "运行态",
+            "p0"
+          ],
+          [
+            "未完任务",
+            "2 项（P0: 1）"
+          ],
+          [
+            "文档规模",
+            "202 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "01-AI-Engineering/02-RAG-Pipeline",
+        "rate": 204840,
+        "active": 4,
+        "next": "优化混合检索重排延迟并压低长文档切块重叠率"
+      },
+      {
+        "id": "project:01-AI-Engineering/03-Agent-Workflow",
+        "name": "Agent Workflow",
+        "town": "ai-foundry",
+        "category": "project",
+        "shape": "spire",
+        "topic": "ai",
+        "status": "warn",
+        "summary": "状态机驱动的多阶段智能体编排引擎，支持人机确认与回放审计",
+        "source": "01-AI-Engineering/03-Agent-Workflow/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "AI Engineering"
+          ],
+          [
+            "运行态",
+            "p0"
+          ],
+          [
+            "未完任务",
+            "3 项（P0: 1）"
+          ],
+          [
+            "文档规模",
+            "261 词 · 2 篇"
+          ]
+        ],
+        "projectNodeId": "01-AI-Engineering/03-Agent-Workflow",
+        "rate": 229620,
+        "active": 5,
+        "next": "落地多阶段工具调用超时熔断与幂等重试护栏"
+      },
+      {
+        "id": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "name": "ThreeJS Canvas",
+        "town": "studio-deck",
+        "category": "project",
+        "shape": "tower",
+        "topic": "frontend",
+        "status": "warn",
+        "summary": "GPU 实例化合批 3D 浮岛城市渲染器，含海洋 Shader 与四维交通流",
+        "source": "02-Frontend-Craft/02-ThreeJS-Canvas/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "Frontend Craft"
+          ],
+          [
+            "运行态",
+            "p0"
+          ],
+          [
+            "未完任务",
+            "3 项（P0: 0）"
+          ],
+          [
+            "文档规模",
+            "285 词 · 2 篇"
+          ]
+        ],
+        "projectNodeId": "02-Frontend-Craft/02-ThreeJS-Canvas",
+        "rate": 119700,
+        "active": 5,
+        "next": "验证移动端触控双指缩放阻尼与 WebGL 丢失自动兜底"
+      },
+      {
+        "id": "project:03-Backend-Services/01-API-Gateway",
+        "name": "API Gateway",
+        "town": "core-hub",
+        "category": "project",
+        "shape": "arch",
+        "topic": "services",
+        "status": "warn",
+        "summary": "统一入口反向代理、鉴权中间件与多版本 API 路由分发层",
+        "source": "03-Backend-Services/01-API-Gateway/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "Backend Services"
+          ],
+          [
+            "运行态",
+            "p0"
+          ],
+          [
+            "未完任务",
+            "1 项（P0: 0）"
+          ],
+          [
+            "文档规模",
+            "169 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "03-Backend-Services/01-API-Gateway",
+        "rate": 70980,
+        "active": 3,
+        "next": "上线按路由维度的细粒度令牌桶限流策略"
+      },
+      {
+        "id": "project:03-Backend-Services/03-Observability",
+        "name": "Observability",
+        "town": "service-mesh",
+        "category": "project",
+        "shape": "radar",
+        "topic": "services",
+        "status": "warn",
+        "summary": "统一 Metrics、Logs、Traces 可观测性中枢与告警分诊面板",
+        "source": "03-Backend-Services/03-Observability/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "Backend Services"
+          ],
+          [
+            "运行态",
+            "p0"
+          ],
+          [
+            "未完任务",
+            "2 项（P0: 1）"
+          ],
+          [
+            "文档规模",
+            "155 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "03-Backend-Services/03-Observability",
+        "rate": 185100,
+        "active": 4,
+        "next": "校准跨服务链路采样率并演练 P0 告警降噪合并规则"
+      },
+      {
+        "id": "project:05-Dev-Productivity/02-CI-Automation",
+        "name": "CI Automation",
+        "town": "ops-harbor",
+        "category": "project",
+        "shape": "foundry",
+        "topic": "devops",
+        "status": "warn",
+        "summary": "自动化类型检查、构建验证、零泄密扫描与静态预览流水线",
+        "source": "05-Dev-Productivity/02-CI-Automation/00-Overview.md",
+        "details": [
+          [
+            "所属大区",
+            "Dev Productivity"
+          ],
+          [
+            "运行态",
+            "p0"
+          ],
+          [
+            "未完任务",
+            "1 项（P0: 1）"
+          ],
+          [
+            "文档规模",
+            "174 词 · 1 篇"
+          ]
+        ],
+        "projectNodeId": "05-Dev-Productivity/02-CI-Automation",
+        "rate": 193080,
+        "active": 3,
+        "next": "接入无头浏览器首屏渲染冒烟测试与控制台零报错门禁"
+      }
+    ]
+  },
+  "topology": {
+    "version": 1,
+    "generatedAt": "2026-12-29T04:14:52.840Z",
+    "title": "Atlas Demo Workspace · 分层依赖拓扑",
+    "nodes": [
+      {
+        "id": "region:1",
+        "kind": "site",
+        "name": "Platform Core",
+        "info": "1 座浮岛集群",
+        "state": "ok"
+      },
+      {
+        "id": "region:2",
+        "kind": "site",
+        "name": "AI Compute",
+        "info": "1 座浮岛集群",
+        "state": "ok"
+      },
+      {
+        "id": "region:3",
+        "kind": "site",
+        "name": "Experience Layer",
+        "info": "1 座浮岛集群",
+        "state": "ok"
+      },
+      {
+        "id": "region:4",
+        "kind": "site",
+        "name": "Backend Runtime",
+        "info": "1 座浮岛集群",
+        "state": "ok"
+      },
+      {
+        "id": "region:5",
+        "kind": "site",
+        "name": "Knowledge Ops",
+        "info": "1 座浮岛集群",
+        "state": "ok"
+      },
+      {
+        "id": "region:6",
+        "kind": "site",
+        "name": "Dev Productivity",
+        "info": "1 座浮岛集群",
+        "state": "ok"
+      },
+      {
+        "id": "gw:core-hub",
+        "kind": "router",
+        "name": "Core Hub · 中枢调度岛",
+        "info": "统一入口网关、配置中心与跨域事件总线中枢",
+        "detail": "坐标 (0, 0) · 半径 30 · 区域 Platform Core",
+        "carrier": "配置驱动浮岛 · 主题色 #ffcf80",
+        "owner": "region:1",
+        "state": "ok"
+      },
+      {
+        "id": "gw:ai-foundry",
+        "kind": "router",
+        "name": "AI Foundry · 智能工坊岛",
+        "info": "提示词实验、检索增强、智能体编排与评测基准集群",
+        "detail": "坐标 (-78, -46) · 半径 25 · 区域 AI Compute",
+        "carrier": "配置驱动浮岛 · 主题色 #c084fc",
+        "owner": "region:2",
+        "state": "ok"
+      },
+      {
+        "id": "gw:studio-deck",
+        "kind": "router",
+        "name": "Studio Deck · 界面工坊岛",
+        "info": "组件设计体系、Three.js 三维画布与渲染性能分析",
+        "detail": "坐标 (78, -44) · 半径 23 · 区域 Experience Layer",
+        "carrier": "配置驱动浮岛 · 主题色 #51def5",
+        "owner": "region:3",
+        "state": "ok"
+      },
+      {
+        "id": "gw:service-mesh",
+        "kind": "router",
+        "name": "Service Mesh · 服务集群岛",
+        "info": "事件队列、全链路可观测性与分布式缓存基础设施",
+        "detail": "坐标 (82, 48) · 半径 24 · 区域 Backend Runtime",
+        "carrier": "配置驱动浮岛 · 主题色 #7bd6b0",
+        "owner": "region:4",
+        "state": "ok"
+      },
+      {
+        "id": "gw:archive-isle",
+        "kind": "router",
+        "name": "Archive Isle · 知识港湾岛",
+        "info": "Obsidian 模板规范、自动摘要引擎与静态文档站点",
+        "detail": "坐标 (-78, 48) · 半径 23 · 区域 Knowledge Ops",
+        "carrier": "配置驱动浮岛 · 主题色 #f8bc7a",
+        "owner": "region:5",
+        "state": "ok"
+      },
+      {
+        "id": "gw:ops-harbor",
+        "kind": "router",
+        "name": "Ops Harbor · 研发港口岛",
+        "info": "CLI 工具箱、CI 自动化流水线与本地隔离沙箱",
+        "detail": "坐标 (2, 86) · 半径 23 · 区域 Dev Productivity",
+        "carrier": "配置驱动浮岛 · 主题色 #5bdbcf",
+        "owner": "region:6",
+        "state": "ok"
+      },
+      {
+        "id": "infra:atlas-ingress",
+        "kind": "app",
+        "name": "Atlas Ingress",
+        "info": "统一边缘入口与 TLS 路由门户",
+        "detail": "职责：统一北向流量接入与路径分发 · 协议：HTTPS / gRPC / WebSocket · SLO：99.95% · P95 18ms",
+        "owner": "gw:core-hub",
+        "state": "running"
+      },
+      {
+        "id": "asset:svc:infra:atlas-ingress",
+        "kind": "part",
+        "name": "Atlas Ingress Runtime",
+        "info": "统一北向流量接入与路径分发",
+        "detail": "职责: 统一北向流量接入与路径分发 | 协议: HTTPS / gRPC / WebSocket | SLO: 99.95% · P95 18ms",
+        "owner": "infra:atlas-ingress",
+        "state": "running"
+      },
+      {
+        "id": "infra:config-registry",
+        "kind": "app",
+        "name": "Config Registry",
+        "info": "多环境特性开关与声明式配置真源",
+        "detail": "职责：热更新配置下发与版本审计 · 一致性：快照签名校验 + 只读镜像",
+        "owner": "gw:core-hub",
+        "state": "running"
+      },
+      {
+        "id": "asset:svc:infra:config-registry",
+        "kind": "part",
+        "name": "Config Registry Runtime",
+        "info": "热更新配置下发与版本审计",
+        "detail": "职责: 热更新配置下发与版本审计 | 一致性: 快照签名校验 + 只读镜像",
+        "owner": "infra:config-registry",
+        "state": "running"
+      },
+      {
+        "id": "infra:event-mesh",
+        "kind": "app",
+        "name": "Event Mesh Hub",
+        "info": "跨岛异步事件汇聚与广播枢纽",
+        "detail": "职责：跨域主题路由与死信重试 · 吞吐：1.4k events/min（示例快照）",
+        "owner": "gw:core-hub",
+        "state": "running"
+      },
+      {
+        "id": "asset:svc:infra:event-mesh",
+        "kind": "part",
+        "name": "Event Mesh Hub Runtime",
+        "info": "跨域主题路由与死信重试",
+        "detail": "职责: 跨域主题路由与死信重试 | 吞吐: 1.4k events/min（示例快照）",
+        "owner": "infra:event-mesh",
+        "state": "running"
+      },
+      {
+        "id": "infra:model-router",
+        "kind": "app",
+        "name": "Model Router",
+        "info": "多模型推理路由、限流与降级网关",
+        "detail": "职责：按任务类型分派推理模型与超时熔断 · 回退：主备双通道自动切换",
+        "owner": "gw:ai-foundry",
+        "state": "running"
+      },
+      {
+        "id": "asset:svc:infra:model-router",
+        "kind": "part",
+        "name": "Model Router Runtime",
+        "info": "按任务类型分派推理模型与超时熔断",
+        "detail": "职责: 按任务类型分派推理模型与超时熔断 | 回退: 主备双通道自动切换",
+        "owner": "infra:model-router",
+        "state": "running"
+      },
+      {
+        "id": "infra:vector-index",
+        "kind": "app",
+        "name": "Vector Index",
+        "info": "混合语义检索与文档向量分片存储",
+        "detail": "职责：BM25 + Dense 混合召回 · 分片：4 逻辑分区 · 增量刷新",
+        "owner": "gw:ai-foundry",
+        "state": "running"
+      },
+      {
+        "id": "asset:svc:infra:vector-index",
+        "kind": "part",
+        "name": "Vector Index Runtime",
+        "info": "BM25 + Dense 混合召回",
+        "detail": "职责: BM25 + Dense 混合召回 | 分片: 4 逻辑分区 · 增量刷新",
+        "owner": "infra:vector-index",
+        "state": "running"
+      },
+      {
+        "id": "infra:edge-cdn",
+        "kind": "app",
+        "name": "Edge Asset CDN",
+        "info": "静态资源、Shader 资产与文档包分发站",
+        "detail": "职责：不可变哈希静态资产缓存 · 缓存命中：97.8%（示例指标）",
+        "owner": "gw:studio-deck",
+        "state": "running"
+      },
+      {
+        "id": "asset:svc:infra:edge-cdn",
+        "kind": "part",
+        "name": "Edge Asset CDN Runtime",
+        "info": "不可变哈希静态资产缓存",
+        "detail": "职责: 不可变哈希静态资产缓存 | 缓存命中: 97.8%（示例指标）",
+        "owner": "infra:edge-cdn",
+        "state": "running"
+      },
+      {
+        "id": "infra:metrics-store",
+        "kind": "app",
+        "name": "Metrics Store",
+        "info": "时序指标聚合、告警规则与链路采样仓",
+        "detail": "职责：全集群指标抓取与延迟分位分析 · 保留窗口：30 天高精 / 180 天降采样",
+        "owner": "gw:service-mesh",
+        "state": "running"
+      },
+      {
+        "id": "asset:svc:infra:metrics-store",
+        "kind": "part",
+        "name": "Metrics Store Runtime",
+        "info": "全集群指标抓取与延迟分位分析",
+        "detail": "职责: 全集群指标抓取与延迟分位分析 | 保留窗口: 30 天高精 / 180 天降采样",
+        "owner": "infra:metrics-store",
+        "state": "running"
+      },
+      {
+        "id": "infra:search-engine",
+        "kind": "app",
+        "name": "Search Indexer",
+        "info": "Markdown 全文倒排索引与知识图谱缓存",
+        "detail": "职责：Frontmatter 解析与双链关系索引 · 重建耗时：< 120ms（示例基准）",
+        "owner": "gw:archive-isle",
+        "state": "running"
+      },
+      {
+        "id": "asset:svc:infra:search-engine",
+        "kind": "part",
+        "name": "Search Indexer Runtime",
+        "info": "Frontmatter 解析与双链关系索引",
+        "detail": "职责: Frontmatter 解析与双链关系索引 | 重建耗时: < 120ms（示例基准）",
+        "owner": "infra:search-engine",
+        "state": "running"
+      },
+      {
+        "id": "infra:ci-runner",
+        "kind": "app",
+        "name": "Build Runner Pool",
+        "info": "容器化构建、类型校验与零泄密扫描节点池",
+        "detail": "职责：PR 质量门禁与静态产物打包 · 并发槽：4 个隔离容器工作槽",
+        "owner": "gw:ops-harbor",
+        "state": "running"
+      },
+      {
+        "id": "asset:svc:infra:ci-runner",
+        "kind": "part",
+        "name": "Build Runner Pool Runtime",
+        "info": "PR 质量门禁与静态产物打包",
+        "detail": "职责: PR 质量门禁与静态产物打包 | 并发槽: 4 个隔离容器工作槽",
+        "owner": "infra:ci-runner",
+        "state": "running"
+      },
+      {
+        "id": "project:01-AI-Engineering/01-Prompt-Lab",
+        "kind": "device",
+        "name": "Prompt Lab",
+        "info": "结构化提示词版本库、变量模板与多模型对比沙盒",
+        "detail": "所属大区：AI Engineering · 运行态：active · 未完任务：2 项（P0: 0） · 文档规模：190 词 · 1 篇",
+        "owner": "gw:ai-foundry",
+        "state": "running",
+        "projectNodeId": "01-AI-Engineering/01-Prompt-Lab"
+      },
+      {
+        "id": "asset:doc:01-AI-Engineering/01-Prompt-Lab",
+        "kind": "unit",
+        "name": "Prompt Lab · 入口文档",
+        "info": "01-AI-Engineering/01-Prompt-Lab/00-Overview.md",
+        "detail": "运行 prompt-lab diff 比较两版系统提示词的召回与格式稳定率",
+        "owner": "project:01-AI-Engineering/01-Prompt-Lab",
+        "state": "ok"
+      },
+      {
+        "id": "asset:web:01-AI-Engineering/01-Prompt-Lab:Prompt Lab Docs",
+        "kind": "entry",
+        "name": "Prompt Lab Docs",
+        "info": "https://prompt-lab.atlas-demo.example/docs",
+        "detail": "示例服务入口 (https://prompt-lab.atlas-demo.example/docs)",
+        "owner": "project:01-AI-Engineering/01-Prompt-Lab",
+        "state": "configured"
+      },
+      {
+        "id": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "device",
+        "name": "RAG Pipeline",
+        "info": "面向 Markdown 知识库的混合召回、切块索引与引用溯源管道",
+        "detail": "所属大区：AI Engineering · 运行态：p0 · 未完任务：2 项（P0: 1） · 文档规模：202 词 · 1 篇",
+        "owner": "gw:ai-foundry",
+        "state": "warn",
+        "projectNodeId": "01-AI-Engineering/02-RAG-Pipeline"
+      },
+      {
+        "id": "asset:doc:01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "unit",
+        "name": "RAG Pipeline · 入口文档",
+        "info": "01-AI-Engineering/02-RAG-Pipeline/00-Overview.md",
+        "detail": "执行 rag-cli ingest --vault ./examples/demo-vault 构建增量索引",
+        "owner": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "state": "ok"
+      },
+      {
+        "id": "asset:web:01-AI-Engineering/02-RAG-Pipeline:RAG Playground",
+        "kind": "entry",
+        "name": "RAG Playground",
+        "info": "https://rag.atlas-demo.example/playground",
+        "detail": "示例服务入口 (https://rag.atlas-demo.example/playground)",
+        "owner": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "state": "configured"
+      },
+      {
+        "id": "project:01-AI-Engineering/03-Agent-Workflow",
+        "kind": "device",
+        "name": "Agent Workflow",
+        "info": "状态机驱动的多阶段智能体编排引擎，支持人机确认与回放审计",
+        "detail": "所属大区：AI Engineering · 运行态：p0 · 未完任务：3 项（P0: 1） · 文档规模：261 词 · 2 篇",
+        "owner": "gw:ai-foundry",
+        "state": "warn",
+        "projectNodeId": "01-AI-Engineering/03-Agent-Workflow"
+      },
+      {
+        "id": "asset:doc:01-AI-Engineering/03-Agent-Workflow",
+        "kind": "unit",
+        "name": "Agent Workflow · 入口文档",
+        "info": "01-AI-Engineering/03-Agent-Workflow/00-Overview.md",
+        "detail": "在配置文件声明 DAG 节点后运行 workflow run --dry-run 预览轨迹",
+        "owner": "project:01-AI-Engineering/03-Agent-Workflow",
+        "state": "ok"
+      },
+      {
+        "id": "project:01-AI-Engineering/04-Eval-Bench",
+        "kind": "device",
+        "name": "Eval Bench",
+        "info": "自动化离线评测基准，覆盖准确率、格式合规率与延迟分布",
+        "detail": "所属大区：AI Engineering · 运行态：dry_run · 未完任务：2 项（P0: 0） · 文档规模：171 词 · 1 篇",
+        "owner": "gw:ai-foundry",
+        "state": "running",
+        "projectNodeId": "01-AI-Engineering/04-Eval-Bench"
+      },
+      {
+        "id": "asset:doc:01-AI-Engineering/04-Eval-Bench",
+        "kind": "unit",
+        "name": "Eval Bench · 入口文档",
+        "info": "01-AI-Engineering/04-Eval-Bench/00-Overview.md",
+        "detail": "执行 eval-bench run --suite golden 生成 Markdown 对比报告",
+        "owner": "project:01-AI-Engineering/04-Eval-Bench",
+        "state": "ok"
+      },
+      {
+        "id": "project:02-Frontend-Craft/01-Design-System",
+        "kind": "device",
+        "name": "Design System",
+        "info": "语义暗黑配色令牌、可访问组件原语与跨视图一致设计语言",
+        "detail": "所属大区：Frontend Craft · 运行态：evergreen · 未完任务：1 项（P0: 0） · 文档规模：161 词 · 1 篇",
+        "owner": "gw:studio-deck",
+        "state": "running",
+        "projectNodeId": "02-Frontend-Craft/01-Design-System"
+      },
+      {
+        "id": "asset:doc:02-Frontend-Craft/01-Design-System",
+        "kind": "unit",
+        "name": "Design System · 入口文档",
+        "info": "02-Frontend-Craft/01-Design-System/00-Overview.md",
+        "detail": "引入 themeTokens.ts 并在根节点声明 data-atlas-theme 切换皮肤",
+        "owner": "project:02-Frontend-Craft/01-Design-System",
+        "state": "ok"
+      },
+      {
+        "id": "asset:web:02-Frontend-Craft/01-Design-System:Design Tokens",
+        "kind": "entry",
+        "name": "Design Tokens",
+        "info": "https://design.atlas-demo.example/",
+        "detail": "示例服务入口 (https://design.atlas-demo.example/)",
+        "owner": "project:02-Frontend-Craft/01-Design-System",
+        "state": "configured"
+      },
+      {
+        "id": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "kind": "device",
+        "name": "ThreeJS Canvas",
+        "info": "GPU 实例化合批 3D 浮岛城市渲染器，含海洋 Shader 与四维交通流",
+        "detail": "所属大区：Frontend Craft · 运行态：p0 · 未完任务：3 项（P0: 0） · 文档规模：285 词 · 2 篇",
+        "owner": "gw:studio-deck",
+        "state": "warn",
+        "projectNodeId": "02-Frontend-Craft/02-ThreeJS-Canvas"
+      },
+      {
+        "id": "asset:doc:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "kind": "unit",
+        "name": "ThreeJS Canvas · 入口文档",
+        "info": "02-Frontend-Craft/02-ThreeJS-Canvas/00-Overview.md",
+        "detail": "传入 islands.config.json 与静态快照即可一键构建 3D 知识群岛",
+        "owner": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "state": "ok"
+      },
+      {
+        "id": "asset:web:02-Frontend-Craft/02-ThreeJS-Canvas:3D City Preview",
+        "kind": "entry",
+        "name": "3D City Preview",
+        "info": "http://localhost:4173/?mode=codecity",
+        "ports": ":4173",
+        "detail": "示例服务入口 (http://localhost:4173/?mode=codecity)",
+        "owner": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "state": "configured"
+      },
+      {
+        "id": "project:02-Frontend-Craft/03-Perf-Profiling",
+        "kind": "device",
+        "name": "Perf Profiling",
+        "info": "前端渲染帧率、首屏包体与 SVG/WebGL 内存占用基准分析",
+        "detail": "所属大区：Frontend Craft · 运行态：active · 未完任务：1 项（P0: 0） · 文档规模：136 词 · 1 篇",
+        "owner": "gw:studio-deck",
+        "state": "running",
+        "projectNodeId": "02-Frontend-Craft/03-Perf-Profiling"
+      },
+      {
+        "id": "asset:doc:02-Frontend-Craft/03-Perf-Profiling",
+        "kind": "unit",
+        "name": "Perf Profiling · 入口文档",
+        "info": "02-Frontend-Craft/03-Perf-Profiling/00-Overview.md",
+        "detail": "启动 vite build 后运行包体分析与 headless FPS 采样脚本",
+        "owner": "project:02-Frontend-Craft/03-Perf-Profiling",
+        "state": "ok"
+      },
+      {
+        "id": "project:03-Backend-Services/01-API-Gateway",
+        "kind": "device",
+        "name": "API Gateway",
+        "info": "统一入口反向代理、鉴权中间件与多版本 API 路由分发层",
+        "detail": "所属大区：Backend Services · 运行态：p0 · 未完任务：1 项（P0: 0） · 文档规模：169 词 · 1 篇",
+        "owner": "gw:core-hub",
+        "state": "warn",
+        "projectNodeId": "03-Backend-Services/01-API-Gateway"
+      },
+      {
+        "id": "asset:doc:03-Backend-Services/01-API-Gateway",
+        "kind": "unit",
+        "name": "API Gateway · 入口文档",
+        "info": "03-Backend-Services/01-API-Gateway/00-Overview.md",
+        "detail": "在 routes.yaml 声明上游路径前缀并执行 gateway validate 校验",
+        "owner": "project:03-Backend-Services/01-API-Gateway",
+        "state": "ok"
+      },
+      {
+        "id": "asset:web:03-Backend-Services/01-API-Gateway:Gateway Health",
+        "kind": "entry",
+        "name": "Gateway Health",
+        "info": "https://gateway.atlas-demo.example/health",
+        "detail": "示例服务入口 (https://gateway.atlas-demo.example/health)",
+        "owner": "project:03-Backend-Services/01-API-Gateway",
+        "state": "configured"
+      },
+      {
+        "id": "project:03-Backend-Services/02-Event-Queue",
+        "kind": "device",
+        "name": "Event Queue",
+        "info": "可靠异步事件总线与消费者组管理，支撑解耦任务削峰填谷",
+        "detail": "所属大区：Backend Services · 运行态：active · 未完任务：1 项（P0: 0） · 文档规模：151 词 · 1 篇",
+        "owner": "gw:service-mesh",
+        "state": "running",
+        "projectNodeId": "03-Backend-Services/02-Event-Queue"
+      },
+      {
+        "id": "asset:doc:03-Backend-Services/02-Event-Queue",
+        "kind": "unit",
+        "name": "Event Queue · 入口文档",
+        "info": "03-Backend-Services/02-Event-Queue/00-Overview.md",
+        "detail": "使用 queue-cli inspect --topic digest.jobs 查看消费积压与重试计数",
+        "owner": "project:03-Backend-Services/02-Event-Queue",
+        "state": "ok"
+      },
+      {
+        "id": "project:03-Backend-Services/03-Observability",
+        "kind": "device",
+        "name": "Observability",
+        "info": "统一 Metrics、Logs、Traces 可观测性中枢与告警分诊面板",
+        "detail": "所属大区：Backend Services · 运行态：p0 · 未完任务：2 项（P0: 1） · 文档规模：155 词 · 1 篇",
+        "owner": "gw:service-mesh",
+        "state": "warn",
+        "projectNodeId": "03-Backend-Services/03-Observability"
+      },
+      {
+        "id": "asset:doc:03-Backend-Services/03-Observability",
+        "kind": "unit",
+        "name": "Observability · 入口文档",
+        "info": "03-Backend-Services/03-Observability/00-Overview.md",
+        "detail": "打开仪表盘按 service 与 trace_id 定位端到端延迟瓶颈",
+        "owner": "project:03-Backend-Services/03-Observability",
+        "state": "ok"
+      },
+      {
+        "id": "asset:web:03-Backend-Services/03-Observability:Telemetry Console",
+        "kind": "entry",
+        "name": "Telemetry Console",
+        "info": "https://telemetry.atlas-demo.example/",
+        "detail": "示例服务入口 (https://telemetry.atlas-demo.example/)",
+        "owner": "project:03-Backend-Services/03-Observability",
+        "state": "configured"
+      },
+      {
+        "id": "project:03-Backend-Services/04-Cache-Layer",
+        "kind": "device",
+        "name": "Cache Layer",
+        "info": "多级内存与分布式缓存层，降低热点查询延迟并保护下游存储",
+        "detail": "所属大区：Backend Services · 运行态：evergreen · 未完任务：1 项（P0: 0） · 文档规模：129 词 · 1 篇",
+        "owner": "gw:service-mesh",
+        "state": "running",
+        "projectNodeId": "03-Backend-Services/04-Cache-Layer"
+      },
+      {
+        "id": "asset:doc:03-Backend-Services/04-Cache-Layer",
+        "kind": "unit",
+        "name": "Cache Layer · 入口文档",
+        "info": "03-Backend-Services/04-Cache-Layer/00-Overview.md",
+        "detail": "按命名空间设置 TTL 与版本前缀，发布时通过键版本平滑失效",
+        "owner": "project:03-Backend-Services/04-Cache-Layer",
+        "state": "ok"
+      },
+      {
+        "id": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "kind": "device",
+        "name": "Obsidian Templates",
+        "info": "统一两层目录约定、YAML Frontmatter 模板与双轨任务标记规范",
+        "detail": "所属大区：Knowledge Ops · 运行态：evergreen · 未完任务：1 项（P0: 0） · 文档规模：137 词 · 1 篇",
+        "owner": "gw:archive-isle",
+        "state": "running",
+        "projectNodeId": "04-Knowledge-Ops/01-Obsidian-Templates"
+      },
+      {
+        "id": "asset:doc:04-Knowledge-Ops/01-Obsidian-Templates",
+        "kind": "unit",
+        "name": "Obsidian Templates · 入口文档",
+        "info": "04-Knowledge-Ops/01-Obsidian-Templates/00-Overview.md",
+        "detail": "新建项目目录时复制 00-Overview.md 模板并填写 status/priority/map_flows",
+        "owner": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "state": "ok"
+      },
+      {
+        "id": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "kind": "device",
+        "name": "Auto Digest",
+        "info": "基于内容哈希的增量笔记摘要、待办提炼与周报归档流水线",
+        "detail": "所属大区：Knowledge Ops · 运行态：active · 未完任务：2 项（P0: 0） · 文档规模：158 词 · 1 篇",
+        "owner": "gw:archive-isle",
+        "state": "running",
+        "projectNodeId": "04-Knowledge-Ops/02-Auto-Digest"
+      },
+      {
+        "id": "asset:doc:04-Knowledge-Ops/02-Auto-Digest",
+        "kind": "unit",
+        "name": "Auto Digest · 入口文档",
+        "info": "04-Knowledge-Ops/02-Auto-Digest/00-Overview.md",
+        "detail": "运行 node scripts/scan-vault.mjs 编译增量知识快照与摘要清单",
+        "owner": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "state": "ok"
+      },
+      {
+        "id": "project:04-Knowledge-Ops/03-Static-Docs",
+        "kind": "device",
+        "name": "Static Docs",
+        "info": "脱敏静态知识站点与交互式 Vault Atlas 图谱打包发布体系",
+        "detail": "所属大区：Knowledge Ops · 运行态：evergreen · 未完任务：1 项（P0: 0） · 文档规模：156 词 · 1 篇",
+        "owner": "gw:archive-isle",
+        "state": "running",
+        "projectNodeId": "04-Knowledge-Ops/03-Static-Docs"
+      },
+      {
+        "id": "asset:doc:04-Knowledge-Ops/03-Static-Docs",
+        "kind": "unit",
+        "name": "Static Docs · 入口文档",
+        "info": "04-Knowledge-Ops/03-Static-Docs/00-Overview.md",
+        "detail": "执行 npm run scan && npm run build 输出纯静态单页预览站点",
+        "owner": "project:04-Knowledge-Ops/03-Static-Docs",
+        "state": "ok"
+      },
+      {
+        "id": "asset:web:04-Knowledge-Ops/03-Static-Docs:Atlas Docs",
+        "kind": "entry",
+        "name": "Atlas Docs",
+        "info": "https://docs.atlas-demo.example/",
+        "detail": "示例服务入口 (https://docs.atlas-demo.example/)",
+        "owner": "project:04-Knowledge-Ops/03-Static-Docs",
+        "state": "configured"
+      },
+      {
+        "id": "project:05-Dev-Productivity/01-CLI-Toolkit",
+        "kind": "device",
+        "name": "CLI Toolkit",
+        "info": "面向开发者的统一命令行脚手架，覆盖笔记扫描、校验与本地预览",
+        "detail": "所属大区：Dev Productivity · 运行态：evergreen · 未完任务：1 项（P0: 0） · 文档规模：140 词 · 1 篇",
+        "owner": "gw:ops-harbor",
+        "state": "running",
+        "projectNodeId": "05-Dev-Productivity/01-CLI-Toolkit"
+      },
+      {
+        "id": "asset:doc:05-Dev-Productivity/01-CLI-Toolkit",
+        "kind": "unit",
+        "name": "CLI Toolkit · 入口文档",
+        "info": "05-Dev-Productivity/01-CLI-Toolkit/00-Overview.md",
+        "detail": "执行 npm run scan -- --vault ./my-vault 编译自定义笔记库快照",
+        "owner": "project:05-Dev-Productivity/01-CLI-Toolkit",
+        "state": "ok"
+      },
+      {
+        "id": "project:05-Dev-Productivity/02-CI-Automation",
+        "kind": "device",
+        "name": "CI Automation",
+        "info": "自动化类型检查、构建验证、零泄密扫描与静态预览流水线",
+        "detail": "所属大区：Dev Productivity · 运行态：p0 · 未完任务：1 项（P0: 1） · 文档规模：174 词 · 1 篇",
+        "owner": "gw:ops-harbor",
+        "state": "warn",
+        "projectNodeId": "05-Dev-Productivity/02-CI-Automation"
+      },
+      {
+        "id": "asset:doc:05-Dev-Productivity/02-CI-Automation",
+        "kind": "unit",
+        "name": "CI Automation · 入口文档",
+        "info": "05-Dev-Productivity/02-CI-Automation/00-Overview.md",
+        "detail": "在提交前运行 npm run check:leak && npm run build 完成本地门禁自检",
+        "owner": "project:05-Dev-Productivity/02-CI-Automation",
+        "state": "ok"
+      },
+      {
+        "id": "project:05-Dev-Productivity/03-Local-Sandbox",
+        "kind": "device",
+        "name": "Local Sandbox",
+        "info": "可复现本地隔离开发沙箱，一键验证冷启动与端到端联调",
+        "detail": "所属大区：Dev Productivity · 运行态：dry_run · 未完任务：1 项（P0: 0） · 文档规模：163 词 · 1 篇",
+        "owner": "gw:ops-harbor",
+        "state": "running",
+        "projectNodeId": "05-Dev-Productivity/03-Local-Sandbox"
+      },
+      {
+        "id": "asset:doc:05-Dev-Productivity/03-Local-Sandbox",
+        "kind": "unit",
+        "name": "Local Sandbox · 入口文档",
+        "info": "05-Dev-Productivity/03-Local-Sandbox/00-Overview.md",
+        "detail": "复制 .env.example 后执行 sandbox up 启动无状态本地测试环境",
+        "owner": "project:05-Dev-Productivity/03-Local-Sandbox",
+        "state": "ok"
+      }
+    ],
+    "links": [
+      {
+        "from": "gw:core-hub",
+        "to": "region:1",
+        "kind": "接入",
+        "label": "所属域",
+        "detail": "Core Hub 归属 Platform Core",
+        "state": "ok"
+      },
+      {
+        "from": "gw:ai-foundry",
+        "to": "region:2",
+        "kind": "接入",
+        "label": "所属域",
+        "detail": "AI Foundry 归属 AI Compute",
+        "state": "ok"
+      },
+      {
+        "from": "gw:studio-deck",
+        "to": "region:3",
+        "kind": "接入",
+        "label": "所属域",
+        "detail": "Studio Deck 归属 Experience Layer",
+        "state": "ok"
+      },
+      {
+        "from": "gw:service-mesh",
+        "to": "region:4",
+        "kind": "接入",
+        "label": "所属域",
+        "detail": "Service Mesh 归属 Backend Runtime",
+        "state": "ok"
+      },
+      {
+        "from": "gw:archive-isle",
+        "to": "region:5",
+        "kind": "接入",
+        "label": "所属域",
+        "detail": "Archive Isle 归属 Knowledge Ops",
+        "state": "ok"
+      },
+      {
+        "from": "gw:ops-harbor",
+        "to": "region:6",
+        "kind": "接入",
+        "label": "所属域",
+        "detail": "Ops Harbor 归属 Dev Productivity",
+        "state": "ok"
+      },
+      {
+        "from": "infra:atlas-ingress",
+        "to": "gw:core-hub",
+        "kind": "接入",
+        "label": "基础设施",
+        "detail": "Atlas Ingress 部署于 Core Hub",
+        "state": "running"
+      },
+      {
+        "from": "asset:svc:infra:atlas-ingress",
+        "to": "infra:atlas-ingress",
+        "kind": "部署",
+        "label": "核心实例",
+        "detail": "统一边缘入口与 TLS 路由门户",
+        "state": "running"
+      },
+      {
+        "from": "infra:config-registry",
+        "to": "gw:core-hub",
+        "kind": "接入",
+        "label": "基础设施",
+        "detail": "Config Registry 部署于 Core Hub",
+        "state": "running"
+      },
+      {
+        "from": "asset:svc:infra:config-registry",
+        "to": "infra:config-registry",
+        "kind": "部署",
+        "label": "核心实例",
+        "detail": "多环境特性开关与声明式配置真源",
+        "state": "running"
+      },
+      {
+        "from": "infra:event-mesh",
+        "to": "gw:core-hub",
+        "kind": "接入",
+        "label": "基础设施",
+        "detail": "Event Mesh Hub 部署于 Core Hub",
+        "state": "running"
+      },
+      {
+        "from": "asset:svc:infra:event-mesh",
+        "to": "infra:event-mesh",
+        "kind": "部署",
+        "label": "核心实例",
+        "detail": "跨岛异步事件汇聚与广播枢纽",
+        "state": "running"
+      },
+      {
+        "from": "infra:model-router",
+        "to": "gw:ai-foundry",
+        "kind": "接入",
+        "label": "基础设施",
+        "detail": "Model Router 部署于 AI Foundry",
+        "state": "running"
+      },
+      {
+        "from": "asset:svc:infra:model-router",
+        "to": "infra:model-router",
+        "kind": "部署",
+        "label": "核心实例",
+        "detail": "多模型推理路由、限流与降级网关",
+        "state": "running"
+      },
+      {
+        "from": "infra:vector-index",
+        "to": "gw:ai-foundry",
+        "kind": "接入",
+        "label": "基础设施",
+        "detail": "Vector Index 部署于 AI Foundry",
+        "state": "running"
+      },
+      {
+        "from": "asset:svc:infra:vector-index",
+        "to": "infra:vector-index",
+        "kind": "部署",
+        "label": "核心实例",
+        "detail": "混合语义检索与文档向量分片存储",
+        "state": "running"
+      },
+      {
+        "from": "infra:edge-cdn",
+        "to": "gw:studio-deck",
+        "kind": "接入",
+        "label": "基础设施",
+        "detail": "Edge Asset CDN 部署于 Studio Deck",
+        "state": "running"
+      },
+      {
+        "from": "asset:svc:infra:edge-cdn",
+        "to": "infra:edge-cdn",
+        "kind": "部署",
+        "label": "核心实例",
+        "detail": "静态资源、Shader 资产与文档包分发站",
+        "state": "running"
+      },
+      {
+        "from": "infra:metrics-store",
+        "to": "gw:service-mesh",
+        "kind": "接入",
+        "label": "基础设施",
+        "detail": "Metrics Store 部署于 Service Mesh",
+        "state": "running"
+      },
+      {
+        "from": "asset:svc:infra:metrics-store",
+        "to": "infra:metrics-store",
+        "kind": "部署",
+        "label": "核心实例",
+        "detail": "时序指标聚合、告警规则与链路采样仓",
+        "state": "running"
+      },
+      {
+        "from": "infra:search-engine",
+        "to": "gw:archive-isle",
+        "kind": "接入",
+        "label": "基础设施",
+        "detail": "Search Indexer 部署于 Archive Isle",
+        "state": "running"
+      },
+      {
+        "from": "asset:svc:infra:search-engine",
+        "to": "infra:search-engine",
+        "kind": "部署",
+        "label": "核心实例",
+        "detail": "Markdown 全文倒排索引与知识图谱缓存",
+        "state": "running"
+      },
+      {
+        "from": "infra:ci-runner",
+        "to": "gw:ops-harbor",
+        "kind": "接入",
+        "label": "基础设施",
+        "detail": "Build Runner Pool 部署于 Ops Harbor",
+        "state": "running"
+      },
+      {
+        "from": "asset:svc:infra:ci-runner",
+        "to": "infra:ci-runner",
+        "kind": "部署",
+        "label": "核心实例",
+        "detail": "容器化构建、类型校验与零泄密扫描节点池",
+        "state": "running"
+      },
+      {
+        "from": "project:01-AI-Engineering/01-Prompt-Lab",
+        "to": "gw:ai-foundry",
+        "kind": "接入",
+        "label": "项目节点",
+        "detail": "Prompt Lab 部署于 AI Foundry",
+        "state": "running"
+      },
+      {
+        "from": "asset:doc:01-AI-Engineering/01-Prompt-Lab",
+        "to": "project:01-AI-Engineering/01-Prompt-Lab",
+        "kind": "部署",
+        "label": "Markdown 真源",
+        "detail": "01-AI-Engineering/01-Prompt-Lab/00-Overview.md",
+        "state": "ok"
+      },
+      {
+        "from": "asset:web:01-AI-Engineering/01-Prompt-Lab:Prompt Lab Docs",
+        "to": "project:01-AI-Engineering/01-Prompt-Lab",
+        "kind": "部署",
+        "label": "Web 入口",
+        "detail": "https://prompt-lab.atlas-demo.example/docs",
+        "state": "configured"
+      },
+      {
+        "from": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "to": "gw:ai-foundry",
+        "kind": "接入",
+        "label": "项目节点",
+        "detail": "RAG Pipeline 部署于 AI Foundry",
+        "state": "warn"
+      },
+      {
+        "from": "asset:doc:01-AI-Engineering/02-RAG-Pipeline",
+        "to": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "部署",
+        "label": "Markdown 真源",
+        "detail": "01-AI-Engineering/02-RAG-Pipeline/00-Overview.md",
+        "state": "ok"
+      },
+      {
+        "from": "asset:web:01-AI-Engineering/02-RAG-Pipeline:RAG Playground",
+        "to": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "部署",
+        "label": "Web 入口",
+        "detail": "https://rag.atlas-demo.example/playground",
+        "state": "configured"
+      },
+      {
+        "from": "project:01-AI-Engineering/03-Agent-Workflow",
+        "to": "gw:ai-foundry",
+        "kind": "接入",
+        "label": "项目节点",
+        "detail": "Agent Workflow 部署于 AI Foundry",
+        "state": "warn"
+      },
+      {
+        "from": "asset:doc:01-AI-Engineering/03-Agent-Workflow",
+        "to": "project:01-AI-Engineering/03-Agent-Workflow",
+        "kind": "部署",
+        "label": "Markdown 真源",
+        "detail": "01-AI-Engineering/03-Agent-Workflow/00-Overview.md",
+        "state": "ok"
+      },
+      {
+        "from": "project:01-AI-Engineering/04-Eval-Bench",
+        "to": "gw:ai-foundry",
+        "kind": "接入",
+        "label": "项目节点",
+        "detail": "Eval Bench 部署于 AI Foundry",
+        "state": "running"
+      },
+      {
+        "from": "asset:doc:01-AI-Engineering/04-Eval-Bench",
+        "to": "project:01-AI-Engineering/04-Eval-Bench",
+        "kind": "部署",
+        "label": "Markdown 真源",
+        "detail": "01-AI-Engineering/04-Eval-Bench/00-Overview.md",
+        "state": "ok"
+      },
+      {
+        "from": "project:02-Frontend-Craft/01-Design-System",
+        "to": "gw:studio-deck",
+        "kind": "接入",
+        "label": "项目节点",
+        "detail": "Design System 部署于 Studio Deck",
+        "state": "running"
+      },
+      {
+        "from": "asset:doc:02-Frontend-Craft/01-Design-System",
+        "to": "project:02-Frontend-Craft/01-Design-System",
+        "kind": "部署",
+        "label": "Markdown 真源",
+        "detail": "02-Frontend-Craft/01-Design-System/00-Overview.md",
+        "state": "ok"
+      },
+      {
+        "from": "asset:web:02-Frontend-Craft/01-Design-System:Design Tokens",
+        "to": "project:02-Frontend-Craft/01-Design-System",
+        "kind": "部署",
+        "label": "Web 入口",
+        "detail": "https://design.atlas-demo.example/",
+        "state": "configured"
+      },
+      {
+        "from": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "to": "gw:studio-deck",
+        "kind": "接入",
+        "label": "项目节点",
+        "detail": "ThreeJS Canvas 部署于 Studio Deck",
+        "state": "warn"
+      },
+      {
+        "from": "asset:doc:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "to": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "kind": "部署",
+        "label": "Markdown 真源",
+        "detail": "02-Frontend-Craft/02-ThreeJS-Canvas/00-Overview.md",
+        "state": "ok"
+      },
+      {
+        "from": "asset:web:02-Frontend-Craft/02-ThreeJS-Canvas:3D City Preview",
+        "to": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "kind": "部署",
+        "label": "Web 入口",
+        "detail": "http://localhost:4173/?mode=codecity",
+        "state": "configured"
+      },
+      {
+        "from": "project:02-Frontend-Craft/03-Perf-Profiling",
+        "to": "gw:studio-deck",
+        "kind": "接入",
+        "label": "项目节点",
+        "detail": "Perf Profiling 部署于 Studio Deck",
+        "state": "running"
+      },
+      {
+        "from": "asset:doc:02-Frontend-Craft/03-Perf-Profiling",
+        "to": "project:02-Frontend-Craft/03-Perf-Profiling",
+        "kind": "部署",
+        "label": "Markdown 真源",
+        "detail": "02-Frontend-Craft/03-Perf-Profiling/00-Overview.md",
+        "state": "ok"
+      },
+      {
+        "from": "project:03-Backend-Services/01-API-Gateway",
+        "to": "gw:core-hub",
+        "kind": "接入",
+        "label": "项目节点",
+        "detail": "API Gateway 部署于 Core Hub",
+        "state": "warn"
+      },
+      {
+        "from": "asset:doc:03-Backend-Services/01-API-Gateway",
+        "to": "project:03-Backend-Services/01-API-Gateway",
+        "kind": "部署",
+        "label": "Markdown 真源",
+        "detail": "03-Backend-Services/01-API-Gateway/00-Overview.md",
+        "state": "ok"
+      },
+      {
+        "from": "asset:web:03-Backend-Services/01-API-Gateway:Gateway Health",
+        "to": "project:03-Backend-Services/01-API-Gateway",
+        "kind": "部署",
+        "label": "Web 入口",
+        "detail": "https://gateway.atlas-demo.example/health",
+        "state": "configured"
+      },
+      {
+        "from": "project:03-Backend-Services/02-Event-Queue",
+        "to": "gw:service-mesh",
+        "kind": "接入",
+        "label": "项目节点",
+        "detail": "Event Queue 部署于 Service Mesh",
+        "state": "running"
+      },
+      {
+        "from": "asset:doc:03-Backend-Services/02-Event-Queue",
+        "to": "project:03-Backend-Services/02-Event-Queue",
+        "kind": "部署",
+        "label": "Markdown 真源",
+        "detail": "03-Backend-Services/02-Event-Queue/00-Overview.md",
+        "state": "ok"
+      },
+      {
+        "from": "project:03-Backend-Services/03-Observability",
+        "to": "gw:service-mesh",
+        "kind": "接入",
+        "label": "项目节点",
+        "detail": "Observability 部署于 Service Mesh",
+        "state": "warn"
+      },
+      {
+        "from": "asset:doc:03-Backend-Services/03-Observability",
+        "to": "project:03-Backend-Services/03-Observability",
+        "kind": "部署",
+        "label": "Markdown 真源",
+        "detail": "03-Backend-Services/03-Observability/00-Overview.md",
+        "state": "ok"
+      },
+      {
+        "from": "asset:web:03-Backend-Services/03-Observability:Telemetry Console",
+        "to": "project:03-Backend-Services/03-Observability",
+        "kind": "部署",
+        "label": "Web 入口",
+        "detail": "https://telemetry.atlas-demo.example/",
+        "state": "configured"
+      },
+      {
+        "from": "project:03-Backend-Services/04-Cache-Layer",
+        "to": "gw:service-mesh",
+        "kind": "接入",
+        "label": "项目节点",
+        "detail": "Cache Layer 部署于 Service Mesh",
+        "state": "running"
+      },
+      {
+        "from": "asset:doc:03-Backend-Services/04-Cache-Layer",
+        "to": "project:03-Backend-Services/04-Cache-Layer",
+        "kind": "部署",
+        "label": "Markdown 真源",
+        "detail": "03-Backend-Services/04-Cache-Layer/00-Overview.md",
+        "state": "ok"
+      },
+      {
+        "from": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "to": "gw:archive-isle",
+        "kind": "接入",
+        "label": "项目节点",
+        "detail": "Obsidian Templates 部署于 Archive Isle",
+        "state": "running"
+      },
+      {
+        "from": "asset:doc:04-Knowledge-Ops/01-Obsidian-Templates",
+        "to": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "kind": "部署",
+        "label": "Markdown 真源",
+        "detail": "04-Knowledge-Ops/01-Obsidian-Templates/00-Overview.md",
+        "state": "ok"
+      },
+      {
+        "from": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "to": "gw:archive-isle",
+        "kind": "接入",
+        "label": "项目节点",
+        "detail": "Auto Digest 部署于 Archive Isle",
+        "state": "running"
+      },
+      {
+        "from": "asset:doc:04-Knowledge-Ops/02-Auto-Digest",
+        "to": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "kind": "部署",
+        "label": "Markdown 真源",
+        "detail": "04-Knowledge-Ops/02-Auto-Digest/00-Overview.md",
+        "state": "ok"
+      },
+      {
+        "from": "project:04-Knowledge-Ops/03-Static-Docs",
+        "to": "gw:archive-isle",
+        "kind": "接入",
+        "label": "项目节点",
+        "detail": "Static Docs 部署于 Archive Isle",
+        "state": "running"
+      },
+      {
+        "from": "asset:doc:04-Knowledge-Ops/03-Static-Docs",
+        "to": "project:04-Knowledge-Ops/03-Static-Docs",
+        "kind": "部署",
+        "label": "Markdown 真源",
+        "detail": "04-Knowledge-Ops/03-Static-Docs/00-Overview.md",
+        "state": "ok"
+      },
+      {
+        "from": "asset:web:04-Knowledge-Ops/03-Static-Docs:Atlas Docs",
+        "to": "project:04-Knowledge-Ops/03-Static-Docs",
+        "kind": "部署",
+        "label": "Web 入口",
+        "detail": "https://docs.atlas-demo.example/",
+        "state": "configured"
+      },
+      {
+        "from": "project:05-Dev-Productivity/01-CLI-Toolkit",
+        "to": "gw:ops-harbor",
+        "kind": "接入",
+        "label": "项目节点",
+        "detail": "CLI Toolkit 部署于 Ops Harbor",
+        "state": "running"
+      },
+      {
+        "from": "asset:doc:05-Dev-Productivity/01-CLI-Toolkit",
+        "to": "project:05-Dev-Productivity/01-CLI-Toolkit",
+        "kind": "部署",
+        "label": "Markdown 真源",
+        "detail": "05-Dev-Productivity/01-CLI-Toolkit/00-Overview.md",
+        "state": "ok"
+      },
+      {
+        "from": "project:05-Dev-Productivity/02-CI-Automation",
+        "to": "gw:ops-harbor",
+        "kind": "接入",
+        "label": "项目节点",
+        "detail": "CI Automation 部署于 Ops Harbor",
+        "state": "warn"
+      },
+      {
+        "from": "asset:doc:05-Dev-Productivity/02-CI-Automation",
+        "to": "project:05-Dev-Productivity/02-CI-Automation",
+        "kind": "部署",
+        "label": "Markdown 真源",
+        "detail": "05-Dev-Productivity/02-CI-Automation/00-Overview.md",
+        "state": "ok"
+      },
+      {
+        "from": "project:05-Dev-Productivity/03-Local-Sandbox",
+        "to": "gw:ops-harbor",
+        "kind": "接入",
+        "label": "项目节点",
+        "detail": "Local Sandbox 部署于 Ops Harbor",
+        "state": "running"
+      },
+      {
+        "from": "asset:doc:05-Dev-Productivity/03-Local-Sandbox",
+        "to": "project:05-Dev-Productivity/03-Local-Sandbox",
+        "kind": "部署",
+        "label": "Markdown 真源",
+        "detail": "05-Dev-Productivity/03-Local-Sandbox/00-Overview.md",
+        "state": "ok"
+      },
+      {
+        "from": "infra:atlas-ingress",
+        "to": "infra:model-router",
+        "kind": "数据流",
+        "label": "推理请求分发",
+        "detail": "北向流量经边缘网关低延迟路由至 Model Router",
+        "state": "ok"
+      },
+      {
+        "from": "infra:atlas-ingress",
+        "to": "infra:edge-cdn",
+        "kind": "数据流",
+        "label": "静态资产回源",
+        "detail": "Web 渲染器与文档静态资源高吞吐分发",
+        "state": "ok"
+      },
+      {
+        "from": "infra:event-mesh",
+        "to": "infra:metrics-store",
+        "kind": "数据流",
+        "label": "遥测事件归集",
+        "detail": "跨服务结构化事件持续写入时序监控仓",
+        "state": "ok"
+      },
+      {
+        "from": "infra:vector-index",
+        "to": "infra:search-engine",
+        "kind": "数据流",
+        "label": "知识快照批量同步",
+        "detail": "全库文档分块与向量快照定时大批量同步",
+        "state": "ok"
+      },
+      {
+        "from": "infra:ci-runner",
+        "to": "infra:edge-cdn",
+        "kind": "数据流",
+        "label": "构建产物冷发版",
+        "detail": "验证通过的前端与文档包推送至 CDN 边缘仓",
+        "state": "ok"
+      },
+      {
+        "from": "infra:config-registry",
+        "to": "infra:ci-runner",
+        "kind": "依赖",
+        "label": "流水线配置同步",
+        "detail": "声明式门禁策略与版本配置同步到构建池",
+        "state": "ok"
+      },
+      {
+        "from": "infra:search-engine",
+        "to": "infra:atlas-ingress",
+        "kind": "数据流",
+        "label": "全局检索索引查询",
+        "detail": "入口门户毫秒级查询知识全文与节点摘要",
+        "state": "ok"
+      },
+      {
+        "from": "infra:model-router",
+        "to": "infra:metrics-store",
+        "kind": "数据流",
+        "label": "推理延迟与告警上报",
+        "detail": "模型吞吐、首字延迟与熔断事件实时上报",
+        "state": "ok"
+      },
+      {
+        "from": "project:01-AI-Engineering/01-Prompt-Lab",
+        "to": "project:01-AI-Engineering/03-Agent-Workflow",
+        "kind": "数据流",
+        "label": "模板规范与系统提示",
+        "detail": "Prompt Lab → Agent Workflow · 模板规范与系统提示",
+        "state": "warn"
+      },
+      {
+        "from": "project:01-AI-Engineering/01-Prompt-Lab",
+        "to": "project:01-AI-Engineering/04-Eval-Bench",
+        "kind": "数据流",
+        "label": "提示词版本快照",
+        "detail": "Prompt Lab → Eval Bench · 提示词版本快照",
+        "state": "ok"
+      },
+      {
+        "from": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "to": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "数据流",
+        "label": "结构化文档语料",
+        "detail": "Obsidian Templates → RAG Pipeline · 结构化文档语料",
+        "state": "warn"
+      },
+      {
+        "from": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "to": "project:01-AI-Engineering/03-Agent-Workflow",
+        "kind": "数据流",
+        "label": "Top-K 上下文与出处锚点",
+        "detail": "RAG Pipeline → Agent Workflow · Top-K 上下文与出处锚点",
+        "state": "warn"
+      },
+      {
+        "from": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "to": "project:03-Backend-Services/03-Observability",
+        "kind": "数据流",
+        "label": "召回命中率与耗时指标",
+        "detail": "RAG Pipeline → Observability · 召回命中率与耗时指标",
+        "state": "warn"
+      },
+      {
+        "from": "project:01-AI-Engineering/03-Agent-Workflow",
+        "to": "project:03-Backend-Services/02-Event-Queue",
+        "kind": "数据流",
+        "label": "异步任务事件",
+        "detail": "Agent Workflow → Event Queue · 异步任务事件",
+        "state": "warn"
+      },
+      {
+        "from": "project:01-AI-Engineering/03-Agent-Workflow",
+        "to": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "kind": "数据流",
+        "label": "执行轨迹摘要",
+        "detail": "Agent Workflow → Auto Digest · 执行轨迹摘要",
+        "state": "warn"
+      },
+      {
+        "from": "project:01-AI-Engineering/04-Eval-Bench",
+        "to": "project:05-Dev-Productivity/02-CI-Automation",
+        "kind": "数据流",
+        "label": "回归评分门禁",
+        "detail": "Eval Bench → CI Automation · 回归评分门禁",
+        "state": "warn"
+      },
+      {
+        "from": "project:02-Frontend-Craft/01-Design-System",
+        "to": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "kind": "数据流",
+        "label": "语义色板与 HUD 规范",
+        "detail": "Design System → ThreeJS Canvas · 语义色板与 HUD 规范",
+        "state": "warn"
+      },
+      {
+        "from": "project:02-Frontend-Craft/01-Design-System",
+        "to": "project:04-Knowledge-Ops/03-Static-Docs",
+        "kind": "数据流",
+        "label": "统一暗黑排版令牌",
+        "detail": "Design System → Static Docs · 统一暗黑排版令牌",
+        "state": "ok"
+      },
+      {
+        "from": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "to": "project:02-Frontend-Craft/03-Perf-Profiling",
+        "kind": "数据流",
+        "label": "DrawCall 与帧耗时样本",
+        "detail": "ThreeJS Canvas → Perf Profiling · DrawCall 与帧耗时样本",
+        "state": "warn"
+      },
+      {
+        "from": "project:02-Frontend-Craft/03-Perf-Profiling",
+        "to": "project:05-Dev-Productivity/02-CI-Automation",
+        "kind": "数据流",
+        "label": "包体与 FPS 预算阈值",
+        "detail": "Perf Profiling → CI Automation · 包体与 FPS 预算阈值",
+        "state": "warn"
+      },
+      {
+        "from": "project:03-Backend-Services/01-API-Gateway",
+        "to": "project:03-Backend-Services/02-Event-Queue",
+        "kind": "数据流",
+        "label": "异步业务指令",
+        "detail": "API Gateway → Event Queue · 异步业务指令",
+        "state": "warn"
+      },
+      {
+        "from": "project:03-Backend-Services/01-API-Gateway",
+        "to": "project:03-Backend-Services/03-Observability",
+        "kind": "数据流",
+        "label": "访问日志与 TraceID",
+        "detail": "API Gateway → Observability · 访问日志与 TraceID",
+        "state": "warn"
+      },
+      {
+        "from": "project:03-Backend-Services/01-API-Gateway",
+        "to": "project:03-Backend-Services/04-Cache-Layer",
+        "kind": "数据流",
+        "label": "边缘响应缓存",
+        "detail": "API Gateway → Cache Layer · 边缘响应缓存",
+        "state": "warn"
+      },
+      {
+        "from": "project:03-Backend-Services/02-Event-Queue",
+        "to": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "kind": "数据流",
+        "label": "文档摘要触发事件",
+        "detail": "Event Queue → Auto Digest · 文档摘要触发事件",
+        "state": "ok"
+      },
+      {
+        "from": "project:03-Backend-Services/02-Event-Queue",
+        "to": "project:03-Backend-Services/03-Observability",
+        "kind": "数据流",
+        "label": "队列堆积与重试指标",
+        "detail": "Event Queue → Observability · 队列堆积与重试指标",
+        "state": "warn"
+      },
+      {
+        "from": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "to": "project:03-Backend-Services/04-Cache-Layer",
+        "kind": "数据流",
+        "label": "检索结果短期缓存",
+        "detail": "RAG Pipeline → Cache Layer · 检索结果短期缓存",
+        "state": "warn"
+      },
+      {
+        "from": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "to": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "kind": "数据流",
+        "label": "模板元信息与标签约定",
+        "detail": "Obsidian Templates → Auto Digest · 模板元信息与标签约定",
+        "state": "ok"
+      },
+      {
+        "from": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "to": "project:04-Knowledge-Ops/03-Static-Docs",
+        "kind": "数据流",
+        "label": "导航排序与页面属性",
+        "detail": "Obsidian Templates → Static Docs · 导航排序与页面属性",
+        "state": "ok"
+      },
+      {
+        "from": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "to": "project:04-Knowledge-Ops/03-Static-Docs",
+        "kind": "数据流",
+        "label": "精炼摘要与周报产物",
+        "detail": "Auto Digest → Static Docs · 精炼摘要与周报产物",
+        "state": "ok"
+      },
+      {
+        "from": "project:04-Knowledge-Ops/03-Static-Docs",
+        "to": "project:05-Dev-Productivity/02-CI-Automation",
+        "kind": "数据流",
+        "label": "静态发布包",
+        "detail": "Static Docs → CI Automation · 静态发布包",
+        "state": "warn"
+      },
+      {
+        "from": "project:05-Dev-Productivity/01-CLI-Toolkit",
+        "to": "project:04-Knowledge-Ops/03-Static-Docs",
+        "kind": "数据流",
+        "label": "编译后的 bundle.json",
+        "detail": "CLI Toolkit → Static Docs · 编译后的 bundle.json",
+        "state": "ok"
+      },
+      {
+        "from": "project:05-Dev-Productivity/01-CLI-Toolkit",
+        "to": "project:05-Dev-Productivity/02-CI-Automation",
+        "kind": "数据流",
+        "label": "统一检查脚本入口",
+        "detail": "CLI Toolkit → CI Automation · 统一检查脚本入口",
+        "state": "warn"
+      },
+      {
+        "from": "project:01-AI-Engineering/03-Agent-Workflow",
+        "to": "project:05-Dev-Productivity/03-Local-Sandbox",
+        "kind": "数据流",
+        "label": "工具隔离执行请求",
+        "detail": "Agent Workflow → Local Sandbox · 工具隔离执行请求",
+        "state": "warn"
+      },
+      {
+        "from": "project:05-Dev-Productivity/01-CLI-Toolkit",
+        "to": "project:05-Dev-Productivity/03-Local-Sandbox",
+        "kind": "数据流",
+        "label": "沙箱初始化命令",
+        "detail": "CLI Toolkit → Local Sandbox · 沙箱初始化命令",
+        "state": "ok"
+      },
+      {
+        "from": "project:01-AI-Engineering/01-Prompt-Lab",
+        "to": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Prompt Lab → RAG Pipeline · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "to": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "RAG Pipeline → Obsidian Templates · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:01-AI-Engineering/03-Agent-Workflow",
+        "to": "project:01-AI-Engineering/01-Prompt-Lab",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Agent Workflow → Prompt Lab · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:01-AI-Engineering/03-Agent-Workflow",
+        "to": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Agent Workflow → RAG Pipeline · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:01-AI-Engineering/04-Eval-Bench",
+        "to": "project:01-AI-Engineering/01-Prompt-Lab",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Eval Bench → Prompt Lab · 架构关联",
+        "state": "ok"
+      },
+      {
+        "from": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "to": "project:02-Frontend-Craft/01-Design-System",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "ThreeJS Canvas → Design System · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "to": "project:03-Backend-Services/01-API-Gateway",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "ThreeJS Canvas → API Gateway · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:02-Frontend-Craft/03-Perf-Profiling",
+        "to": "project:02-Frontend-Craft/02-ThreeJS-Canvas",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Perf Profiling → ThreeJS Canvas · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:03-Backend-Services/02-Event-Queue",
+        "to": "project:03-Backend-Services/01-API-Gateway",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Event Queue → API Gateway · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:03-Backend-Services/03-Observability",
+        "to": "project:03-Backend-Services/01-API-Gateway",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Observability → API Gateway · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:03-Backend-Services/03-Observability",
+        "to": "project:03-Backend-Services/02-Event-Queue",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Observability → Event Queue · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:03-Backend-Services/03-Observability",
+        "to": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Observability → RAG Pipeline · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:03-Backend-Services/04-Cache-Layer",
+        "to": "project:03-Backend-Services/01-API-Gateway",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Cache Layer → API Gateway · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:03-Backend-Services/04-Cache-Layer",
+        "to": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Cache Layer → RAG Pipeline · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "to": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Auto Digest → Obsidian Templates · 架构关联",
+        "state": "ok"
+      },
+      {
+        "from": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "to": "project:01-AI-Engineering/01-Prompt-Lab",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Auto Digest → Prompt Lab · 架构关联",
+        "state": "ok"
+      },
+      {
+        "from": "project:04-Knowledge-Ops/03-Static-Docs",
+        "to": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Static Docs → Obsidian Templates · 架构关联",
+        "state": "ok"
+      },
+      {
+        "from": "project:04-Knowledge-Ops/03-Static-Docs",
+        "to": "project:02-Frontend-Craft/01-Design-System",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Static Docs → Design System · 架构关联",
+        "state": "ok"
+      },
+      {
+        "from": "project:05-Dev-Productivity/02-CI-Automation",
+        "to": "project:05-Dev-Productivity/01-CLI-Toolkit",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "CI Automation → CLI Toolkit · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:05-Dev-Productivity/02-CI-Automation",
+        "to": "project:01-AI-Engineering/04-Eval-Bench",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "CI Automation → Eval Bench · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:05-Dev-Productivity/02-CI-Automation",
+        "to": "project:02-Frontend-Craft/03-Perf-Profiling",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "CI Automation → Perf Profiling · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:05-Dev-Productivity/03-Local-Sandbox",
+        "to": "project:05-Dev-Productivity/01-CLI-Toolkit",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Local Sandbox → CLI Toolkit · 架构关联",
+        "state": "ok"
+      },
+      {
+        "from": "project:05-Dev-Productivity/03-Local-Sandbox",
+        "to": "project:05-Dev-Productivity/02-CI-Automation",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Local Sandbox → CI Automation · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:05-Dev-Productivity/03-Local-Sandbox",
+        "to": "project:01-AI-Engineering/03-Agent-Workflow",
+        "kind": "依赖",
+        "label": "架构关联",
+        "detail": "Local Sandbox → Agent Workflow · 架构关联",
+        "state": "warn"
+      },
+      {
+        "from": "project:01-AI-Engineering/01-Prompt-Lab",
+        "to": "project:04-Knowledge-Ops/02-Auto-Digest",
+        "kind": "依赖",
+        "label": "项目关联",
+        "detail": "Prompt Lab → Auto Digest",
+        "state": "ok"
+      },
+      {
+        "from": "project:01-AI-Engineering/04-Eval-Bench",
+        "to": "project:01-AI-Engineering/02-RAG-Pipeline",
+        "kind": "依赖",
+        "label": "项目关联",
+        "detail": "Eval Bench → RAG Pipeline",
+        "state": "warn"
+      },
+      {
+        "from": "project:03-Backend-Services/03-Observability",
+        "to": "project:03-Backend-Services/04-Cache-Layer",
+        "kind": "依赖",
+        "label": "项目关联",
+        "detail": "Observability → Cache Layer",
+        "state": "warn"
+      },
+      {
+        "from": "project:05-Dev-Productivity/02-CI-Automation",
+        "to": "project:05-Dev-Productivity/03-Local-Sandbox",
+        "kind": "依赖",
+        "label": "项目关联",
+        "detail": "CI Automation → Local Sandbox",
+        "state": "warn"
+      },
+      {
+        "from": "infra:atlas-ingress",
+        "to": "project:03-Backend-Services/01-API-Gateway",
+        "kind": "依赖",
+        "label": "岛内服务接驳",
+        "detail": "Atlas Ingress 支撑 API Gateway",
+        "state": "ok"
+      },
+      {
+        "from": "infra:model-router",
+        "to": "project:01-AI-Engineering/01-Prompt-Lab",
+        "kind": "依赖",
+        "label": "岛内服务接驳",
+        "detail": "Model Router 支撑 Prompt Lab",
+        "state": "ok"
+      },
+      {
+        "from": "infra:edge-cdn",
+        "to": "project:02-Frontend-Craft/01-Design-System",
+        "kind": "依赖",
+        "label": "岛内服务接驳",
+        "detail": "Edge Asset CDN 支撑 Design System",
+        "state": "ok"
+      },
+      {
+        "from": "infra:metrics-store",
+        "to": "project:03-Backend-Services/02-Event-Queue",
+        "kind": "依赖",
+        "label": "岛内服务接驳",
+        "detail": "Metrics Store 支撑 Event Queue",
+        "state": "ok"
+      },
+      {
+        "from": "infra:search-engine",
+        "to": "project:04-Knowledge-Ops/01-Obsidian-Templates",
+        "kind": "依赖",
+        "label": "岛内服务接驳",
+        "detail": "Search Indexer 支撑 Obsidian Templates",
+        "state": "ok"
+      },
+      {
+        "from": "infra:ci-runner",
+        "to": "project:05-Dev-Productivity/01-CLI-Toolkit",
+        "kind": "依赖",
+        "label": "岛内服务接驳",
+        "detail": "Build Runner Pool 支撑 CLI Toolkit",
+        "state": "ok"
+      }
+    ]
+  }
+}

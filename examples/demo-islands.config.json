@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "atlasTitle": "Atlas Demo Workspace",
+  "vaultName": "demo-vault",
+  "defaultIsland": "core-hub",
+  "zoneIslandMap": {
+    "01-AI-Engineering": "ai-foundry",
+    "02-Frontend-Craft": "studio-deck",
+    "03-Backend-Services": "service-mesh",
+    "04-Knowledge-Ops": "archive-isle",
+    "05-Dev-Productivity": "ops-harbor"
+  },
+  "islands": [
+    {
+      "key": "core-hub",
+      "name": "Core Hub",
+      "subtitle": "中枢调度岛",
+      "role": "统一入口网关、配置中心与跨域事件总线中枢",
+      "x": 0,
+      "z": 0,
+      "angle": -0.34,
+      "size": 30,
+      "color": "#ffcf80",
+      "region": "Platform Core"
+    },
+    {
+      "key": "ai-foundry",
+      "name": "AI Foundry",
+      "subtitle": "智能工坊岛",
+      "role": "提示词实验、检索增强、智能体编排与评测基准集群",
+      "x": -78,
+      "z": -46,
+      "angle": 0.36,
+      "size": 25,
+      "color": "#c084fc",
+      "region": "AI Compute"
+    },
+    {
+      "key": "studio-deck",
+      "name": "Studio Deck",
+      "subtitle": "界面工坊岛",
+      "role": "组件设计体系、Three.js 三维画布与渲染性能分析",
+      "x": 78,
+      "z": -44,
+      "angle": -0.32,
+      "size": 23,
+      "color": "#51def5",
+      "region": "Experience Layer"
+    },
+    {
+      "key": "service-mesh",
+      "name": "Service Mesh",
+      "subtitle": "服务集群岛",
+      "role": "事件队列、全链路可观测性与分布式缓存基础设施",
+      "x": 82,
+      "z": 48,
+      "angle": 0.42,
+      "size": 24,
+      "color": "#7bd6b0",
+      "region": "Backend Runtime"
+    },
+    {
+      "key": "archive-isle",
+      "name": "Archive Isle",
+      "subtitle": "知识港湾岛",
+      "role": "Obsidian 模板规范、自动摘要引擎与静态文档站点",
+      "x": -78,
+      "z": 48,
+      "angle": -0.44,
+      "size": 23,
+      "color": "#f8bc7a",
+      "region": "Knowledge Ops"
+    },
+    {
+      "key": "ops-harbor",
+      "name": "Ops Harbor",
+      "subtitle": "研发港口岛",
+      "role": "CLI 工具箱、CI 自动化流水线与本地隔离沙箱",
+      "x": 2,
+      "z": 86,
+      "angle": 0.24,
+      "size": 23,
+      "color": "#5bdbcf",
+      "region": "Dev Productivity"
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "infra:atlas-ingress",
+      "name": "Atlas Ingress",
+      "town": "core-hub",
+      "category": "port",
+      "shape": "arch",
+      "topic": "network",
+      "status": "ok",
+      "summary": "统一边缘入口与 TLS 路由门户",
+      "source": "islands.config",
+      "rate": 420000,
+      "active": 12,
+      "details": [
+        ["职责", "统一北向流量接入与路径分发"],
+        ["协议", "HTTPS / gRPC / WebSocket"],
+        ["SLO", "99.95% · P95 18ms"]
+      ]
+    },
+    {
+      "id": "infra:config-registry",
+      "name": "Config Registry",
+      "town": "core-hub",
+      "category": "service",
+      "shape": "beacon",
+      "topic": "platform",
+      "status": "ok",
+      "summary": "多环境特性开关与声明式配置真源",
+      "source": "islands.config",
+      "rate": 165000,
+      "active": 8,
+      "details": [
+        ["职责", "热更新配置下发与版本审计"],
+        ["一致性", "快照签名校验 + 只读镜像"]
+      ]
+    },
+    {
+      "id": "infra:event-mesh",
+      "name": "Event Mesh Hub",
+      "town": "core-hub",
+      "category": "sync",
+      "shape": "round",
+      "topic": "services",
+      "status": "ok",
+      "summary": "跨岛异步事件汇聚与广播枢纽",
+      "source": "islands.config",
+      "rate": 510000,
+      "active": 14,
+      "details": [
+        ["职责", "跨域主题路由与死信重试"],
+        ["吞吐", "1.4k events/min（示例快照）"]
+      ]
+    },
+    {
+      "id": "infra:model-router",
+      "name": "Model Router",
+      "town": "ai-foundry",
+      "category": "service",
+      "shape": "spire",
+      "topic": "ai",
+      "status": "ok",
+      "summary": "多模型推理路由、限流与降级网关",
+      "source": "islands.config",
+      "rate": 380000,
+      "active": 11,
+      "details": [
+        ["职责", "按任务类型分派推理模型与超时熔断"],
+        ["回退", "主备双通道自动切换"]
+      ]
+    },
+    {
+      "id": "infra:vector-index",
+      "name": "Vector Index",
+      "town": "ai-foundry",
+      "category": "service",
+      "shape": "compute",
+      "topic": "ai",
+      "status": "ok",
+      "summary": "混合语义检索与文档向量分片存储",
+      "source": "islands.config",
+      "rate": 290000,
+      "active": 9,
+      "details": [
+        ["职责", "BM25 + Dense 混合召回"],
+        ["分片", "4 逻辑分区 · 增量刷新"]
+      ]
+    },
+    {
+      "id": "infra:edge-cdn",
+      "name": "Edge Asset CDN",
+      "town": "studio-deck",
+      "category": "port",
+      "shape": "atrium",
+      "topic": "frontend",
+      "status": "ok",
+      "summary": "静态资源、Shader 资产与文档包分发站",
+      "source": "islands.config",
+      "rate": 340000,
+      "active": 7,
+      "details": [
+        ["职责", "不可变哈希静态资产缓存"],
+        ["缓存命中", "97.8%（示例指标）"]
+      ]
+    },
+    {
+      "id": "infra:metrics-store",
+      "name": "Metrics Store",
+      "town": "service-mesh",
+      "category": "monitor",
+      "shape": "radar",
+      "topic": "observability",
+      "status": "ok",
+      "summary": "时序指标聚合、告警规则与链路采样仓",
+      "source": "islands.config",
+      "rate": 460000,
+      "active": 10,
+      "details": [
+        ["职责", "全集群指标抓取与延迟分位分析"],
+        ["保留窗口", "30 天高精 / 180 天降采样"]
+      ]
+    },
+    {
+      "id": "infra:search-engine",
+      "name": "Search Indexer",
+      "town": "archive-isle",
+      "category": "sync",
+      "shape": "library",
+      "topic": "knowledge",
+      "status": "ok",
+      "summary": "Markdown 全文倒排索引与知识图谱缓存",
+      "source": "islands.config",
+      "rate": 180000,
+      "active": 6,
+      "details": [
+        ["职责", "Frontmatter 解析与双链关系索引"],
+        ["重建耗时", "< 120ms（示例基准）"]
+      ]
+    },
+    {
+      "id": "infra:ci-runner",
+      "name": "Build Runner Pool",
+      "town": "ops-harbor",
+      "category": "device",
+      "shape": "foundry",
+      "topic": "devops",
+      "status": "ok",
+      "summary": "容器化构建、类型校验与零泄密扫描节点池",
+      "source": "islands.config",
+      "rate": 240000,
+      "active": 6,
+      "details": [
+        ["职责", "PR 质量门禁与静态产物打包"],
+        ["并发槽", "4 个隔离容器工作槽"]
+      ]
+    }
+  ],
+  "backboneRoutes": [
+    {
+      "from": "infra:atlas-ingress",
+      "to": "infra:model-router",
+      "lane": "air",
+      "topic": "ai",
+      "name": "推理请求分发",
+      "status": "ok",
+      "basis": "live",
+      "detail": "北向流量经边缘网关低延迟路由至 Model Router",
+      "rate": 260000
+    },
+    {
+      "from": "infra:atlas-ingress",
+      "to": "infra:edge-cdn",
+      "lane": "rail",
+      "topic": "frontend",
+      "name": "静态资产回源",
+      "status": "ok",
+      "basis": "live",
+      "detail": "Web 渲染器与文档静态资源高吞吐分发",
+      "rate": 320000
+    },
+    {
+      "from": "infra:event-mesh",
+      "to": "infra:metrics-store",
+      "lane": "rail",
+      "topic": "observability",
+      "name": "遥测事件归集",
+      "status": "ok",
+      "basis": "live",
+      "detail": "跨服务结构化事件持续写入时序监控仓",
+      "rate": 390000
+    },
+    {
+      "from": "infra:vector-index",
+      "to": "infra:search-engine",
+      "lane": "sea",
+      "topic": "knowledge",
+      "name": "知识快照批量同步",
+      "status": "ok",
+      "basis": "live",
+      "detail": "全库文档分块与向量快照定时大批量同步",
+      "rate": 195000
+    },
+    {
+      "from": "infra:ci-runner",
+      "to": "infra:edge-cdn",
+      "lane": "sea",
+      "topic": "devops",
+      "name": "构建产物冷发版",
+      "status": "ok",
+      "basis": "live",
+      "detail": "验证通过的前端与文档包推送至 CDN 边缘仓",
+      "rate": 225000
+    },
+    {
+      "from": "infra:config-registry",
+      "to": "infra:ci-runner",
+      "lane": "rail",
+      "topic": "devops",
+      "name": "流水线配置同步",
+      "status": "ok",
+      "basis": "config",
+      "detail": "声明式门禁策略与版本配置同步到构建池"
+    },
+    {
+      "from": "infra:search-engine",
+      "to": "infra:atlas-ingress",
+      "lane": "road",
+      "topic": "knowledge",
+      "name": "全局检索索引查询",
+      "status": "ok",
+      "basis": "live",
+      "detail": "入口门户毫秒级查询知识全文与节点摘要",
+      "rate": 140000
+    },
+    {
+      "from": "infra:model-router",
+      "to": "infra:metrics-store",
+      "lane": "air",
+      "topic": "observability",
+      "name": "推理延迟与告警上报",
+      "status": "ok",
+      "basis": "live",
+      "detail": "模型吞吐、首字延迟与熔断事件实时上报",
+      "rate": 115000
+    }
+  ]
+}

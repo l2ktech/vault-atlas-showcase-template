@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use L2K Vault Atlas or the L2K-Flow visualization architecture in your work, documentation, or talks, please cite it using these metadata."
+type: software
+title: "L2K Vault Atlas Showcase Template"
+abstract: "Configuration-driven 3D Floating-Island Knowledge City, Ink-Gold Starlight Skill Tree, 4-Layer Dependency Topology, and 2.5D Isometric Architecture viewer for Obsidian vaults, part of the L2K-Flow methodology ecosystem."
+authors:
+  - alias: "Eric (L2K)"
+    name-suffix: "L2K"
+    given-names: "Eric"
+    website: "https://learn.l2k.tech"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: "Apache-2.0"
+url: "https://learn.l2k.tech/demos/atlas/"
+repository-code: "https://github.com/l2ktech/vault-atlas-showcase-template"
+keywords:
+  - "obsidian"
+  - "knowledge-graph"
+  - "3d-visualization"
+  - "skill-tree"
+  - "l2k-flow"
+  - "vault-atlas"

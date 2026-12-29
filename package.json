@@ -1,0 +1,36 @@
+{
+  "name": "vault-atlas-showcase-template",
+  "version": "1.0.0",
+  "description": "Configuration-driven 3D Floating-Island Knowledge City, Ink-Gold Starlight Skill Tree, Layered Topology, and Isometric Architecture viewer for Obsidian vaults (L2K-Flow by Eric).",
+  "author": "Eric (L2K) <https://learn.l2k.tech>",
+  "homepage": "https://learn.l2k.tech/demos/atlas/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/l2ktech/vault-atlas-showcase-template.git"
+  },
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "scan": "node scripts/scan-vault.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "check:leak": "python3 scripts/check_zero_leak.py"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "^0.175.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/three": "^0.175.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.1"
+  }
+}

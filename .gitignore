@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vault-atlas/
+.zero-leak.local.txt
+.zero-leak.*.txt
+*.local.json
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+coverage/

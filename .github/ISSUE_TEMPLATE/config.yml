@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Showcase & Documentation (L2K Learn)
+    url: https://learn.l2k.tech/demos/atlas/
+    about: Live 3D sandbox, setup guides, and methodology overview
+  - name: Security & Privacy Reporting
+    url: https://learn.l2k.tech/about/
+    about: Please report security issues privately rather than opening a public issue
